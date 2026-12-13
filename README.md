@@ -4,7 +4,20 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
-**Current result · 012** — One paired input resolved an orientation ambiguity in independently trained, three-dimensional linear networks. Our earlier language-model graft did not demonstrate skill inheritance. This project makes no claim of general language-model transfer or scientific priority.
+## Nonlinear transfer · Experiment 013
+
+A single linear map failed to transfer two operations between networks with curved hidden coordinates. We then used learned halving and doubling operations to apply the map near a common origin, where the curvature is smaller.
+
+| Method | Rotation | Nonlinear shear |
+|---|---:|---:|
+| Linear map alone | 0/40 | 0/40 |
+| Four scaling steps per direction | 8/40 | 35/40 |
+| Ten scaling steps per direction | **40/40** | **40/40** |
+| Ten steps with a mismatched input | 0/40 | 0/40 |
+
+A pass means less than 1% relative output error across 256 new inputs. Both columns use the same 40 pairs of independently fitted three-dimensional polynomial networks. The method needs a shared origin, one paired input, shared reference operations and extra computation. Our earlier language-model graft did not demonstrate skill inheritance.
+
+[Methods and limitations](docs/nonlinear.md) · [Protocol](docs/protocol-013.md) · [Raw results](results/nonlinear.json) · [Code](experiments/nonlinear.py)
 
 ## Why one point helped
 
@@ -35,7 +48,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python experiments/one_point.py
+python experiments/nonlinear.py
 ```
 
 The last command regenerates the JSON file in results/. Small numerical differences can change optimizer convergence across machines.
@@ -44,6 +57,7 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 | Study | Question | Outcome |
 |---|---|---|
+| [013](docs/nonlinear.md) | Does a local map work in curved coordinates? | Yes, with learned scale operations in these polynomial systems. |
 | [012](docs/protocol-012.md) | Can one paired state resolve ambiguity? | Yes, in the tested common-axis system. |
 | [011](docs/protocol-011.md) | Can the family of maps flag a transfer that a single map accepts? | Yes, with abstentions when training fails. [Restart protocol](docs/restart-protocol.md) |
 | [010](docs/earlier-experiments.md#010--constructed-ambiguity) | Does the residual catch a constructed conflict? | Separated the two cases in 20 constructions at five noise levels. |
@@ -51,4 +65,4 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is whether the same diagnostic predicts transfer in nonlinear networks when the useful coordinates and symmetries are unknown.
+The next question is how robust the bridge remains when the shared operations are imperfect.
