@@ -34,12 +34,14 @@ def coordinates(rng, family):
     return encode, decode
 
 
-def references(pair, rng, noise):
+def references(pair, rng, noise, nonlinear=False):
     encode, decode = pair
 
     def make(w, scale):
         distortion = noise * scale * np.linalg.qr(rng.normal(size=(3, 3)))[0]
-        return lambda z: encode(w @ decode(z)) + distortion @ z
+        return lambda z: (
+            encode(w @ decode(z)) + distortion @ (np.tanh(z) - z if nonlinear else z)
+        )
 
     return [make(rotation(2, t), 1.0) for t in (0.51, 1.12, -0.83)] + [
         make(0.5 * np.eye(3), 0.5)
@@ -51,10 +53,18 @@ def derivative(fn):
     return (fn(x) - fn(-x)) / (2e-5)
 
 
+def detrend(refs):
+    contract = refs[3]
+    excess = derivative(contract) - 0.5 * np.eye(3)
+    return [*refs[:3], lambda x: contract(x) - excess @ x]
+
+
 def charts(contract, x):
     states = [x]
-    for _ in range(6):
-        states.append(2 ** len(states) * contract(states[-1] / 2 ** (len(states) - 1)))
+    z = x
+    for step in range(1, 7):
+        z = contract(z)
+        states.append(2**step * z)
     tangent = 2 * states[-1] - states[-2]
     return {
         key: (fit(x, y, 5), fit(y, x, 5))
@@ -100,19 +110,35 @@ def align(left, right, x, y, start, end, bad):
     return out
 
 
-def trial(seed):
+def trial(seed, followup=False):
     streams = np.random.SeedSequence(seed).spawn(8)
     r = [np.random.default_rng(s) for s in streams]
-    src, dst = ("tanh", "sine") if seed < 240 else ("sine", "tanh")
+    src, dst = (
+        ("tanh", "sine") if seed < (280 if followup else 240) else ("sine", "tanh")
+    )
     e, d = coordinates(r[0], src)
     f, g = coordinates(r[1], dst)
     x, y = [stream.uniform(-1.6, 1.6, (3, 1024)) for stream in r[2:4]]
     fitted = {}
-    for condition, noise in [("clean", 0.0), ("distorted", 0.003)]:
-        left = references((e, d), np.random.default_rng(streams[4]), noise)
-        right = references((f, g), np.random.default_rng(streams[5]), noise)
+    conditions = {"clean": 0.0, "distorted": 0.003}
+    if followup:
+        conditions["nonlinear"] = 0.003
+    for condition, noise in conditions.items():
+        left = references(
+            (e, d), np.random.default_rng(streams[4]), noise, condition == "nonlinear"
+        )
+        right = references(
+            (f, g), np.random.default_rng(streams[5]), noise, condition == "nonlinear"
+        )
         fitted[condition] = align(left, right, x, y, e(P), f(P), f(BAD))
-    # Fit target weights only after both alignment policies are frozen.
+        if followup:
+            fitted[condition] = {
+                "orbit": fitted[condition]["orbit"],
+                "corrected": align(
+                    detrend(left), detrend(right), x, y, e(P), f(P), f(BAD)
+                )["orbit"],
+            }
+    # Fit target weights only after all alignment policies are frozen.
     train = r[6].uniform(-1, 1, (3, 2048))
     weights = fit(
         e(train), np.vstack([e(rule(train)) for rule in RULES.values()]), 6
@@ -124,8 +150,7 @@ def trial(seed):
         "donor_family": src,
         "donor": {},
         "direct": {},
-        "clean": {},
-        "distorted": {},
+        **{k: {} for k in conditions},
     }
     for (name, rule), w in zip(RULES.items(), weights, strict=True):
         truth = rule(test)
@@ -154,9 +179,11 @@ def summarize(rows):
         stats = {"n": len(group)}
         for key in ["donor", "direct"]:
             stats[key] = sum(all(passed(r[key][name]) for name in RULES) for r in group)
-        for cond in ("clean", "distorted"):
+        for cond in (
+            k for k in group[0] if k not in ("seed", "donor_family", "donor", "direct")
+        ):
             stats[cond] = {}
-            for method in ("linear", "short", "orbit", "mismatch"):
+            for method in group[0][cond]:
                 arms = [r[cond][method] for r in group]
 
                 def ok(arm, k):
