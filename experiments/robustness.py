@@ -70,7 +70,7 @@ def checks(e, f, a, b, u):
     return {"single": finite(first), "eight": finite(np.maximum(fw, bw))}
 
 
-def trial(seed):
+def trial(seed, extra=None):
     rngs = [np.random.default_rng(s) for s in np.random.SeedSequence(seed).spawn(5)]
     e, _, a0 = train(rngs[0])
     f, g, b0 = train(rngs[1])
@@ -101,6 +101,8 @@ def trial(seed):
                     y = transfer(z, a[3:], b[3:], u, w, DEPTH)
                     item[key] = finite(error(apply(g, y, 2), rule(test)))
             record[policy] = item
+        if extra is not None:
+            record.update(extra(e, f, g, a, b, basis[-3:], test, rules, weights))
         out[name] = record
     return {"seed": seed, "conditions": out}
 
@@ -109,11 +111,11 @@ def passed(x):
     return x != "nonfinite" and x < TOL
 
 
-def summarize(rows):
+def summarize(rows, policies=("cutoff", "rank3")):
     summary = {}
     for name in rows[0]["conditions"]:
         summary[name] = {}
-        for policy in ("cutoff", "rank3"):
+        for policy in policies:
             arms = [row["conditions"][name][policy] for row in rows]
             valid = [arm for arm in arms if arm is not None]
             good = [passed(a["rotation"]) and passed(a["shear"]) for a in valid]
