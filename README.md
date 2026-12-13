@@ -4,6 +4,21 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Reference noise · Experiment 014
+
+On 40 fresh pairs, a correction extracted from the learned doubling operation recovered transfers that failed under repeated scaling. Each pass requires both the rotation and nonlinear shear to stay below 1% relative error on 256 test inputs.
+
+| Noise on reference weights | Repeated scaling | Quadratic correction |
+|---|---:|---:|
+| None | 40/40 | 40/40 |
+| 0.1% | 34/40 | 40/40 |
+| 0.3% | 0/40 | **40/40** |
+| 1% | 0/40 | 32/40 |
+
+Both methods here assume three alignment directions. The correction also relies on the special shape of the synthetic networks. A single check point missed five failures at 1% noise.
+
+[Methods and failure analysis](docs/robustness.md) · [Raw follow-up data](results/correction.json) · [Code](experiments/correction.py)
+
 ## Nonlinear transfer · Experiment 013
 
 A single linear map failed to transfer two operations between networks with curved hidden coordinates. We then used learned halving and doubling operations to apply the map near a common origin, where the curvature is smaller.
@@ -48,7 +63,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python experiments/nonlinear.py
+python experiments/correction.py
 ```
 
 The last command regenerates the JSON file in results/. Small numerical differences can change optimizer convergence across machines.
@@ -57,6 +72,7 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 | Study | Question | Outcome |
 |---|---|---|
+| [014](docs/robustness.md) | Can the bridge tolerate imperfect references? | Replacing repeated scaling helped in the tested quadratic family. |
 | [013](docs/nonlinear.md) | Does a local map work in curved coordinates? | Yes, with learned scale operations in these polynomial systems. |
 | [012](docs/protocol-012.md) | Can one paired state resolve ambiguity? | Yes, in the tested common-axis system. |
 | [011](docs/protocol-011.md) | Can the family of maps flag a transfer that a single map accepts? | Yes, with abstentions when training fails. [Restart protocol](docs/restart-protocol.md) |
@@ -65,4 +81,4 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is how robust the bridge remains when the shared operations are imperfect.
+The next question is whether the correction survives a change in encoder geometry.
