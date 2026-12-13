@@ -52,13 +52,13 @@ def plan(steps, rng):
     return {"uniform": np.vstack(uniform), "balanced": np.vstack(balanced)}
 
 
-def trial(seed):
+def trial(seed, split=520, sets=SETS):
     rng = [np.random.default_rng(s) for s in np.random.SeedSequence(seed).spawn(8)]
-    src, dst = ("tanh", "sine") if seed < 520 else ("sine", "tanh")
+    src, dst = ("tanh", "sine") if seed < split else ("sine", "tanh")
     e, d = coordinates(rng[0], src)
     f, g = coordinates(rng[1], dst)
     fits = {}
-    for i, (name, steps) in enumerate(SETS.items()):
+    for i, (name, steps) in enumerate(sets.items()):
         for arm, words in plan(steps, rng[2 + i]).items():
             left = endpoints((e, d), words, len(steps), steps)
             right = endpoints((f, g), words, len(steps), steps)
@@ -66,10 +66,10 @@ def trial(seed):
     return score(seed, src, rng, e, d, f, g, fits)
 
 
-def report(rows):
+def report(rows, sets=SETS):
     keys = ["donor", "direct"]
     changes = {}
-    for name in SETS:
+    for name in sets:
         a, b = name + "_uniform", name + "_balanced"
         keys.extend([a, b])
         diff = [
