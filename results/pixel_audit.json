@@ -1,0 +1,402 @@
+[
+  {
+    "seed": 740,
+    "donor_group": 0,
+    "max_abs_error": 1.2501111257279263e-13
+  },
+  {
+    "seed": 740,
+    "donor_group": 1,
+    "max_abs_error": 2.2043478153932483e-13
+  },
+  {
+    "seed": 741,
+    "donor_group": 0,
+    "max_abs_error": 1.7319479184152442e-13
+  },
+  {
+    "seed": 741,
+    "donor_group": 1,
+    "max_abs_error": 1.3211653993039363e-13
+  },
+  {
+    "seed": 742,
+    "donor_group": 0,
+    "max_abs_error": 1.6153745008296028e-13
+  },
+  {
+    "seed": 742,
+    "donor_group": 1,
+    "max_abs_error": 1.9029222642075183e-13
+  },
+  {
+    "seed": 743,
+    "donor_group": 0,
+    "max_abs_error": 1.712519015484304e-13
+  },
+  {
+    "seed": 743,
+    "donor_group": 1,
+    "max_abs_error": 2.866595849582154e-13
+  },
+  {
+    "seed": 744,
+    "donor_group": 0,
+    "max_abs_error": 2.1738166822160565e-13
+  },
+  {
+    "seed": 744,
+    "donor_group": 1,
+    "max_abs_error": 1.7363888105137448e-13
+  },
+  {
+    "seed": 745,
+    "donor_group": 0,
+    "max_abs_error": 1.5121237595394632e-13
+  },
+  {
+    "seed": 745,
+    "donor_group": 1,
+    "max_abs_error": 1.8829382497642655e-13
+  },
+  {
+    "seed": 746,
+    "donor_group": 0,
+    "max_abs_error": 1.322830733840874e-13
+  },
+  {
+    "seed": 746,
+    "donor_group": 1,
+    "max_abs_error": 1.6964207816272392e-13
+  },
+  {
+    "seed": 747,
+    "donor_group": 0,
+    "max_abs_error": 2.0694557179012918e-13
+  },
+  {
+    "seed": 747,
+    "donor_group": 1,
+    "max_abs_error": 1.5544510123532973e-13
+  },
+  {
+    "seed": 748,
+    "donor_group": 0,
+    "max_abs_error": 1.5365486660812167e-13
+  },
+  {
+    "seed": 748,
+    "donor_group": 1,
+    "max_abs_error": 1.900701818158268e-13
+  },
+  {
+    "seed": 749,
+    "donor_group": 0,
+    "max_abs_error": 1.4804824033376462e-13
+  },
+  {
+    "seed": 749,
+    "donor_group": 1,
+    "max_abs_error": 2.1366242108911138e-13
+  },
+  {
+    "seed": 750,
+    "donor_group": 0,
+    "max_abs_error": 1.8640644583456378e-13
+  },
+  {
+    "seed": 750,
+    "donor_group": 1,
+    "max_abs_error": 1.2218004385999848e-13
+  },
+  {
+    "seed": 751,
+    "donor_group": 0,
+    "max_abs_error": 1.8274270985330077e-13
+  },
+  {
+    "seed": 751,
+    "donor_group": 1,
+    "max_abs_error": 1.325606291402437e-13
+  },
+  {
+    "seed": 752,
+    "donor_group": 0,
+    "max_abs_error": 2.8110846983508964e-13
+  },
+  {
+    "seed": 752,
+    "donor_group": 1,
+    "max_abs_error": 2.324807013565078e-13
+  },
+  {
+    "seed": 753,
+    "donor_group": 0,
+    "max_abs_error": 2.5413005033669833e-13
+  },
+  {
+    "seed": 753,
+    "donor_group": 1,
+    "max_abs_error": 2.2593038551121936e-13
+  },
+  {
+    "seed": 754,
+    "donor_group": 0,
+    "max_abs_error": 1.5498713423767185e-13
+  },
+  {
+    "seed": 754,
+    "donor_group": 1,
+    "max_abs_error": 2.142730437526552e-13
+  },
+  {
+    "seed": 755,
+    "donor_group": 0,
+    "max_abs_error": 1.7719159473017498e-13
+  },
+  {
+    "seed": 755,
+    "donor_group": 1,
+    "max_abs_error": 2.6134649999676185e-13
+  },
+  {
+    "seed": 756,
+    "donor_group": 0,
+    "max_abs_error": 1.59539048638635e-13
+  },
+  {
+    "seed": 756,
+    "donor_group": 1,
+    "max_abs_error": 1.7696955012524995e-13
+  },
+  {
+    "seed": 757,
+    "donor_group": 0,
+    "max_abs_error": 1.482147737874584e-13
+  },
+  {
+    "seed": 757,
+    "donor_group": 1,
+    "max_abs_error": 2.4280577548552174e-13
+  },
+  {
+    "seed": 758,
+    "donor_group": 0,
+    "max_abs_error": 2.565170298396424e-13
+  },
+  {
+    "seed": 758,
+    "donor_group": 1,
+    "max_abs_error": 1.7782997296933445e-13
+  },
+  {
+    "seed": 759,
+    "donor_group": 0,
+    "max_abs_error": 1.5365486660812167e-13
+  },
+  {
+    "seed": 759,
+    "donor_group": 1,
+    "max_abs_error": 1.751931932858497e-13
+  },
+  {
+    "seed": 760,
+    "donor_group": 0,
+    "max_abs_error": 1.645350522494482e-13
+  },
+  {
+    "seed": 760,
+    "donor_group": 1,
+    "max_abs_error": 2.028377465990161e-13
+  },
+  {
+    "seed": 761,
+    "donor_group": 0,
+    "max_abs_error": 2.2859492077031973e-13
+  },
+  {
+    "seed": 761,
+    "donor_group": 1,
+    "max_abs_error": 2.1227464230832993e-13
+  },
+  {
+    "seed": 762,
+    "donor_group": 0,
+    "max_abs_error": 2.2037927038809357e-13
+  },
+  {
+    "seed": 762,
+    "donor_group": 1,
+    "max_abs_error": 1.5631940186722204e-13
+  },
+  {
+    "seed": 763,
+    "donor_group": 0,
+    "max_abs_error": 1.9501067427540875e-13
+  },
+  {
+    "seed": 763,
+    "donor_group": 1,
+    "max_abs_error": 1.6209256159527285e-13
+  },
+  {
+    "seed": 764,
+    "donor_group": 0,
+    "max_abs_error": 1.674216321134736e-13
+  },
+  {
+    "seed": 764,
+    "donor_group": 1,
+    "max_abs_error": 1.91402449445377e-13
+  },
+  {
+    "seed": 765,
+    "donor_group": 0,
+    "max_abs_error": 2.6520452500733427e-13
+  },
+  {
+    "seed": 765,
+    "donor_group": 1,
+    "max_abs_error": 4.4231285301066237e-13
+  },
+  {
+    "seed": 766,
+    "donor_group": 0,
+    "max_abs_error": 9.500733533229777e-14
+  },
+  {
+    "seed": 766,
+    "donor_group": 1,
+    "max_abs_error": 2.2637447472106942e-13
+  },
+  {
+    "seed": 767,
+    "donor_group": 0,
+    "max_abs_error": 1.5587531265737198e-13
+  },
+  {
+    "seed": 767,
+    "donor_group": 1,
+    "max_abs_error": 2.1108115255685789e-13
+  },
+  {
+    "seed": 768,
+    "donor_group": 0,
+    "max_abs_error": 1.7974510768681284e-13
+  },
+  {
+    "seed": 768,
+    "donor_group": 1,
+    "max_abs_error": 1.7819079545233762e-13
+  },
+  {
+    "seed": 769,
+    "donor_group": 0,
+    "max_abs_error": 2.1475876632592872e-13
+  },
+  {
+    "seed": 769,
+    "donor_group": 1,
+    "max_abs_error": 2.466915560717098e-13
+  },
+  {
+    "seed": 770,
+    "donor_group": 0,
+    "max_abs_error": 1.471600619140645e-13
+  },
+  {
+    "seed": 770,
+    "donor_group": 1,
+    "max_abs_error": 3.1308289294429414e-13
+  },
+  {
+    "seed": 771,
+    "donor_group": 0,
+    "max_abs_error": 2.5662805214210493e-13
+  },
+  {
+    "seed": 771,
+    "donor_group": 1,
+    "max_abs_error": 2.3159252293680765e-13
+  },
+  {
+    "seed": 772,
+    "donor_group": 0,
+    "max_abs_error": 2.3070434451710753e-13
+  },
+  {
+    "seed": 772,
+    "donor_group": 1,
+    "max_abs_error": 2.16382467499443e-13
+  },
+  {
+    "seed": 773,
+    "donor_group": 0,
+    "max_abs_error": 1.4874212972415535e-13
+  },
+  {
+    "seed": 773,
+    "donor_group": 1,
+    "max_abs_error": 2.282618538629322e-13
+  },
+  {
+    "seed": 774,
+    "donor_group": 0,
+    "max_abs_error": 2.8399504969911504e-13
+  },
+  {
+    "seed": 774,
+    "donor_group": 1,
+    "max_abs_error": 1.780797731498751e-13
+  },
+  {
+    "seed": 775,
+    "donor_group": 0,
+    "max_abs_error": 2.1083135237631723e-13
+  },
+  {
+    "seed": 775,
+    "donor_group": 1,
+    "max_abs_error": 1.8207657603852567e-13
+  },
+  {
+    "seed": 776,
+    "donor_group": 0,
+    "max_abs_error": 2.0017321133991572e-13
+  },
+  {
+    "seed": 776,
+    "donor_group": 1,
+    "max_abs_error": 2.1227464230832993e-13
+  },
+  {
+    "seed": 777,
+    "donor_group": 0,
+    "max_abs_error": 1.9273471707492718e-13
+  },
+  {
+    "seed": 777,
+    "donor_group": 1,
+    "max_abs_error": 2.843281166065026e-13
+  },
+  {
+    "seed": 778,
+    "donor_group": 0,
+    "max_abs_error": 1.890154699424329e-13
+  },
+  {
+    "seed": 778,
+    "donor_group": 1,
+    "max_abs_error": 1.9917401061775308e-13
+  },
+  {
+    "seed": 779,
+    "donor_group": 0,
+    "max_abs_error": 1.454392162258955e-13
+  },
+  {
+    "seed": 779,
+    "donor_group": 1,
+    "max_abs_error": 2.5279778270714814e-13
+  }
+]
