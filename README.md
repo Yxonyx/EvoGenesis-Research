@@ -4,6 +4,12 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Transfer after calibration · Experiment 020
+
+We froze the alignment before the donor learned two new tasks on previously unseen digit classes. One bridge served both copied heads, averaging **93.33% digit recognition** and **94.80% parity accuracy**. It missed the required advantage over simpler controls. A pixel reconstruction check reproduced the bridge to numerical precision.
+
+[Results and explanation](docs/future-heads.md) · [Frozen protocol](docs/protocol-020.md) · [Data](results/future_heads.json)
+
 ## Transfer between trained digit classifiers · Experiment 019
 
 Two networks trained on disjoint sets of handwritten digits acquired a second five-way output head. Calibrating on the recipient’s own classes gave **93.71% mean accuracy** on the other task. The synthetic probes we set out to test scored 88.54% and missed the primary goal.
@@ -109,8 +115,8 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m pip install scikit-learn==1.10.0
-python experiments/digit_transfer.py
-python experiments/digit_audit.py --export recipient.npz
+python experiments/future_heads.py --export future-heads.npz
+python experiments/pixel_audit.py
 ```
 
 The scripts regenerate the digit results and export one standalone recipient. Numerical details may vary across machines.
@@ -119,6 +125,7 @@ The scripts regenerate the digit results and export one standalone recipient. Nu
 
 | Study | Question | Outcome |
 |---|---|---|
+| [020](docs/future-heads.md) | Can a frozen bridge carry later heads? | Yes on digits. Pixel reconstruction explains the bridge. |
 | [019](docs/trained.md) | Does a learned alignment beat direct score regression? | Both gave identical classifications with ordinary recipient calibration. |
 | [018](docs/trained.md#018--what-motivated-the-probe-comparison) | Can pilot states replace known heights? | 80/80 synthetic pairs passed with matched actions. |
 | [017](docs/paths.md) | Can rigid motions replace contraction? | Planned paths passed both tasks on 78/80 fresh synthetic pairs. |
@@ -133,4 +140,4 @@ The scripts regenerate the digit results and export one standalone recipient. Nu
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is whether a single alignment can support a new nonlinear donor operation without querying its outputs during calibration.
+The next question is whether deeper nonlinear features can beat an explicit pixel reconstruction baseline.

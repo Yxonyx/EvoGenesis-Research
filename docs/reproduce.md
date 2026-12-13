@@ -87,3 +87,24 @@ python experiments/evolve_long.py
 ```
 
 The summaries read earlier JSON files. The holdout name reflects the original pilot. After inspection those examples were treated as development evidence. Timing logs record local measurements with both models in one process. Do not interpret them as single-model memory requirements.
+
+## Future heads · 020
+
+Use the digit dependencies above. The second command independently fits a pixel decoder for each direction.
+
+```sh
+python experiments/future_heads.py --export future-heads.npz
+python experiments/pixel_audit.py
+```
+
+The optional export uses seed 740 with a 3–5 recipient. The script reloads the file and checks all three outputs. To use the saved weights from the repository root, run Python with PYTHONPATH=experiments and supply X as a batch of flattened 8×8 grayscale images scaled to [0,1].
+
+```python
+import numpy as np
+from future_heads import predict
+
+with np.load("future-heads.npz", allow_pickle=False) as model:
+    digits = 6 + predict(model, X, "identity").argmax(1)  # inputs 6–9
+    parity = predict(model, X, "parity").argmax(1)  # even 0, odd 1
+    original = 3 + predict(model, X, "old").argmax(1)  # inputs 3–5
+```
