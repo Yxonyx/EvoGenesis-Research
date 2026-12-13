@@ -1,0 +1,1670 @@
+{
+  "summary": {
+    "same": {
+      "selected": 40,
+      "missing": 0,
+      "spectrum_warning": 0,
+      "point_warning": 0,
+      "either": 0,
+      "both_pass": 40
+    },
+    "one": {
+      "selected": 40,
+      "missing": 0,
+      "spectrum_warning": 40,
+      "point_warning": 40,
+      "either": 40,
+      "both_pass": 0
+    },
+    "all": {
+      "selected": 40,
+      "missing": 0,
+      "spectrum_warning": 0,
+      "point_warning": 40,
+      "either": 40,
+      "both_pass": 0
+    }
+  },
+  "runs": [
+    {
+      "seed": 380,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005187277494237394,
+          "shear": 0.0029168104436443575
+        },
+        "singular": 1.1237382399104386e-11,
+        "probe_error": 2.6307178381846028e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.3863271123296292,
+          "shear": 0.12647002726517076
+        },
+        "singular": 0.829056150897192,
+        "probe_error": 0.28865365724991543
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.872041398166207,
+          "shear": 0.2630602554267124
+        },
+        "singular": 1.1934328350297601e-11,
+        "probe_error": 1.4404295222662775
+      },
+      "donor": {
+        "rotation": 0.001641589551880271,
+        "shear": 0.0005858136811838332
+      }
+    },
+    {
+      "seed": 381,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005992487180992518,
+          "shear": 0.0039030744653283495
+        },
+        "singular": 6.934516761072514e-12,
+        "probe_error": 4.1593810020058996e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 6.445022754559083e+48,
+          "shear": 6.695841717483032e+43
+        },
+        "singular": 1.0886374961785898,
+        "probe_error": 0.4992476722825203
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8585159197478941,
+          "shear": 0.2884231948243608
+        },
+        "singular": 7.675358726896003e-12,
+        "probe_error": 1.5151863897948772
+      },
+      "donor": {
+        "rotation": 0.0016551949416882103,
+        "shear": 0.0011017248519317369
+      }
+    },
+    {
+      "seed": 382,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.006972066014549537,
+          "shear": 0.0023649467811954423
+        },
+        "singular": 7.423746372297322e-12,
+        "probe_error": 0.00024043488076126303
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 1.9913330698147858,
+          "shear": 0.3057919486242583
+        },
+        "singular": 1.052918503769741,
+        "probe_error": 1.381665346590056
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8415839858591906,
+          "shear": 0.25744832351429
+        },
+        "singular": 5.474702236847383e-12,
+        "probe_error": 1.8430018756598125
+      },
+      "donor": {
+        "rotation": 0.0011502768472996393,
+        "shear": 0.000569568383010765
+      }
+    },
+    {
+      "seed": 383,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0022915851131045883,
+          "shear": 0.000738641698986716
+        },
+        "singular": 8.84897042628714e-12,
+        "probe_error": 0.00022282122972732145
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": "nonfinite",
+          "shear": "nonfinite"
+        },
+        "singular": 1.1489246338080532,
+        "probe_error": 7.056773586502017
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.871346592339439,
+          "shear": 0.2782258401466507
+        },
+        "singular": 1.2747222047771049e-11,
+        "probe_error": 1.5636255527134015
+      },
+      "donor": {
+        "rotation": 0.0009087174825767512,
+        "shear": 7.33528859477939e-05
+      }
+    },
+    {
+      "seed": 384,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0076852625768873695,
+          "shear": 0.003041561904100384
+        },
+        "singular": 3.154913858049969e-12,
+        "probe_error": 4.49107626325472e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 637.0990577617221,
+          "shear": 3.7322083396857924
+        },
+        "singular": 1.0943958672173872,
+        "probe_error": 7.62983684398752
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8323261102352617,
+          "shear": 0.25700234370878017
+        },
+        "singular": 4.375610197980512e-12,
+        "probe_error": 1.9242116921119858
+      },
+      "donor": {
+        "rotation": 0.0007736164846725513,
+        "shear": 0.00019572161358495554
+      }
+    },
+    {
+      "seed": 385,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0024503369828621667,
+          "shear": 0.00111794351930464
+        },
+        "singular": 6.005198804534106e-12,
+        "probe_error": 5.6238331598990826e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.42785717067454465,
+          "shear": 0.08709997884676053
+        },
+        "singular": 0.9552634037175306,
+        "probe_error": 0.39329733541605494
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8434014873467193,
+          "shear": 0.2530698093775369
+        },
+        "singular": 5.854844216227795e-12,
+        "probe_error": 1.573101856639173
+      },
+      "donor": {
+        "rotation": 0.0011459090431500901,
+        "shear": 0.00027199861761821424
+      }
+    },
+    {
+      "seed": 386,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.002385160720108354,
+          "shear": 0.0013641023900513693
+        },
+        "singular": 3.928707168332908e-12,
+        "probe_error": 0.00012751778722259097
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.6579451079786575,
+          "shear": 0.0969943122659284
+        },
+        "singular": 0.9207834854151182,
+        "probe_error": 0.5284835729041294
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8322084471623944,
+          "shear": 0.27170659306201667
+        },
+        "singular": 3.503614213349826e-12,
+        "probe_error": 1.657291827026373
+      },
+      "donor": {
+        "rotation": 0.0011655542434656824,
+        "shear": 0.0006738970076849052
+      }
+    },
+    {
+      "seed": 387,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.006867926818332227,
+          "shear": 0.004117036253125734
+        },
+        "singular": 1.1851615904161971e-11,
+        "probe_error": 1.0191637500223481e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.23580469242707852,
+          "shear": 0.035981325654752316
+        },
+        "singular": 0.8579073553076623,
+        "probe_error": 0.18036174144121564
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8597376954059751,
+          "shear": 0.2702456263871776
+        },
+        "singular": 8.989214122937369e-12,
+        "probe_error": 2.196127146756244
+      },
+      "donor": {
+        "rotation": 0.0016197812987489794,
+        "shear": 0.0008495429847456288
+      }
+    },
+    {
+      "seed": 388,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005602986230170254,
+          "shear": 0.0021847588338730606
+        },
+        "singular": 4.988771169321001e-12,
+        "probe_error": 0.0002191773108775859
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.06974429794224801,
+          "shear": 0.02421750485862983
+        },
+        "singular": 0.8230269039884965,
+        "probe_error": 0.17052030978675634
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8493090916703481,
+          "shear": 0.265136192034136
+        },
+        "singular": 4.352356478680017e-12,
+        "probe_error": 1.887971708722789
+      },
+      "donor": {
+        "rotation": 0.0005524451993636504,
+        "shear": 0.00015738815518434007
+      }
+    },
+    {
+      "seed": 389,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005202513466042707,
+          "shear": 0.0025811925954296266
+        },
+        "singular": 8.63679402002893e-12,
+        "probe_error": 7.264347340206054e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 1.405365027326365,
+          "shear": 0.17903070354433848
+        },
+        "singular": 1.1871074489667668,
+        "probe_error": 1.0414137968500399
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8470641992746419,
+          "shear": 0.24907997282263036
+        },
+        "singular": 7.534560904018674e-12,
+        "probe_error": 1.434870165736251
+      },
+      "donor": {
+        "rotation": 0.0010657982163832908,
+        "shear": 0.0005864987855834152
+      }
+    },
+    {
+      "seed": 390,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.003339611105141056,
+          "shear": 0.0022397986796952696
+        },
+        "singular": 1.4393483668954271e-11,
+        "probe_error": 5.670725692124566e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": "nonfinite",
+          "shear": "nonfinite"
+        },
+        "singular": 1.2290252852601569,
+        "probe_error": 4.934393147216323
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8378578384107878,
+          "shear": 0.2804235112494109
+        },
+        "singular": 1.0666431649870745e-11,
+        "probe_error": 1.7635726310419966
+      },
+      "donor": {
+        "rotation": 0.0017011792980710337,
+        "shear": 0.0009541480407164461
+      }
+    },
+    {
+      "seed": 391,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005044436896376917,
+          "shear": 0.0022873810261720266
+        },
+        "singular": 5.389080942620369e-12,
+        "probe_error": 6.816423479727158e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.24300341106667525,
+          "shear": 0.07737469862362983
+        },
+        "singular": 1.0290674243920992,
+        "probe_error": 0.1638670692239661
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8470656169204709,
+          "shear": 0.26988333453101665
+        },
+        "singular": 6.07427455094134e-12,
+        "probe_error": 1.5679915309051649
+      },
+      "donor": {
+        "rotation": 0.0010617403275441507,
+        "shear": 0.0005632571732838369
+      }
+    },
+    {
+      "seed": 392,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0033732737059747144,
+          "shear": 0.0014493087895014055
+        },
+        "singular": 1.0943272118683805e-11,
+        "probe_error": 1.8006463469751625e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 1.450176053429318,
+          "shear": 0.12998809977336387
+        },
+        "singular": 0.9804798933467144,
+        "probe_error": 1.5938268557116504
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8650222079418008,
+          "shear": 0.2765509068722911
+        },
+        "singular": 1.1543720947058818e-11,
+        "probe_error": 1.3339419482943882
+      },
+      "donor": {
+        "rotation": 0.0015134546008731048,
+        "shear": 0.00021323559503702878
+      }
+    },
+    {
+      "seed": 393,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0057108851849040285,
+          "shear": 0.0024479684178488085
+        },
+        "singular": 1.9356477534400604e-11,
+        "probe_error": 7.140413440492435e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.21177961924924146,
+          "shear": 0.012871579943436623
+        },
+        "singular": 1.2695125357385602,
+        "probe_error": 0.20382760748012899
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8663893932635518,
+          "shear": 0.27515592160257213
+        },
+        "singular": 1.889513477329041e-11,
+        "probe_error": 1.8404006063043716
+      },
+      "donor": {
+        "rotation": 0.0013562792883249908,
+        "shear": 0.0007436888949723449
+      }
+    },
+    {
+      "seed": 394,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0021653377763673014,
+          "shear": 0.0012656100715380462
+        },
+        "singular": 4.156166719738737e-12,
+        "probe_error": 1.956523895459857e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.08807638176407247,
+          "shear": 0.01664421605628495
+        },
+        "singular": 0.8306749053529812,
+        "probe_error": 0.09817259293114451
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8508278384835436,
+          "shear": 0.251965268435279
+        },
+        "singular": 4.191771761197753e-12,
+        "probe_error": 1.6255021161016985
+      },
+      "donor": {
+        "rotation": 0.0008346152606705518,
+        "shear": 0.0006286025911777838
+      }
+    },
+    {
+      "seed": 395,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.002853322258915169,
+          "shear": 0.0019153341823307838
+        },
+        "singular": 7.923299921020238e-12,
+        "probe_error": 1.0310026241483603e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 3.546235112589287,
+          "shear": 0.4969133507236874
+        },
+        "singular": 1.1724452019753133,
+        "probe_error": 3.9065026328336168
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8433981109125935,
+          "shear": 0.26219629825297724
+        },
+        "singular": 8.033874795959033e-12,
+        "probe_error": 1.8765573179810546
+      },
+      "donor": {
+        "rotation": 0.0008317890144058915,
+        "shear": 0.0009698443900267241
+      }
+    },
+    {
+      "seed": 396,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.00507163164869665,
+          "shear": 0.002302139377984036
+        },
+        "singular": 4.06919550092553e-12,
+        "probe_error": 1.7971224309441414e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.3749203109469169,
+          "shear": 0.09634128151940265
+        },
+        "singular": 1.0992046892396423,
+        "probe_error": 0.2587633232610277
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.853831692176336,
+          "shear": 0.283011472636011
+        },
+        "singular": 4.683083725922125e-12,
+        "probe_error": 2.071739666913655
+      },
+      "donor": {
+        "rotation": 0.0007144739826893806,
+        "shear": 0.0007550398199941661
+      }
+    },
+    {
+      "seed": 397,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0077411344444249545,
+          "shear": 0.0042146631068704565
+        },
+        "singular": 8.048657261771393e-12,
+        "probe_error": 8.717958143851429e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 1.5572075392603575,
+          "shear": 0.12331450696489524
+        },
+        "singular": 0.8582507349352655,
+        "probe_error": 1.163425925764475
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8553674525402601,
+          "shear": 0.2684141828222188
+        },
+        "singular": 8.418530175910248e-12,
+        "probe_error": 2.0544133170897454
+      },
+      "donor": {
+        "rotation": 0.0014040799179673878,
+        "shear": 0.00048008546560714414
+      }
+    },
+    {
+      "seed": 398,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.003468660903242125,
+          "shear": 0.0009608485916016731
+        },
+        "singular": 8.612843519879772e-12,
+        "probe_error": 1.2808183779471078e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 3.6744821036681734,
+          "shear": 0.2522396563852475
+        },
+        "singular": 0.865914261715419,
+        "probe_error": 4.24454642413875
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8447718470785203,
+          "shear": 0.2856824367999097
+        },
+        "singular": 6.414152440684678e-12,
+        "probe_error": 1.9509515035833978
+      },
+      "donor": {
+        "rotation": 0.001459157287890217,
+        "shear": 0.00013051240975549123
+      }
+    },
+    {
+      "seed": 399,
+      "donor_family": "tanh",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005357311314740979,
+          "shear": 0.0029524450078585195
+        },
+        "singular": 1.327395815089454e-11,
+        "probe_error": 4.811557298463848e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 2.0267927633279204,
+          "shear": 0.28864367929083706
+        },
+        "singular": 1.0283470789407225,
+        "probe_error": 2.3777749332436673
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8460927779316092,
+          "shear": 0.2626411584752617
+        },
+        "singular": 1.2075516391629183e-11,
+        "probe_error": 1.5927297408148111
+      },
+      "donor": {
+        "rotation": 0.0009076549043958389,
+        "shear": 0.0007477646287024278
+      }
+    },
+    {
+      "seed": 400,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0024429061503741726,
+          "shear": 0.0014389300857626183
+        },
+        "singular": 6.770459497873928e-12,
+        "probe_error": 1.5734928094914854e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 262063.3054338428,
+          "shear": 1908.2576861852692
+        },
+        "singular": 0.8444463727112063,
+        "probe_error": 8.15629209238237
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8342215214875129,
+          "shear": 0.2858571476822017
+        },
+        "singular": 6.911428707617861e-12,
+        "probe_error": 1.8520344482963107
+      },
+      "donor": {
+        "rotation": 0.0002980560698883999,
+        "shear": 0.00015546478127078463
+      }
+    },
+    {
+      "seed": 401,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005127563283162482,
+          "shear": 0.002308304559112714
+        },
+        "singular": 1.2521735575409753e-11,
+        "probe_error": 1.6276876819477767e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 4.0522750044676474e+58,
+          "shear": 4.0901349352422606e+48
+        },
+        "singular": 1.200115788179312,
+        "probe_error": 0.7123193288614869
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8656539253725294,
+          "shear": 0.2616593884568872
+        },
+        "singular": 1.2668307132640785e-11,
+        "probe_error": 1.7533247137021357
+      },
+      "donor": {
+        "rotation": 0.0003036546353493472,
+        "shear": 0.0007160198805008461
+      }
+    },
+    {
+      "seed": 402,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005482680668624283,
+          "shear": 0.0013935529280058724
+        },
+        "singular": 1.0103958816271263e-11,
+        "probe_error": 3.100344335967963e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.39544520828262447,
+          "shear": 0.10273419776394273
+        },
+        "singular": 1.3678592173942874,
+        "probe_error": 0.6586661662047859
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8447860888988523,
+          "shear": 0.26603295248023023
+        },
+        "singular": 9.4533370967795e-12,
+        "probe_error": 1.6144912503306421
+      },
+      "donor": {
+        "rotation": 1.1162464078389391e-05,
+        "shear": 4.477461778015003e-05
+      }
+    },
+    {
+      "seed": 403,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.007221820922130439,
+          "shear": 0.0034645231575784912
+        },
+        "singular": 6.261315153471398e-12,
+        "probe_error": 0.0002966654150718533
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.6023865421801267,
+          "shear": 0.09805970505951907
+        },
+        "singular": 0.8359676866895127,
+        "probe_error": 0.3834833572459174
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8605603490151198,
+          "shear": 0.27967908576266737
+        },
+        "singular": 5.6432740158777584e-12,
+        "probe_error": 1.4025946926747612
+      },
+      "donor": {
+        "rotation": 0.0001575411306766891,
+        "shear": 0.00016870758025235548
+      }
+    },
+    {
+      "seed": 404,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.003967426258466299,
+          "shear": 0.0024653177739963105
+        },
+        "singular": 8.474388733197719e-12,
+        "probe_error": 2.1465876166138873e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.7910408045365144,
+          "shear": 0.2227522823707711
+        },
+        "singular": 1.3336812333805779,
+        "probe_error": 0.5020322326734706
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.841861364590646,
+          "shear": 0.26450398135146375
+        },
+        "singular": 7.397079589002077e-12,
+        "probe_error": 2.078158111582476
+      },
+      "donor": {
+        "rotation": 9.903470338047728e-05,
+        "shear": 0.0002394598112939688
+      }
+    },
+    {
+      "seed": 405,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.004001254351647165,
+          "shear": 0.0022087727090790666
+        },
+        "singular": 1.052815885094231e-11,
+        "probe_error": 8.548210588444992e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 3.9652503444184433,
+          "shear": 0.4621981545392673
+        },
+        "singular": 1.312344169684247,
+        "probe_error": 2.437774985738377
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8609925478477004,
+          "shear": 0.27551502482304063
+        },
+        "singular": 1.692434903508955e-11,
+        "probe_error": 2.1900112887002186
+      },
+      "donor": {
+        "rotation": 5.024126754570199e-05,
+        "shear": 8.987045120131738e-05
+      }
+    },
+    {
+      "seed": 406,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005014916667318918,
+          "shear": 0.0024124157240614508
+        },
+        "singular": 1.3378251716176328e-11,
+        "probe_error": 4.5985681554122134e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.16440135322012445,
+          "shear": 0.014300391478968867
+        },
+        "singular": 0.9431968031113696,
+        "probe_error": 0.12890799975167536
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8541968684305586,
+          "shear": 0.27383796404166033
+        },
+        "singular": 1.309685311311557e-11,
+        "probe_error": 1.2136165843946551
+      },
+      "donor": {
+        "rotation": 0.00016633970004104048,
+        "shear": 2.0778102213983462e-05
+      }
+    },
+    {
+      "seed": 407,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.005719716429262019,
+          "shear": 0.0035052370728771813
+        },
+        "singular": 7.1068661694748194e-12,
+        "probe_error": 8.874366608126604e-06
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.19698796128602686,
+          "shear": 0.04394460560623805
+        },
+        "singular": 0.7675443233515606,
+        "probe_error": 0.18834911483088054
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8768142528269433,
+          "shear": 0.2657497979924814
+        },
+        "singular": 9.169664146579035e-12,
+        "probe_error": 1.3383164542267314
+      },
+      "donor": {
+        "rotation": 0.00017243448137298963,
+        "shear": 0.00025336605763704194
+      }
+    },
+    {
+      "seed": 408,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.004943600591463748,
+          "shear": 0.0021834213497708057
+        },
+        "singular": 1.1894409609586582e-11,
+        "probe_error": 1.9455046786772843e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.37946758726547714,
+          "shear": 0.12968875433115026
+        },
+        "singular": 1.361602252412036,
+        "probe_error": 0.362128696191143
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8701196332125147,
+          "shear": 0.27397398341081064
+        },
+        "singular": 5.841992097880073e-12,
+        "probe_error": 1.5383315285311028
+      },
+      "donor": {
+        "rotation": 3.454258866002872e-05,
+        "shear": 2.2251297641818162e-05
+      }
+    },
+    {
+      "seed": 409,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0069492063230043085,
+          "shear": 0.00418877614045164
+        },
+        "singular": 8.957015580590314e-12,
+        "probe_error": 5.46676307296617e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 241.37697142242797,
+          "shear": 0.5183513639276951
+        },
+        "singular": 0.8270078970455513,
+        "probe_error": 8.208360298682518
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8660391804435955,
+          "shear": 0.2772659583704584
+        },
+        "singular": 1.2291259324350298e-11,
+        "probe_error": 1.2909364452322807
+      },
+      "donor": {
+        "rotation": 4.226010402394936e-05,
+        "shear": 2.0813913327106024e-05
+      }
+    },
+    {
+      "seed": 410,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.004827863059448402,
+          "shear": 0.002555455855755135
+        },
+        "singular": 5.866467060907466e-12,
+        "probe_error": 2.4172562576637858e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 1.085299889097884,
+          "shear": 0.14575973995768982
+        },
+        "singular": 0.9221676795480721,
+        "probe_error": 1.0766281569417426
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8402545623869446,
+          "shear": 0.2719559127458954
+        },
+        "singular": 7.751513235315396e-12,
+        "probe_error": 1.6938179904714756
+      },
+      "donor": {
+        "rotation": 5.29521934505505e-05,
+        "shear": 6.19798034072313e-05
+      }
+    },
+    {
+      "seed": 411,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0033359912569344385,
+          "shear": 0.001242832847219308
+        },
+        "singular": 5.484513979269055e-12,
+        "probe_error": 5.273956967760589e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.6876731081329733,
+          "shear": 0.12213140378865499
+        },
+        "singular": 0.9125465005584873,
+        "probe_error": 0.873763647090789
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8629060975548287,
+          "shear": 0.24889266916668887
+        },
+        "singular": 8.193980226556465e-12,
+        "probe_error": 1.51549651828029
+      },
+      "donor": {
+        "rotation": 3.533207616026516e-05,
+        "shear": 0.00014349086039033225
+      }
+    },
+    {
+      "seed": 412,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0026502026241462563,
+          "shear": 0.00251169193585616
+        },
+        "singular": 1.0107805583746408e-11,
+        "probe_error": 4.564058835595446e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.1811931425459844,
+          "shear": 0.0822598157573477
+        },
+        "singular": 0.9857434352202874,
+        "probe_error": 0.21095492200174606
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8420064415909432,
+          "shear": 0.2711894400570634
+        },
+        "singular": 9.197601151025012e-12,
+        "probe_error": 1.4053529147534414
+      },
+      "donor": {
+        "rotation": 4.795176825790508e-05,
+        "shear": 3.0781556316229156e-05
+      }
+    },
+    {
+      "seed": 413,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.007025476576669367,
+          "shear": 0.0036769478083509867
+        },
+        "singular": 1.1438055937680063e-11,
+        "probe_error": 3.7958295620575796e-06
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.23311156094257207,
+          "shear": 0.0670471134609125
+        },
+        "singular": 1.1445333719020265,
+        "probe_error": 0.22908740036788358
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8793934269952256,
+          "shear": 0.27397265390766595
+        },
+        "singular": 1.0186710328919196e-11,
+        "probe_error": 1.9520542041804294
+      },
+      "donor": {
+        "rotation": 2.5749589971946144e-05,
+        "shear": 6.918993440228154e-06
+      }
+    },
+    {
+      "seed": 414,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0027820562862236084,
+          "shear": 0.0016461200728134205
+        },
+        "singular": 8.2030793268159e-12,
+        "probe_error": 1.3323688024117874e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 1149.0072417175018,
+          "shear": 0.5272460224153648
+        },
+        "singular": 0.9871765658725318,
+        "probe_error": 4.68513736116869
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8600597241765066,
+          "shear": 0.2720503091019038
+        },
+        "singular": 6.316573671188015e-12,
+        "probe_error": 1.8286489661192977
+      },
+      "donor": {
+        "rotation": 3.310363207898353e-05,
+        "shear": 0.00011767945929093833
+      }
+    },
+    {
+      "seed": 415,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.008568109639419563,
+          "shear": 0.00442977152675669
+        },
+        "singular": 8.927898412884941e-12,
+        "probe_error": 2.4793931407909097e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.08201310104372725,
+          "shear": 0.017531189329825943
+        },
+        "singular": 0.8584722128925073,
+        "probe_error": 0.10539759987083996
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.857319864456446,
+          "shear": 0.27028927793484897
+        },
+        "singular": 6.4706428142489025e-12,
+        "probe_error": 1.4737657504916495
+      },
+      "donor": {
+        "rotation": 3.3548442428941103e-05,
+        "shear": 0.0001050659978628847
+      }
+    },
+    {
+      "seed": 416,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0030409959265635176,
+          "shear": 0.0010517990110349574
+        },
+        "singular": 4.665254172185416e-12,
+        "probe_error": 8.303209365852632e-06
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.5834777651520824,
+          "shear": 0.09948284201255506
+        },
+        "singular": 1.0081347695554572,
+        "probe_error": 0.5735479303135834
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.858687130633539,
+          "shear": 0.2800390585755279
+        },
+        "singular": 3.7166642258915525e-12,
+        "probe_error": 1.786953498664516
+      },
+      "donor": {
+        "rotation": 6.884882458439789e-05,
+        "shear": 3.8883157787278916e-05
+      }
+    },
+    {
+      "seed": 417,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0031217416391820826,
+          "shear": 0.00247980779309321
+        },
+        "singular": 8.855001049136852e-12,
+        "probe_error": 0.0001650775264133844
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.5729188020842613,
+          "shear": 0.1484511471221733
+        },
+        "singular": 0.9995155285701505,
+        "probe_error": 0.41100586271550027
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8475376667821806,
+          "shear": 0.27236286715381397
+        },
+        "singular": 8.419121471623621e-12,
+        "probe_error": 2.105660721936033
+      },
+      "donor": {
+        "rotation": 0.0003963765718299187,
+        "shear": 0.0002369762413633692
+      }
+    },
+    {
+      "seed": 418,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.002941293646735816,
+          "shear": 0.0016002741248533712
+        },
+        "singular": 9.491051767537955e-12,
+        "probe_error": 2.7392203268070878e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 1.6070939333568295,
+          "shear": 0.3968682623445924
+        },
+        "singular": 0.743564332383011,
+        "probe_error": 1.8422089614172341
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8511487161652442,
+          "shear": 0.2665804451205937
+        },
+        "singular": 7.743281541009135e-12,
+        "probe_error": 1.879694232891274
+      },
+      "donor": {
+        "rotation": 0.0001400271116818543,
+        "shear": 0.00024586429588302245
+      }
+    },
+    {
+      "seed": 419,
+      "donor_family": "sine",
+      "same": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": false,
+        "scores": {
+          "rotation": 0.0031314489515688374,
+          "shear": 0.0017933358022781882
+        },
+        "singular": 8.015979137594788e-12,
+        "probe_error": 3.796475814698479e-05
+      },
+      "one": {
+        "selected": true,
+        "spectrum_warning": true,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.6559600667149079,
+          "shear": 0.11255176392004294
+        },
+        "singular": 1.0451219779461176,
+        "probe_error": 0.4586951603782787
+      },
+      "all": {
+        "selected": true,
+        "spectrum_warning": false,
+        "point_warning": true,
+        "scores": {
+          "rotation": 0.8738731433238692,
+          "shear": 0.2718019951198176
+        },
+        "singular": 1.1254784942382621e-11,
+        "probe_error": 1.6893991934665418
+      },
+      "donor": {
+        "rotation": 0.00018988643226620761,
+        "shear": 4.1926112593221305e-05
+      }
+    }
+  ]
+}
