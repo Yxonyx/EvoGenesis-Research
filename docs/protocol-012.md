@@ -1,0 +1,5 @@
+# 012 · Resolve the missing orientation
+
+Reuse the 20 common-axis pairs from the restart study and separately test 40 new seed pairs (40–79) with the same five-attempt rule. Fit the coordinate map before the donor sees any target examples. Keep one shared, unlabeled input [1, 2, 3] in both encoder frames. Fit only the coefficients of the map in the reference-compatible subspace. Reject underdetermined coefficients (relative rank tolerance 0.00001) and singular maps. Compare with no anchor, one point on the rotation axis, a deliberately mismatched pair and one point without the shared operations. Check transverse and axial targets on 256 new inputs each with the 0.01 relative error threshold. Report missing reference fits separately.
+
+For parents still above the reference training tolerance after five attempts, report a separate fallback. Freeze the encoder and solve the decoder and reference operators by least squares on fresh identity and reference examples. This changes those parents. It does not repair the original checkpoints at inference time. No target data may enter the fallback.
