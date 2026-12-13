@@ -4,6 +4,21 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Finding shared operations · Experiment 016
+
+We hid the labels and shuffled eight operations per network. The matcher identified compatible rotations and contractions in all 40 clean pairs. **39/40 pairs** passed both transfer tasks, matching the count with labels supplied. The networks could use different contraction rates.
+
+A harder test exposed an ambiguity. Reversing all rotations fooled the one-point matcher. A second paired state let the solver select among eight possible orientations on 40 fresh pairs.
+
+| Condition | Correct orientation | Both tasks passed in all eight orientations |
+|---|---:|---:|
+| Clean | 320/320 cases | 39/40 pairs |
+| Distorted | 307/320 cases | 28/40 pairs |
+
+The 320 cases reuse 40 pairs. The solver knows the expected operation families and receives callable candidates. This is a controlled synthetic test. Language-model skill inheritance remains unproven.
+
+[Methods and failure cases](docs/discovery.md) · [Sign recovery results](results/reorient.json) · [Matcher](experiments/discovery.py)
+
 ## Transfer from reference queries · Experiment 015
 
 Can an alignment method work without seeing the encoder weights or formulas? In two synthetic families, we fitted coordinate maps from reference queries and one paired input. The recipient then ran the transferred operation without access to the donor or the reference functions.
@@ -77,7 +92,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python experiments/point_check.py
+python experiments/reorient.py
 ```
 
 The last command regenerates the JSON file in results/. Small numerical differences can change optimizer convergence across machines.
@@ -86,6 +101,7 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 | Study | Question | Outcome |
 |---|---|---|
+| [016](docs/discovery.md) | Can the solver identify unlabeled reference operations? | Yes within the supplied menus. Reversed rotations required another point. |
 | [015](docs/orbit.md) | Can reference queries replace encoder inspection? | Yes, for the two synthetic families tested. |
 | [014](docs/robustness.md) | Can the bridge tolerate imperfect references? | Replacing repeated scaling helped in the tested quadratic family. |
 | [013](docs/nonlinear.md) | Does a local map work in curved coordinates? | Yes, with learned scale operations in these polynomial systems. |
@@ -96,4 +112,4 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is whether useful alignment survives when the two systems lack a shared half-scale operation.
+The next question is what information can replace the contraction operation itself.
