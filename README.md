@@ -33,7 +33,7 @@ git clone https://github.com/Yxonyx/EvoGenesis-Research.git
 cd EvoGenesis-Research
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install numpy==2.5.5
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python experiments/one_point.py
 ```

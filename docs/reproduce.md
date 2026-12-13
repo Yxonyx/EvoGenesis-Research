@@ -5,7 +5,7 @@ Run commands from the repository root in an activated Python 3.12 environment. E
 ## Linear studies · CPU
 
 ```sh
-python -m pip install numpy==2.5.5
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python experiments/ambiguity.py
 python experiments/learned_transfer.py
@@ -20,7 +20,7 @@ The first study uses constructed matrices. The others fit fresh linear networks 
 The original runs used an Apple M2 Max with 64 GiB and MLX. No third-party model weights are distributed. Review the [parent model terms](references.md) before downloading. The first step needs network access.
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install -r experiments/mlx/requirements.txt
 PYTHONPATH=experiments python - <<'PY'
 from pilot import PARENTS, snapshot_download
 for name, revision in PARENTS:
