@@ -4,6 +4,20 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Transfer from reference queries · Experiment 015
+
+Can an alignment method work without seeing the encoder weights or formulas? In two synthetic families, we fitted coordinate maps from reference queries and one paired input. The recipient then ran the transferred operation without access to the donor or the reference functions.
+
+| Reference condition | Interpolated shared point | Directly measured point |
+|---|---:|---:|
+| Clean | 33/40 | **39/40** |
+| Linear distortion | 28/40 | **35/40** |
+| Nonlinear distortion | 33/40 | **37/40** |
+
+Each pair had to pass both operations. The 40 pairs use generated, invertible three-dimensional tanh and sine encodings. Measuring the same point directly added six calibration queries per model. The method still needs shared reference operations and a known fixed point. Language-model skill transfer remains unproven.
+
+[Methods and failure analysis](docs/orbit.md) · [Paired results](results/point_check.json) · [Implementation](experiments/orbit.py)
+
 ## Reference noise · Experiment 014
 
 On 40 fresh pairs, a correction extracted from the learned doubling operation recovered transfers that failed under repeated scaling. Each pass requires both the rotation and nonlinear shear to stay below 1% relative error on 256 test inputs.
@@ -63,7 +77,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python experiments/correction.py
+python experiments/point_check.py
 ```
 
 The last command regenerates the JSON file in results/. Small numerical differences can change optimizer convergence across machines.
@@ -72,6 +86,7 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 | Study | Question | Outcome |
 |---|---|---|
+| [015](docs/orbit.md) | Can reference queries replace encoder inspection? | Yes, for the two synthetic families tested. |
 | [014](docs/robustness.md) | Can the bridge tolerate imperfect references? | Replacing repeated scaling helped in the tested quadratic family. |
 | [013](docs/nonlinear.md) | Does a local map work in curved coordinates? | Yes, with learned scale operations in these polynomial systems. |
 | [012](docs/protocol-012.md) | Can one paired state resolve ambiguity? | Yes, in the tested common-axis system. |
@@ -81,4 +96,4 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is whether the correction survives a change in encoder geometry.
+The next question is whether useful alignment survives when the two systems lack a shared half-scale operation.
