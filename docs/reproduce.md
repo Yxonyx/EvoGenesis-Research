@@ -12,6 +12,8 @@ python experiments/learned_transfer.py
 python experiments/restarts.py
 python experiments/one_point.py
 python experiments/nonlinear.py
+python experiments/robustness.py
+python experiments/correction.py
 ```
 
 The first study uses constructed matrices. The others fit fresh linear or polynomial networks locally. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
