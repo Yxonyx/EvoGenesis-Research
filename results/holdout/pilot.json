@@ -1,0 +1,4641 @@
+{
+  "parents": [
+    [
+      "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "a10cc1512eabd3dde888204e902eca88bddb4951"
+    ],
+    [
+      "LiquidAI/LFM2.5-350M",
+      "9921cd4d82c0e3986887aa4b376f9446729ef8a3"
+    ]
+  ],
+  "macos": "27.2.1",
+  "versions": {
+    "numpy": "2.5.5",
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.3.dev26+g0c4c99192",
+    "huggingface-hub": "2.4.0",
+    "transformers": "5.22.2"
+  },
+  "arms": {
+    "host": {
+      "bpb": 1.3592498665354409,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "Give only the sum of 38 and 5.",
+          "expected": "43",
+          "answer": "38 + 5 = 43",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.018159541068598628,
+          "subsequent_s": 0.15349712781608105
+        },
+        {
+          "prompt": "Give only the sum of 36 and 10.",
+          "expected": "46",
+          "answer": "36 + 10 = 46",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01641208305954933,
+          "subsequent_s": 0.1652376662241295
+        },
+        {
+          "prompt": "Give only the sum of 12 and 19.",
+          "expected": "31",
+          "answer": "12 + 19 = 31",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.014929458033293486,
+          "subsequent_s": 0.1616294173290953
+        },
+        {
+          "prompt": "Give only the sum of 15 and 15.",
+          "expected": "30",
+          "answer": "15 + 15 = 30",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01732220791745931,
+          "subsequent_s": 0.16640591493342072
+        },
+        {
+          "prompt": "Give only the sum of 27 and 15.",
+          "expected": "42",
+          "answer": "27 + 15 = 42",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.015520500019192696,
+          "subsequent_s": 0.15258716698735952
+        },
+        {
+          "prompt": "Give only the sum of 29 and 13.",
+          "expected": "42",
+          "answer": "29 + 13 = 42",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.015996917034499347,
+          "subsequent_s": 0.1552219158038497
+        },
+        {
+          "prompt": "Give only the sum of 23 and 19.",
+          "expected": "42",
+          "answer": "23 + 19 = 42",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01460008299909532,
+          "subsequent_s": 0.15311687614303082
+        },
+        {
+          "prompt": "Give only the sum of 27 and 18.",
+          "expected": "45",
+          "answer": "27 + 18 = 45",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.016028165933676064,
+          "subsequent_s": 0.1529433330288157
+        },
+        {
+          "prompt": "Give only the sum of 16 and 21.",
+          "expected": "37",
+          "answer": "16 + 21 = 37",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.013971582986414433,
+          "subsequent_s": 0.1666698750341311
+        },
+        {
+          "prompt": "Give only the sum of 34 and 8.",
+          "expected": "42",
+          "answer": "34 + 8 = 42",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.014825458056293428,
+          "subsequent_s": 0.145801666774787
+        },
+        {
+          "prompt": "Give only the sum of 30 and 16.",
+          "expected": "46",
+          "answer": "30 + 16 = 46",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.014912292012013495,
+          "subsequent_s": 0.1564193330705166
+        },
+        {
+          "prompt": "Give only the sum of 25 and 5.",
+          "expected": "30",
+          "answer": "25 + 5 = 30",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.017740083043463528,
+          "subsequent_s": 0.13557670696172863
+        },
+        {
+          "prompt": "Give only the sum of 41 and 21.",
+          "expected": "62",
+          "answer": "41 + 21 = 62",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.013874333002604544,
+          "subsequent_s": 0.14871275098994374
+        },
+        {
+          "prompt": "Give only the sum of 18 and 10.",
+          "expected": "28",
+          "answer": "18 + 10 = 28",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.013956292066723108,
+          "subsequent_s": 0.1455398751422763
+        },
+        {
+          "prompt": "Give only the sum of 41 and 13.",
+          "expected": "54",
+          "answer": "41 + 13 = 54",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01438725006300956,
+          "subsequent_s": 0.15612458321265876
+        },
+        {
+          "prompt": "Give only the sum of 43 and 11.",
+          "expected": "54",
+          "answer": "43 + 11 = 54",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.014931124984286726,
+          "subsequent_s": 0.1656343329232186
+        },
+        {
+          "prompt": "Give only the sum of 34 and 6.",
+          "expected": "40",
+          "answer": "34 + 6 = 40",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.014937749947421253,
+          "subsequent_s": 0.1521027903072536
+        },
+        {
+          "prompt": "Give only the sum of 33 and 12.",
+          "expected": "45",
+          "answer": "33 + 12 = 45",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01895699999295175,
+          "subsequent_s": 0.15945816808380187
+        },
+        {
+          "prompt": "Give only the sum of 31 and 22.",
+          "expected": "53",
+          "answer": "31 + 22 = 53",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01600854203570634,
+          "subsequent_s": 0.15787137497682124
+        },
+        {
+          "prompt": "Give only the sum of 32 and 7.",
+          "expected": "39",
+          "answer": "32 + 7 = 39",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.014207125059328973,
+          "subsequent_s": 0.13761508406605572
+        },
+        {
+          "prompt": "Give only the sum of 22 and 16.",
+          "expected": "38",
+          "answer": "22 + 16 = 38",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01673120795749128,
+          "subsequent_s": 0.1564940819516778
+        },
+        {
+          "prompt": "Give only the sum of 39 and 6.",
+          "expected": "45",
+          "answer": "39 + 6 = 45",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.014942249981686473,
+          "subsequent_s": 0.1417242082534358
+        },
+        {
+          "prompt": "Give only the sum of 15 and 9.",
+          "expected": "24",
+          "answer": "15 + 9 = 24",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.016953499987721443,
+          "subsequent_s": 0.14413937414065003
+        },
+        {
+          "prompt": "Give only the sum of 43 and 15.",
+          "expected": "58",
+          "answer": "43 + 15 = 58",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.016349958023056388,
+          "subsequent_s": 0.147703499882482
+        },
+        {
+          "prompt": "Convert window to all capitals. Give only the converted word.",
+          "expected": "WINDOW",
+          "answer": "Convert window to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.01779870898462832,
+          "subsequent_s": 0.24447116907685995
+        },
+        {
+          "prompt": "Convert blanket to all capitals. Give only the converted word.",
+          "expected": "BLANKET",
+          "answer": "Blanket is converted to all capitals.",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.01732191606424749,
+          "subsequent_s": 0.15030070778448135
+        },
+        {
+          "prompt": "Convert orbit to all capitals. Give only the converted word.",
+          "expected": "ORBIT",
+          "answer": "Convert orbit to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.01965512498281896,
+          "subsequent_s": 0.19915849808603525
+        },
+        {
+          "prompt": "Convert candle to all capitals. Give only the converted word.",
+          "expected": "CANDLE",
+          "answer": "CANDLE TO ALL CAPITALISTS. ONLY THE CONVERTED WORD.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.021327916998416185,
+          "subsequent_s": 0.33609637315385044
+        },
+        {
+          "prompt": "Convert sleeve to all capitals. Give only the converted word.",
+          "expected": "SLEEVE",
+          "answer": "Sleeve to ALL CAPS. Only the converted word.",
+          "correct": false,
+          "steps": 14,
+          "first_s": 0.015911500086076558,
+          "subsequent_s": 0.21938574884552509
+        },
+        {
+          "prompt": "Convert basket to all capitals. Give only the converted word.",
+          "expected": "BASKET",
+          "answer": "Basket is BACK!",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.01733216701541096,
+          "subsequent_s": 0.09406608296558261
+        },
+        {
+          "prompt": "Convert glass to all capitals. Give only the converted word.",
+          "expected": "GLASS",
+          "answer": "Glass is GLAZED.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.016823083045892417,
+          "subsequent_s": 0.12989662622567266
+        },
+        {
+          "prompt": "Convert towel to all capitals. Give only the converted word.",
+          "expected": "TOWEL",
+          "answer": "TOWEL!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.019178083050064743,
+          "subsequent_s": 0.06980533397290856
+        },
+        {
+          "prompt": "Convert dust to all capitals. Give only the converted word.",
+          "expected": "DUST",
+          "answer": "DUST TO ALL CAPITALISTS. ONLY THE CONVERTED WORD.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01405429095029831,
+          "subsequent_s": 0.3034943320089951
+        },
+        {
+          "prompt": "Convert milk to all capitals. Give only the converted word.",
+          "expected": "MILK",
+          "answer": "Milk! All-caps!",
+          "correct": false,
+          "steps": 8,
+          "first_s": 0.014864749973639846,
+          "subsequent_s": 0.11588724993634969
+        },
+        {
+          "prompt": "Convert dawn to all capitals. Give only the converted word.",
+          "expected": "DAWN",
+          "answer": "Dawn is DENOW.",
+          "correct": false,
+          "steps": 8,
+          "first_s": 0.01578266709111631,
+          "subsequent_s": 0.1205949978902936
+        },
+        {
+          "prompt": "Convert crown to all capitals. Give only the converted word.",
+          "expected": "CROWN",
+          "answer": "Crown is converted to all capitals as \"CROWN\".",
+          "correct": false,
+          "steps": 14,
+          "first_s": 0.016388542018830776,
+          "subsequent_s": 0.21782503998838365
+        },
+        {
+          "prompt": "Convert sphere to all capitals. Give only the converted word.",
+          "expected": "SPHERE",
+          "answer": "Sphere to All Caps.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.01491037500090897,
+          "subsequent_s": 0.0955349161522463
+        },
+        {
+          "prompt": "Convert frame to all capitals. Give only the converted word.",
+          "expected": "FRAME",
+          "answer": "\"FRAME TO ALL CAPITAL\"",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.017552832956425846,
+          "subsequent_s": 0.1599852069048211
+        },
+        {
+          "prompt": "Convert pond to all capitals. Give only the converted word.",
+          "expected": "POND",
+          "answer": "Pond -> POND",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.014414458069950342,
+          "subsequent_s": 0.07925474899820983
+        },
+        {
+          "prompt": "Convert panel to all capitals. Give only the converted word.",
+          "expected": "PANEL",
+          "answer": "Panel to All Caps. Give only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.013817458064295352,
+          "subsequent_s": 0.17929983395151794
+        },
+        {
+          "prompt": "Convert spoke to all capitals. Give only the converted word.",
+          "expected": "SPOKE",
+          "answer": "SPOOK TO ALL CAPITALISTS. ONLY THE CONVERTED WORD.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014094665995799005,
+          "subsequent_s": 0.3177734569180757
+        },
+        {
+          "prompt": "Convert clasp to all capitals. Give only the converted word.",
+          "expected": "CLASP",
+          "answer": "Clasp!",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.016131791984662414,
+          "subsequent_s": 0.048330542049370706
+        },
+        {
+          "prompt": "Convert coin to all capitals. Give only the converted word.",
+          "expected": "COIN",
+          "answer": "Convert coin to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.015577625017613173,
+          "subsequent_s": 0.22891383583191782
+        },
+        {
+          "prompt": "Convert wheel to all capitals. Give only the converted word.",
+          "expected": "WHEEL",
+          "answer": "Wheel to All Caps. Only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.0155616250121966,
+          "subsequent_s": 0.16904575214721262
+        },
+        {
+          "prompt": "Convert park to all capitals. Give only the converted word.",
+          "expected": "PARK",
+          "answer": "The park is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.015004124958068132,
+          "subsequent_s": 0.1277132920222357
+        },
+        {
+          "prompt": "Convert bone to all capitals. Give only the converted word.",
+          "expected": "BONE",
+          "answer": "BONE TO ALL CAPITAL. ONLY THE CONVERTED WORD.",
+          "correct": false,
+          "steps": 18,
+          "first_s": 0.0167721250327304,
+          "subsequent_s": 0.2585814601043239
+        },
+        {
+          "prompt": "Convert scale to all capitals. Give only the converted word.",
+          "expected": "SCALE",
+          "answer": "Scale to All Caps. Convert only the word.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01630695804487914,
+          "subsequent_s": 0.15131562505848706
+        },
+        {
+          "prompt": "Convert bench to all capitals. Give only the converted word.",
+          "expected": "BENCH",
+          "answer": "Bench becomes BENCH.",
+          "correct": false,
+          "steps": 8,
+          "first_s": 0.014063791953958571,
+          "subsequent_s": 0.10690520703792572
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ff2Fd",
+          "expected": "ff2Fd",
+          "answer": "ff2Fd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.017255542101338506,
+          "subsequent_s": 0.06189445895142853
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: acEaA",
+          "expected": "acEaA",
+          "answer": "acEaA",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015606499975547194,
+          "subsequent_s": 0.06462391722016037
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: bCC9F",
+          "expected": "bCC9F",
+          "answer": "bCC9F",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014153124997392297,
+          "subsequent_s": 0.06216604192741215
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 82dFd",
+          "expected": "82dFd",
+          "answer": "82dFd",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.015511334058828652,
+          "subsequent_s": 0.07724604185204953
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 92a7f",
+          "expected": "92a7f",
+          "answer": "92a7f",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.014716041972860694,
+          "subsequent_s": 0.07651720801368356
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACeAD",
+          "expected": "ACeAD",
+          "answer": "ACeAD",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.014283000025898218,
+          "subsequent_s": 0.04648108291439712
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 8BeEd",
+          "expected": "8BeEd",
+          "answer": "8BeEd",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.0142546669812873,
+          "subsequent_s": 0.05144329194445163
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 7Beda",
+          "expected": "7Beda",
+          "answer": "7Beda",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.014295000000856817,
+          "subsequent_s": 0.04344770894385874
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dfBEC",
+          "expected": "dfBEC",
+          "answer": "dfBEC",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.0171297499909997,
+          "subsequent_s": 0.046164166065864265
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EdfC",
+          "expected": "2EdfC",
+          "answer": "2EdfC",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014224415994249284,
+          "subsequent_s": 0.062145291129127145
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 9Dd8a",
+          "expected": "9Dd8a",
+          "answer": "9Dd8a",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.0160101669607684,
+          "subsequent_s": 0.07659304200205952
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACF2c",
+          "expected": "ACF2c",
+          "answer": "ACF2c",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01614666695240885,
+          "subsequent_s": 0.06094070803374052
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: aEBa8",
+          "expected": "aEBa8",
+          "answer": "aEBa8",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.016870124964043498,
+          "subsequent_s": 0.0643529579974711
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: d2d9c",
+          "expected": "d2d9c",
+          "answer": "d2d9c",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.01680216600652784,
+          "subsequent_s": 0.07722174993250519
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: CaCbB",
+          "expected": "CaCbB",
+          "answer": "CaCbB",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014221000019460917,
+          "subsequent_s": 0.06236412422731519
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: B827A",
+          "expected": "B827A",
+          "answer": "B827A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.0141322499839589,
+          "subsequent_s": 0.0828388329828158
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: e7b9A",
+          "expected": "e7b9A",
+          "answer": "e7b9A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.014164999942295253,
+          "subsequent_s": 0.07933816500008106
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: A2Cec",
+          "expected": "A2Cec",
+          "answer": "A2Cec",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.016520374920219183,
+          "subsequent_s": 0.06334803998470306
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: cB8EE",
+          "expected": "cB8EE",
+          "answer": "cB8EE",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014818875002674758,
+          "subsequent_s": 0.06139629101380706
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: AFccA",
+          "expected": "AFccA",
+          "answer": "AFccA",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.014490125002339482,
+          "subsequent_s": 0.04652858409099281
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 992eB",
+          "expected": "992eB",
+          "answer": "992eB",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.016453166026622057,
+          "subsequent_s": 0.08028849924448878
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EFaC",
+          "expected": "2EFaC",
+          "answer": "2EFaC",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014861375093460083,
+          "subsequent_s": 0.06360549991950393
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: F7bcD",
+          "expected": "F7bcD",
+          "answer": "F7bcD",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014605417032726109,
+          "subsequent_s": 0.06517916696611792
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dAcAe",
+          "expected": "dAcAe",
+          "answer": "dAcAe",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015173292020335793,
+          "subsequent_s": 0.06104137399233878
+        }
+      ],
+      "correct": 24,
+      "elapsed_s": 10.74507420801092,
+      "params": 361821120
+    },
+    "donor": {
+      "bpb": 1.4864579545000816,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "Give only the sum of 38 and 5.",
+          "expected": "43",
+          "answer": "43",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.00959566596429795,
+          "subsequent_s": 0.008565333089791238
+        },
+        {
+          "prompt": "Give only the sum of 36 and 10.",
+          "expected": "46",
+          "answer": "46",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009461833047680557,
+          "subsequent_s": 0.009909500018693507
+        },
+        {
+          "prompt": "Give only the sum of 12 and 19.",
+          "expected": "31",
+          "answer": "31",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009603749960660934,
+          "subsequent_s": 0.009051874978467822
+        },
+        {
+          "prompt": "Give only the sum of 15 and 15.",
+          "expected": "30",
+          "answer": "30",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008424249943345785,
+          "subsequent_s": 0.00940783298574388
+        },
+        {
+          "prompt": "Give only the sum of 27 and 15.",
+          "expected": "42",
+          "answer": "42",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009163541020825505,
+          "subsequent_s": 0.009464666014537215
+        },
+        {
+          "prompt": "Give only the sum of 29 and 13.",
+          "expected": "42",
+          "answer": "42",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008697708020918071,
+          "subsequent_s": 0.009331332985311747
+        },
+        {
+          "prompt": "Give only the sum of 23 and 19.",
+          "expected": "42",
+          "answer": "42",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009231249918229878,
+          "subsequent_s": 0.009750791941769421
+        },
+        {
+          "prompt": "Give only the sum of 27 and 18.",
+          "expected": "45",
+          "answer": "45",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008811459061689675,
+          "subsequent_s": 0.008155375020578504
+        },
+        {
+          "prompt": "Give only the sum of 16 and 21.",
+          "expected": "37",
+          "answer": "37",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008097124984487891,
+          "subsequent_s": 0.009669666993431747
+        },
+        {
+          "prompt": "Give only the sum of 34 and 8.",
+          "expected": "42",
+          "answer": "42",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.00835599994752556,
+          "subsequent_s": 0.008799541974440217
+        },
+        {
+          "prompt": "Give only the sum of 30 and 16.",
+          "expected": "46",
+          "answer": "46",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008997249999083579,
+          "subsequent_s": 0.008945874986238778
+        },
+        {
+          "prompt": "Give only the sum of 25 and 5.",
+          "expected": "30",
+          "answer": "30",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009436625055968761,
+          "subsequent_s": 0.009291374939493835
+        },
+        {
+          "prompt": "Give only the sum of 41 and 21.",
+          "expected": "62",
+          "answer": "62",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008474042057059705,
+          "subsequent_s": 0.009543667081743479
+        },
+        {
+          "prompt": "Give only the sum of 18 and 10.",
+          "expected": "28",
+          "answer": "28",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.00913399993441999,
+          "subsequent_s": 0.00913245789706707
+        },
+        {
+          "prompt": "Give only the sum of 41 and 13.",
+          "expected": "54",
+          "answer": "54",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008635833044536412,
+          "subsequent_s": 0.008987999986857176
+        },
+        {
+          "prompt": "Give only the sum of 43 and 11.",
+          "expected": "54",
+          "answer": "54",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008558542001992464,
+          "subsequent_s": 0.00832808401901275
+        },
+        {
+          "prompt": "Give only the sum of 34 and 6.",
+          "expected": "40",
+          "answer": "40",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008498291950672865,
+          "subsequent_s": 0.008917000028304756
+        },
+        {
+          "prompt": "Give only the sum of 33 and 12.",
+          "expected": "45",
+          "answer": "45",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008191916043870151,
+          "subsequent_s": 0.009243458043783903
+        },
+        {
+          "prompt": "Give only the sum of 31 and 22.",
+          "expected": "53",
+          "answer": "53",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009567750035785139,
+          "subsequent_s": 0.009303667000494897
+        },
+        {
+          "prompt": "Give only the sum of 32 and 7.",
+          "expected": "39",
+          "answer": "39",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008473500027321279,
+          "subsequent_s": 0.00970749999396503
+        },
+        {
+          "prompt": "Give only the sum of 22 and 16.",
+          "expected": "38",
+          "answer": "42",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.008864791947416961,
+          "subsequent_s": 0.008705375017598271
+        },
+        {
+          "prompt": "Give only the sum of 39 and 6.",
+          "expected": "45",
+          "answer": "45",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008461458957754076,
+          "subsequent_s": 0.00815904198680073
+        },
+        {
+          "prompt": "Give only the sum of 15 and 9.",
+          "expected": "24",
+          "answer": "24",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.00920633296482265,
+          "subsequent_s": 0.008424708037637174
+        },
+        {
+          "prompt": "Give only the sum of 43 and 15.",
+          "expected": "58",
+          "answer": "58",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009203707915730774,
+          "subsequent_s": 0.008870749967172742
+        },
+        {
+          "prompt": "Convert window to all capitals. Give only the converted word.",
+          "expected": "WINDOW",
+          "answer": "GOLD",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.009960666066035628,
+          "subsequent_s": 0.019153998931869864
+        },
+        {
+          "prompt": "Convert blanket to all capitals. Give only the converted word.",
+          "expected": "BLANKET",
+          "answer": "A",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.008854291983880103,
+          "subsequent_s": 0.009492125012911856
+        },
+        {
+          "prompt": "Convert orbit to all capitals. Give only the converted word.",
+          "expected": "ORBIT",
+          "answer": "A",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.009078667033463717,
+          "subsequent_s": 0.008503708057105541
+        },
+        {
+          "prompt": "Convert candle to all capitals. Give only the converted word.",
+          "expected": "CANDLE",
+          "answer": "CANDE",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.008436209056526423,
+          "subsequent_s": 0.02928362402599305
+        },
+        {
+          "prompt": "Convert sleeve to all capitals. Give only the converted word.",
+          "expected": "SLEEVE",
+          "answer": "CAN",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.010283167008310556,
+          "subsequent_s": 0.018187541980296373
+        },
+        {
+          "prompt": "Convert basket to all capitals. Give only the converted word.",
+          "expected": "BASKET",
+          "answer": "US",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.008512416970916092,
+          "subsequent_s": 0.009614792070351541
+        },
+        {
+          "prompt": "Convert glass to all capitals. Give only the converted word.",
+          "expected": "GLASS",
+          "answer": "G",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.00918895797803998,
+          "subsequent_s": 0.00982975005172193
+        },
+        {
+          "prompt": "Convert towel to all capitals. Give only the converted word.",
+          "expected": "TOWEL",
+          "answer": "UNITED",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.008534915978088975,
+          "subsequent_s": 0.02921450010035187
+        },
+        {
+          "prompt": "Convert dust to all capitals. Give only the converted word.",
+          "expected": "DUST",
+          "answer": "US",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.015570250106975436,
+          "subsequent_s": 0.020963000017218292
+        },
+        {
+          "prompt": "Convert milk to all capitals. Give only the converted word.",
+          "expected": "MILK",
+          "answer": "English",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.011489416938275099,
+          "subsequent_s": 0.010918499901890755
+        },
+        {
+          "prompt": "Convert dawn to all capitals. Give only the converted word.",
+          "expected": "DAWN",
+          "answer": "CAN",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.01830270793288946,
+          "subsequent_s": 0.028095750021748245
+        },
+        {
+          "prompt": "Convert crown to all capitals. Give only the converted word.",
+          "expected": "CROWN",
+          "answer": "CAMBRE",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.010828582919202745,
+          "subsequent_s": 0.04195337591227144
+        },
+        {
+          "prompt": "Convert sphere to all capitals. Give only the converted word.",
+          "expected": "SPHERE",
+          "answer": "UUW",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.00982299994211644,
+          "subsequent_s": 0.028658957919105887
+        },
+        {
+          "prompt": "Convert frame to all capitals. Give only the converted word.",
+          "expected": "FRAME",
+          "answer": "CAN",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.00924779090564698,
+          "subsequent_s": 0.0180644589709118
+        },
+        {
+          "prompt": "Convert pond to all capitals. Give only the converted word.",
+          "expected": "POND",
+          "answer": "CAPITAL",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.008372750016860664,
+          "subsequent_s": 0.035162124899215996
+        },
+        {
+          "prompt": "Convert panel to all capitals. Give only the converted word.",
+          "expected": "PANEL",
+          "answer": "ABCDEF",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.008582834037952125,
+          "subsequent_s": 0.028824457083828747
+        },
+        {
+          "prompt": "Convert spoke to all capitals. Give only the converted word.",
+          "expected": "SPOKE",
+          "answer": "Spoke",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.009285666979849339,
+          "subsequent_s": 0.01865500002168119
+        },
+        {
+          "prompt": "Convert clasp to all capitals. Give only the converted word.",
+          "expected": "CLASP",
+          "answer": "CAPTURE",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.008689041016623378,
+          "subsequent_s": 0.040895374841056764
+        },
+        {
+          "prompt": "Convert coin to all capitals. Give only the converted word.",
+          "expected": "COIN",
+          "answer": "USD",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.010111625073477626,
+          "subsequent_s": 0.019173040986061096
+        },
+        {
+          "prompt": "Convert wheel to all capitals. Give only the converted word.",
+          "expected": "WHEEL",
+          "answer": "GUY",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.008554083062335849,
+          "subsequent_s": 0.028136749868281186
+        },
+        {
+          "prompt": "Convert park to all capitals. Give only the converted word.",
+          "expected": "PARK",
+          "answer": "US",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.010079834028147161,
+          "subsequent_s": 0.009029250009916723
+        },
+        {
+          "prompt": "Convert bone to all capitals. Give only the converted word.",
+          "expected": "BONE",
+          "answer": "BON",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.009554082993417978,
+          "subsequent_s": 0.01985066698398441
+        },
+        {
+          "prompt": "Convert scale to all capitals. Give only the converted word.",
+          "expected": "SCALE",
+          "answer": "CAPITAL",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.01023424998857081,
+          "subsequent_s": 0.042308917036280036
+        },
+        {
+          "prompt": "Convert bench to all capitals. Give only the converted word.",
+          "expected": "BENCH",
+          "answer": "CAN",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.009284541942179203,
+          "subsequent_s": 0.020998916123062372
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ff2Fd",
+          "expected": "ff2Fd",
+          "answer": "ff2Fd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.010106166009791195,
+          "subsequent_s": 0.03974791802465916
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: acEaA",
+          "expected": "acEaA",
+          "answer": "acEaA",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.009812916978262365,
+          "subsequent_s": 0.03776249988004565
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: bCC9F",
+          "expected": "bCC9F",
+          "answer": "bCC9F",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.011779375025071204,
+          "subsequent_s": 0.037862875033169985
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 82dFd",
+          "expected": "82dFd",
+          "answer": "82dFd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.00949462503194809,
+          "subsequent_s": 0.04860870912671089
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 92a7f",
+          "expected": "92a7f",
+          "answer": "92a7f",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.010412042029201984,
+          "subsequent_s": 0.037734874873422086
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACeAD",
+          "expected": "ACeAD",
+          "answer": "ACeAD",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.009455041959881783,
+          "subsequent_s": 0.03406758303754032
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 8BeEd",
+          "expected": "8BeEd",
+          "answer": "8BeEd",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.011114625027403235,
+          "subsequent_s": 0.03618004091549665
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 7Beda",
+          "expected": "7Beda",
+          "answer": "7Beda",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.009529334027320147,
+          "subsequent_s": 0.0319832080276683
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dfBEC",
+          "expected": "dfBEC",
+          "answer": "dfBEC",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.009757874999195337,
+          "subsequent_s": 0.04027387488167733
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EdfC",
+          "expected": "2EdfC",
+          "answer": "2Edf",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.011368417064659297,
+          "subsequent_s": 0.036489624879322946
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 9Dd8a",
+          "expected": "9Dd8a",
+          "answer": "9Dd8a",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.012139584054239094,
+          "subsequent_s": 0.06575612409505993
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACF2c",
+          "expected": "ACF2c",
+          "answer": "ACF2c",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.010405999957583845,
+          "subsequent_s": 0.045462293084710836
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: aEBa8",
+          "expected": "aEBa8",
+          "answer": "aEBa8",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.009950917097739875,
+          "subsequent_s": 0.038775624125264585
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: d2d9c",
+          "expected": "d2d9c",
+          "answer": "d2d9c",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.011514291982166469,
+          "subsequent_s": 0.06022995710372925
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: CaCbB",
+          "expected": "CaCbB",
+          "answer": "CaCbB",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.013666874961927533,
+          "subsequent_s": 0.04699712514411658
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: B827A",
+          "expected": "B827A",
+          "answer": "B827A",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.009046916966326535,
+          "subsequent_s": 0.031987791997380555
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: e7b9A",
+          "expected": "e7b9A",
+          "answer": "e7b9A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.012037707958370447,
+          "subsequent_s": 0.05166016810107976
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: A2Cec",
+          "expected": "A2Cec",
+          "answer": "A2Cec",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.010922832996584475,
+          "subsequent_s": 0.039050834137015045
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: cB8EE",
+          "expected": "cB8EE",
+          "answer": "cB8EE",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.009807417052797973,
+          "subsequent_s": 0.045552333001978695
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: AFccA",
+          "expected": "AFccA",
+          "answer": "AFccA",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.00934300001244992,
+          "subsequent_s": 0.030719415983185172
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 992eB",
+          "expected": "992eB",
+          "answer": "992eB",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.009117541019804776,
+          "subsequent_s": 0.03363866591826081
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EFaC",
+          "expected": "2EFaC",
+          "answer": "2EFaC",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.009838750003837049,
+          "subsequent_s": 0.03944266715552658
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: F7bcD",
+          "expected": "F7bcD",
+          "answer": "F7bcD",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.011292500072158873,
+          "subsequent_s": 0.046408626018092036
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dAcAe",
+          "expected": "dAcAe",
+          "answer": "dAcAe",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.009854167001321912,
+          "subsequent_s": 0.03921250009443611
+        }
+      ],
+      "correct": 46,
+      "elapsed_s": 2.5822422499768436,
+      "params": 354483968
+    },
+    "skip": {
+      "bpb": 1.3232259071389716,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "Give only the sum of 38 and 5.",
+          "expected": "43",
+          "answer": "The sum of 38 and 5 is 43.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014997582999058068,
+          "subsequent_s": 0.22674904379528016
+        },
+        {
+          "prompt": "Give only the sum of 36 and 10.",
+          "expected": "46",
+          "answer": "The sum of 36 and 10 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014876000001095235,
+          "subsequent_s": 0.2798768342472613
+        },
+        {
+          "prompt": "Give only the sum of 12 and 19.",
+          "expected": "31",
+          "answer": "The sum of 12 and 19 is 31.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01531770802102983,
+          "subsequent_s": 0.24397745891474187
+        },
+        {
+          "prompt": "Give only the sum of 15 and 15.",
+          "expected": "30",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014727249974384904,
+          "subsequent_s": 0.30345037719234824
+        },
+        {
+          "prompt": "Give only the sum of 27 and 15.",
+          "expected": "42",
+          "answer": "The sum of 27 and 15 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01616624998860061,
+          "subsequent_s": 0.2431871237931773
+        },
+        {
+          "prompt": "Give only the sum of 29 and 13.",
+          "expected": "42",
+          "answer": "The sum of 29 and 13 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01685695897322148,
+          "subsequent_s": 0.22303145611658692
+        },
+        {
+          "prompt": "Give only the sum of 23 and 19.",
+          "expected": "42",
+          "answer": "The sum of 23 and 19 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014396667014807463,
+          "subsequent_s": 0.24129708413966
+        },
+        {
+          "prompt": "Give only the sum of 27 and 18.",
+          "expected": "45",
+          "answer": "The sum of 27 and 18 is 45.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015862082946114242,
+          "subsequent_s": 0.26370925025548786
+        },
+        {
+          "prompt": "Give only the sum of 16 and 21.",
+          "expected": "37",
+          "answer": "The sum of 16 and 21 is 37.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015352749964222312,
+          "subsequent_s": 0.2531214209739119
+        },
+        {
+          "prompt": "Give only the sum of 34 and 8.",
+          "expected": "42",
+          "answer": "The sum of 34 and 8 is 42.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01788558403495699,
+          "subsequent_s": 0.23181733407545835
+        },
+        {
+          "prompt": "Give only the sum of 30 and 16.",
+          "expected": "46",
+          "answer": "The sum of 30 and 16 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01614512491505593,
+          "subsequent_s": 0.2484791656024754
+        },
+        {
+          "prompt": "Give only the sum of 25 and 5.",
+          "expected": "30",
+          "answer": "The sum of 25 and 5 is 30.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.015412957989610732,
+          "subsequent_s": 0.2220685405191034
+        },
+        {
+          "prompt": "Give only the sum of 41 and 21.",
+          "expected": "62",
+          "answer": "The sum of 41 and 21 is 62.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01717829203698784,
+          "subsequent_s": 0.2513978338101879
+        },
+        {
+          "prompt": "Give only the sum of 18 and 10.",
+          "expected": "28",
+          "answer": "The sum of 18 and 10 is 28.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.016979249892756343,
+          "subsequent_s": 0.25976937427185476
+        },
+        {
+          "prompt": "Give only the sum of 41 and 13.",
+          "expected": "54",
+          "answer": "The sum of 41 and 13 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014549750019796193,
+          "subsequent_s": 0.2384916233131662
+        },
+        {
+          "prompt": "Give only the sum of 43 and 11.",
+          "expected": "54",
+          "answer": "The sum of 43 and 11 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015187707962468266,
+          "subsequent_s": 0.25733904365915805
+        },
+        {
+          "prompt": "Give only the sum of 34 and 6.",
+          "expected": "40",
+          "answer": "The sum of 34 and 6 is 30.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.019156667054630816,
+          "subsequent_s": 0.22244662488810718
+        },
+        {
+          "prompt": "Give only the sum of 33 and 12.",
+          "expected": "45",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015140792005695403,
+          "subsequent_s": 0.37871858198195696
+        },
+        {
+          "prompt": "Give only the sum of 31 and 22.",
+          "expected": "53",
+          "answer": "The sum of 31 and 22 is 53.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01662262505851686,
+          "subsequent_s": 0.26187179319094867
+        },
+        {
+          "prompt": "Give only the sum of 32 and 7.",
+          "expected": "39",
+          "answer": "The sum of 32 and 7 is 49.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.023613416007719934,
+          "subsequent_s": 0.23180916695855558
+        },
+        {
+          "prompt": "Give only the sum of 22 and 16.",
+          "expected": "38",
+          "answer": "The sum of 22 and 16 is 38.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.016272583045065403,
+          "subsequent_s": 0.23834633303340524
+        },
+        {
+          "prompt": "Give only the sum of 39 and 6.",
+          "expected": "45",
+          "answer": "The sum of 39 and 6 is 45.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014184625004418194,
+          "subsequent_s": 0.23586266790516675
+        },
+        {
+          "prompt": "Give only the sum of 15 and 9.",
+          "expected": "24",
+          "answer": "The sum of 15 and 9 is 24.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01798729202710092,
+          "subsequent_s": 0.22675207897555083
+        },
+        {
+          "prompt": "Give only the sum of 43 and 15.",
+          "expected": "58",
+          "answer": "The sum of 43 and 15 is 58.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014802124933339655,
+          "subsequent_s": 0.23542900069151074
+        },
+        {
+          "prompt": "Convert window to all capitals. Give only the converted word.",
+          "expected": "WINDOW",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.018020833027549088,
+          "subsequent_s": 0.15972429094836116
+        },
+        {
+          "prompt": "Convert blanket to all capitals. Give only the converted word.",
+          "expected": "BLANKET",
+          "answer": "Blanket is converted to all capitals.",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.019085166975855827,
+          "subsequent_s": 0.13908929016906768
+        },
+        {
+          "prompt": "Convert orbit to all capitals. Give only the converted word.",
+          "expected": "ORBIT",
+          "answer": "Convert orbit to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.016148249967955053,
+          "subsequent_s": 0.19058116397354752
+        },
+        {
+          "prompt": "Convert candle to all capitals. Give only the converted word.",
+          "expected": "CANDLE",
+          "answer": "Convert \"Candle\" to all uppercase letters.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.01461908407509327,
+          "subsequent_s": 0.1751120836706832
+        },
+        {
+          "prompt": "Convert sleeve to all capitals. Give only the converted word.",
+          "expected": "SLEEVE",
+          "answer": "Sleeve to All Capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.018075790954753757,
+          "subsequent_s": 0.23134087794460356
+        },
+        {
+          "prompt": "Convert basket to all capitals. Give only the converted word.",
+          "expected": "BASKET",
+          "answer": "Basket is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.015250750002451241,
+          "subsequent_s": 0.12609908170998096
+        },
+        {
+          "prompt": "Convert glass to all capitals. Give only the converted word.",
+          "expected": "GLASS",
+          "answer": "Glass",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.015500167035497725,
+          "subsequent_s": 0.031344749964773655
+        },
+        {
+          "prompt": "Convert towel to all capitals. Give only the converted word.",
+          "expected": "TOWEL",
+          "answer": "TOWEL!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.015591584029607475,
+          "subsequent_s": 0.06470220896881074
+        },
+        {
+          "prompt": "Convert dust to all capitals. Give only the converted word.",
+          "expected": "DUST",
+          "answer": "Dust to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.016705957939848304,
+          "subsequent_s": 0.0960908328415826
+        },
+        {
+          "prompt": "Convert milk to all capitals. Give only the converted word.",
+          "expected": "MILK",
+          "answer": "Milk!",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.016022457974031568,
+          "subsequent_s": 0.04415866709314287
+        },
+        {
+          "prompt": "Convert dawn to all capitals. Give only the converted word.",
+          "expected": "DAWN",
+          "answer": "Dawn is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.016057041939347982,
+          "subsequent_s": 0.15561408607754856
+        },
+        {
+          "prompt": "Convert crown to all capitals. Give only the converted word.",
+          "expected": "CROWN",
+          "answer": "Crown",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.014198499964550138,
+          "subsequent_s": 0.030993957887403667
+        },
+        {
+          "prompt": "Convert sphere to all capitals. Give only the converted word.",
+          "expected": "SPHERE",
+          "answer": "Sphere to All Capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 14,
+          "first_s": 0.015456416993401945,
+          "subsequent_s": 0.2148616649210453
+        },
+        {
+          "prompt": "Convert frame to all capitals. Give only the converted word.",
+          "expected": "FRAME",
+          "answer": "I'm ready to assist you with your text conversion.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.015421665972098708,
+          "subsequent_s": 0.1699980410048738
+        },
+        {
+          "prompt": "Convert pond to all capitals. Give only the converted word.",
+          "expected": "POND",
+          "answer": "Pond -> POND",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.015596083016134799,
+          "subsequent_s": 0.08060820994433016
+        },
+        {
+          "prompt": "Convert panel to all capitals. Give only the converted word.",
+          "expected": "PANEL",
+          "answer": "Panel to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016146874986588955,
+          "subsequent_s": 0.19192450016271323
+        },
+        {
+          "prompt": "Convert spoke to all capitals. Give only the converted word.",
+          "expected": "SPOKE",
+          "answer": "Spoke to all capitals.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.019516750006005168,
+          "subsequent_s": 0.09275850001722574
+        },
+        {
+          "prompt": "Convert clasp to all capitals. Give only the converted word.",
+          "expected": "CLASP",
+          "answer": "Clasp",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.015505542047321796,
+          "subsequent_s": 0.028228666982613504
+        },
+        {
+          "prompt": "Convert coin to all capitals. Give only the converted word.",
+          "expected": "COIN",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.014038000022992492,
+          "subsequent_s": 0.15326475002802908
+        },
+        {
+          "prompt": "Convert wheel to all capitals. Give only the converted word.",
+          "expected": "WHEEL",
+          "answer": "Wheel to All Caps",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.01427562499884516,
+          "subsequent_s": 0.07538687495980412
+        },
+        {
+          "prompt": "Convert park to all capitals. Give only the converted word.",
+          "expected": "PARK",
+          "answer": "Park -> Park\n\nPark -> Park",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.015447124955244362,
+          "subsequent_s": 0.1259967511286959
+        },
+        {
+          "prompt": "Convert bone to all capitals. Give only the converted word.",
+          "expected": "BONE",
+          "answer": "bone",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.014235583017580211,
+          "subsequent_s": 0.01760458294302225
+        },
+        {
+          "prompt": "Convert scale to all capitals. Give only the converted word.",
+          "expected": "SCALE",
+          "answer": "Scale to All Caps. Give only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.01595629204530269,
+          "subsequent_s": 0.17667700024321675
+        },
+        {
+          "prompt": "Convert bench to all capitals. Give only the converted word.",
+          "expected": "BENCH",
+          "answer": "Bench",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.015944290906190872,
+          "subsequent_s": 0.03154308395460248
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ff2Fd",
+          "expected": "ff2Fd",
+          "answer": "ff2Fd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014226707979105413,
+          "subsequent_s": 0.059458666015416384
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: acEaA",
+          "expected": "acEaA",
+          "answer": "I'm ready to assist you with your programming needs. Can you please provide the code you need help",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014351791003718972,
+          "subsequent_s": 0.2851214169058949
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: bCC9F",
+          "expected": "bCC9F",
+          "answer": "bCC9F",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015373667003586888,
+          "subsequent_s": 0.05997841618955135
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 82dFd",
+          "expected": "82dFd",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.01655108400154859,
+          "subsequent_s": 0.171052499092184
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 92a7f",
+          "expected": "92a7f",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.021031874930486083,
+          "subsequent_s": 0.17793983314186335
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACeAD",
+          "expected": "ACeAD",
+          "answer": "ACeAD",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.01443995803128928,
+          "subsequent_s": 0.04823562502861023
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 8BeEd",
+          "expected": "8BeEd",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.015633041970431805,
+          "subsequent_s": 0.17080491699744016
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 7Beda",
+          "expected": "7Beda",
+          "answer": "7Beda",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.017124167061410844,
+          "subsequent_s": 0.08982462517451495
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dfBEC",
+          "expected": "dfBEC",
+          "answer": "dfBEC",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.028649874962866306,
+          "subsequent_s": 0.06777145806699991
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EdfC",
+          "expected": "2EdfC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.01652254199143499,
+          "subsequent_s": 0.17032470810227096
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 9Dd8a",
+          "expected": "9Dd8a",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014064291026443243,
+          "subsequent_s": 0.15723995922598988
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACF2c",
+          "expected": "ACF2c",
+          "answer": "ACF2c",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014642207999713719,
+          "subsequent_s": 0.056422333931550384
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: aEBa8",
+          "expected": "aEBa8",
+          "answer": "aEBa8",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.013430124963633716,
+          "subsequent_s": 0.0556627499172464
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: d2d9c",
+          "expected": "d2d9c",
+          "answer": "d2d9c",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.015997208072803915,
+          "subsequent_s": 0.09583308186847717
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: CaCbB",
+          "expected": "CaCbB",
+          "answer": "CaCbB",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015383040998131037,
+          "subsequent_s": 0.06221208302304149
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: B827A",
+          "expected": "B827A",
+          "answer": "B827A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.015727541991509497,
+          "subsequent_s": 0.0769309998722747
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: e7b9A",
+          "expected": "e7b9A",
+          "answer": "e7b9A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.014711749972775578,
+          "subsequent_s": 0.06955795793328434
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: A2Cec",
+          "expected": "A2Cec",
+          "answer": "A2Cec",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015083125093951821,
+          "subsequent_s": 0.05778458307031542
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: cB8EE",
+          "expected": "cB8EE",
+          "answer": "cB8EB",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.013890958041884005,
+          "subsequent_s": 0.07488170778378844
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: AFccA",
+          "expected": "AFccA",
+          "answer": "AFCCA",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.013696916052140296,
+          "subsequent_s": 0.04341566690709442
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 992eB",
+          "expected": "992eB",
+          "answer": "992eB",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.013812541961669922,
+          "subsequent_s": 0.07381095876917243
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EFaC",
+          "expected": "2EFaC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016466833068989217,
+          "subsequent_s": 0.16178329032845795
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: F7bcD",
+          "expected": "F7bcD",
+          "answer": "F7bcD",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014202874968759716,
+          "subsequent_s": 0.058894751011393964
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dAcAe",
+          "expected": "dAcAe",
+          "answer": "dAcAe",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.013908624998293817,
+          "subsequent_s": 0.0626250000204891
+        }
+      ],
+      "correct": 15,
+      "elapsed_s": 12.482994250021875,
+      "params": 359364480
+    },
+    "transplant": {
+      "bpb": 1.3203634846996204,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "Give only the sum of 38 and 5.",
+          "expected": "43",
+          "answer": "The sum of 38 and 5 is 43.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.013866459019482136,
+          "subsequent_s": 0.20843699993565679
+        },
+        {
+          "prompt": "Give only the sum of 36 and 10.",
+          "expected": "46",
+          "answer": "The sum of 36 and 10 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014540875097736716,
+          "subsequent_s": 0.21980845590587705
+        },
+        {
+          "prompt": "Give only the sum of 12 and 19.",
+          "expected": "31",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to provide the sum of",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014044375042431056,
+          "subsequent_s": 0.2814347109524533
+        },
+        {
+          "prompt": "Give only the sum of 15 and 15.",
+          "expected": "30",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01475037494674325,
+          "subsequent_s": 0.28213774727191776
+        },
+        {
+          "prompt": "Give only the sum of 27 and 15.",
+          "expected": "42",
+          "answer": "The sum of 27 and 15 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015125790960155427,
+          "subsequent_s": 0.22543620795477182
+        },
+        {
+          "prompt": "Give only the sum of 29 and 13.",
+          "expected": "42",
+          "answer": "The sum of 29 and 13 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01381504104938358,
+          "subsequent_s": 0.22357741522137076
+        },
+        {
+          "prompt": "Give only the sum of 23 and 19.",
+          "expected": "42",
+          "answer": "The sum of 23 and 19 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.013962042052298784,
+          "subsequent_s": 0.224326083320193
+        },
+        {
+          "prompt": "Give only the sum of 27 and 18.",
+          "expected": "45",
+          "answer": "The sum of 27 and 18 is 45.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014359041932038963,
+          "subsequent_s": 0.22180125094018877
+        },
+        {
+          "prompt": "Give only the sum of 16 and 21.",
+          "expected": "37",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to provide the sum of",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.013903541956096888,
+          "subsequent_s": 0.30139329202938825
+        },
+        {
+          "prompt": "Give only the sum of 34 and 8.",
+          "expected": "42",
+          "answer": "The sum of 34 and 8 is 42.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01490125001873821,
+          "subsequent_s": 0.2326825849013403
+        },
+        {
+          "prompt": "Give only the sum of 30 and 16.",
+          "expected": "46",
+          "answer": "The sum of 30 and 16 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014208042062819004,
+          "subsequent_s": 0.24535920575726777
+        },
+        {
+          "prompt": "Give only the sum of 25 and 5.",
+          "expected": "30",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01590154191944748,
+          "subsequent_s": 0.30149546079337597
+        },
+        {
+          "prompt": "Give only the sum of 41 and 21.",
+          "expected": "62",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01639170804992318,
+          "subsequent_s": 0.2921358747407794
+        },
+        {
+          "prompt": "Give only the sum of 18 and 10.",
+          "expected": "28",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014246625010855496,
+          "subsequent_s": 0.2901219568448141
+        },
+        {
+          "prompt": "Give only the sum of 41 and 13.",
+          "expected": "54",
+          "answer": "The sum of 41 and 13 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015611457987688482,
+          "subsequent_s": 0.2301207052078098
+        },
+        {
+          "prompt": "Give only the sum of 43 and 11.",
+          "expected": "54",
+          "answer": "The sum of 43 and 11 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.013909250032156706,
+          "subsequent_s": 0.2890602492261678
+        },
+        {
+          "prompt": "Give only the sum of 34 and 6.",
+          "expected": "40",
+          "answer": "The sum of 34 and 6 is 30.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.013999999966472387,
+          "subsequent_s": 0.216308000148274
+        },
+        {
+          "prompt": "Give only the sum of 33 and 12.",
+          "expected": "45",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.017852499964646995,
+          "subsequent_s": 0.3025823710486293
+        },
+        {
+          "prompt": "Give only the sum of 31 and 22.",
+          "expected": "53",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014012500061653554,
+          "subsequent_s": 0.3006494559813291
+        },
+        {
+          "prompt": "Give only the sum of 32 and 7.",
+          "expected": "39",
+          "answer": "The sum of 32 and 7 is 39.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014556500012986362,
+          "subsequent_s": 0.21980883390642703
+        },
+        {
+          "prompt": "Give only the sum of 22 and 16.",
+          "expected": "38",
+          "answer": "The sum of 22 and 16 is 38.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015890375012531877,
+          "subsequent_s": 0.23693866725079715
+        },
+        {
+          "prompt": "Give only the sum of 39 and 6.",
+          "expected": "45",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015511499950662255,
+          "subsequent_s": 0.29670404293574393
+        },
+        {
+          "prompt": "Give only the sum of 15 and 9.",
+          "expected": "24",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014878874993883073,
+          "subsequent_s": 0.2991095829056576
+        },
+        {
+          "prompt": "Give only the sum of 43 and 15.",
+          "expected": "58",
+          "answer": "The sum of 43 and 15 is 58.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014075124985538423,
+          "subsequent_s": 0.23551358515396714
+        },
+        {
+          "prompt": "Convert window to all capitals. Give only the converted word.",
+          "expected": "WINDOW",
+          "answer": "I'm sorry for the misunderstanding, but as an AI, I don't have the ability to convert",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.017593375057913363,
+          "subsequent_s": 0.3319215828087181
+        },
+        {
+          "prompt": "Convert blanket to all capitals. Give only the converted word.",
+          "expected": "BLANKET",
+          "answer": "Blanket is converted to all capitals.",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.016198417055420578,
+          "subsequent_s": 0.16843129333574325
+        },
+        {
+          "prompt": "Convert orbit to all capitals. Give only the converted word.",
+          "expected": "ORBIT",
+          "answer": "Convert orbit to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.016244916012510657,
+          "subsequent_s": 0.20976095797959715
+        },
+        {
+          "prompt": "Convert candle to all capitals. Give only the converted word.",
+          "expected": "CANDLE",
+          "answer": "Convert the word \"candle\" to all capital letters.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.014284208067692816,
+          "subsequent_s": 0.2049360831733793
+        },
+        {
+          "prompt": "Convert sleeve to all capitals. Give only the converted word.",
+          "expected": "SLEEVE",
+          "answer": "Sleeve to All Capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014540041913278401,
+          "subsequent_s": 0.21508579212240875
+        },
+        {
+          "prompt": "Convert basket to all capitals. Give only the converted word.",
+          "expected": "BASKET",
+          "answer": "Basket -> Basket\n\nBasket -> Basket\n\nBasket -> Basket",
+          "correct": false,
+          "steps": 17,
+          "first_s": 0.014088124968111515,
+          "subsequent_s": 0.2566206268966198
+        },
+        {
+          "prompt": "Convert glass to all capitals. Give only the converted word.",
+          "expected": "GLASS",
+          "answer": "Glass",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.016352875041775405,
+          "subsequent_s": 0.033300291979685426
+        },
+        {
+          "prompt": "Convert towel to all capitals. Give only the converted word.",
+          "expected": "TOWEL",
+          "answer": "TOWEL!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.016561000025831163,
+          "subsequent_s": 0.06582879088819027
+        },
+        {
+          "prompt": "Convert dust to all capitals. Give only the converted word.",
+          "expected": "DUST",
+          "answer": "Dust to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.01602308393921703,
+          "subsequent_s": 0.09636562503874302
+        },
+        {
+          "prompt": "Convert milk to all capitals. Give only the converted word.",
+          "expected": "MILK",
+          "answer": "Milk!",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.014211707981303334,
+          "subsequent_s": 0.04850404104217887
+        },
+        {
+          "prompt": "Convert dawn to all capitals. Give only the converted word.",
+          "expected": "DAWN",
+          "answer": "Dawn is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.01752758410293609,
+          "subsequent_s": 0.12624599784612656
+        },
+        {
+          "prompt": "Convert crown to all capitals. Give only the converted word.",
+          "expected": "CROWN",
+          "answer": "Crown",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.014478542027063668,
+          "subsequent_s": 0.032109374878928065
+        },
+        {
+          "prompt": "Convert sphere to all capitals. Give only the converted word.",
+          "expected": "SPHERE",
+          "answer": "Sphere to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.017930958070792258,
+          "subsequent_s": 0.1016302501084283
+        },
+        {
+          "prompt": "Convert frame to all capitals. Give only the converted word.",
+          "expected": "FRAME",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.017700874945148826,
+          "subsequent_s": 0.17649816698394716
+        },
+        {
+          "prompt": "Convert pond to all capitals. Give only the converted word.",
+          "expected": "POND",
+          "answer": "Pond -> POND",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.01844295801129192,
+          "subsequent_s": 0.09812374995090067
+        },
+        {
+          "prompt": "Convert panel to all capitals. Give only the converted word.",
+          "expected": "PANEL",
+          "answer": "Panel to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.017975166090764105,
+          "subsequent_s": 0.1860096249729395
+        },
+        {
+          "prompt": "Convert spoke to all capitals. Give only the converted word.",
+          "expected": "SPOKE",
+          "answer": "Spoke to all capitals.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.016298417001962662,
+          "subsequent_s": 0.09171904099639505
+        },
+        {
+          "prompt": "Convert clasp to all capitals. Give only the converted word.",
+          "expected": "CLASP",
+          "answer": "Clasp",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.017032750067301095,
+          "subsequent_s": 0.028706292156130075
+        },
+        {
+          "prompt": "Convert coin to all capitals. Give only the converted word.",
+          "expected": "COIN",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01403620804194361,
+          "subsequent_s": 0.16441341897007078
+        },
+        {
+          "prompt": "Convert wheel to all capitals. Give only the converted word.",
+          "expected": "WHEEL",
+          "answer": "Wheel to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.016339332913048565,
+          "subsequent_s": 0.11270458495710045
+        },
+        {
+          "prompt": "Convert park to all capitals. Give only the converted word.",
+          "expected": "PARK",
+          "answer": "Park -> Park\n\nI'm ready to assist you with any language-related questions or tasks.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01791337493341416,
+          "subsequent_s": 0.311235248693265
+        },
+        {
+          "prompt": "Convert bone to all capitals. Give only the converted word.",
+          "expected": "BONE",
+          "answer": "bone",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.01410829194355756,
+          "subsequent_s": 0.014231499982997775
+        },
+        {
+          "prompt": "Convert scale to all capitals. Give only the converted word.",
+          "expected": "SCALE",
+          "answer": "Scale to All Caps",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.01449674996547401,
+          "subsequent_s": 0.06169987597968429
+        },
+        {
+          "prompt": "Convert bench to all capitals. Give only the converted word.",
+          "expected": "BENCH",
+          "answer": "Bench",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.014818958006799221,
+          "subsequent_s": 0.03339487500488758
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ff2Fd",
+          "expected": "ff2Fd",
+          "answer": "ff2Fd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.018558167037554085,
+          "subsequent_s": 0.07069149904418737
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: acEaA",
+          "expected": "acEaA",
+          "answer": "I'm ready to assist you with your programming needs. Can you please provide the code you need help",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.0181231249589473,
+          "subsequent_s": 0.3118977921549231
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: bCC9F",
+          "expected": "bCC9F",
+          "answer": "bCC9F",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.016738499980419874,
+          "subsequent_s": 0.07528675009962171
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 82dFd",
+          "expected": "82dFd",
+          "answer": "I'm ready to assist you with your programming needs. Can you please provide the code you need help",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.028922000085003674,
+          "subsequent_s": 0.32680875016376376
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 92a7f",
+          "expected": "92a7f",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.018704541958868504,
+          "subsequent_s": 0.19655070616863668
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACeAD",
+          "expected": "ACeAD",
+          "answer": "ACeAD",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.016640499932691455,
+          "subsequent_s": 0.058945499011315405
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 8BeEd",
+          "expected": "8BeEd",
+          "answer": "I'm ready to assist you with your programming needs. Can you please provide the code you need help",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.020423916983418167,
+          "subsequent_s": 0.32406054192688316
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 7Beda",
+          "expected": "7Beda",
+          "answer": "7Beda",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.02105500001925975,
+          "subsequent_s": 0.04954908392392099
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dfBEC",
+          "expected": "dfBEC",
+          "answer": "dfBEC",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.01587533298879862,
+          "subsequent_s": 0.05123116704635322
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EdfC",
+          "expected": "2EdfC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.01692162500694394,
+          "subsequent_s": 0.18879495770670474
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 9Dd8a",
+          "expected": "9Dd8a",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016380000044591725,
+          "subsequent_s": 0.1921700439415872
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACF2c",
+          "expected": "ACF2c",
+          "answer": "ACF2c",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01658712502103299,
+          "subsequent_s": 0.07165516703389585
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: aEBa8",
+          "expected": "aEBa8",
+          "answer": "aEBa8",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.017151416977867484,
+          "subsequent_s": 0.0657295830314979
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: d2d9c",
+          "expected": "d2d9c",
+          "answer": "d2d9c",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.016795999952591956,
+          "subsequent_s": 0.07948583411052823
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: CaCbB",
+          "expected": "CaCbB",
+          "answer": "CaCbB",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01612074999138713,
+          "subsequent_s": 0.061747290776111186
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: B827A",
+          "expected": "B827A",
+          "answer": "B827A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.0159737499197945,
+          "subsequent_s": 0.0822957499185577
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: e7b9A",
+          "expected": "e7b9A",
+          "answer": "e7b9A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.017122833989560604,
+          "subsequent_s": 0.08281050203368068
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: A2Cec",
+          "expected": "A2Cec",
+          "answer": "A2Cec",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.016580875031650066,
+          "subsequent_s": 0.06649924989324063
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: cB8EE",
+          "expected": "cB8EE",
+          "answer": "cB8EB",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.01594187505543232,
+          "subsequent_s": 0.0810350829269737
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: AFccA",
+          "expected": "AFccA",
+          "answer": "AFCCA",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.01608612504787743,
+          "subsequent_s": 0.05513233400415629
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 992eB",
+          "expected": "992eB",
+          "answer": "992eB",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.01489995897281915,
+          "subsequent_s": 0.08966183301527053
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EFaC",
+          "expected": "2EFaC",
+          "answer": "I'm ready to assist you with your programming needs. Can you please provide the code you need help",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.019626082968898118,
+          "subsequent_s": 0.3102850397117436
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: F7bcD",
+          "expected": "F7bcD",
+          "answer": "F7bcD",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014488250017166138,
+          "subsequent_s": 0.0711369588971138
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dAcAe",
+          "expected": "dAcAe",
+          "answer": "dAcAe",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014729958027601242,
+          "subsequent_s": 0.06912966596428305
+        }
+      ],
+      "correct": 15,
+      "elapsed_s": 13.637440374935977,
+      "params": 363561856
+    },
+    "shuffled-41": {
+      "bpb": 1.319889658296091,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "Give only the sum of 38 and 5.",
+          "expected": "43",
+          "answer": "The sum of 38 and 5 is 43.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.016654832987114787,
+          "subsequent_s": 0.2330690441885963
+        },
+        {
+          "prompt": "Give only the sum of 36 and 10.",
+          "expected": "46",
+          "answer": "The sum of 36 and 10 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01714479096699506,
+          "subsequent_s": 0.24382091802544892
+        },
+        {
+          "prompt": "Give only the sum of 12 and 19.",
+          "expected": "31",
+          "answer": "The sum of 12 and 19 is 31.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.016161291976459324,
+          "subsequent_s": 0.24930104007944465
+        },
+        {
+          "prompt": "Give only the sum of 15 and 15.",
+          "expected": "30",
+          "answer": "15",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.01585870806593448,
+          "subsequent_s": 0.030179584049619734
+        },
+        {
+          "prompt": "Give only the sum of 27 and 15.",
+          "expected": "42",
+          "answer": "The sum of 27 and 15 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.016992999939247966,
+          "subsequent_s": 0.24182991695124656
+        },
+        {
+          "prompt": "Give only the sum of 29 and 13.",
+          "expected": "42",
+          "answer": "The sum of 29 and 13 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015375541988760233,
+          "subsequent_s": 0.2511195426341146
+        },
+        {
+          "prompt": "Give only the sum of 23 and 19.",
+          "expected": "42",
+          "answer": "The sum of 23 and 19 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01585595798678696,
+          "subsequent_s": 0.24057383509352803
+        },
+        {
+          "prompt": "Give only the sum of 27 and 18.",
+          "expected": "45",
+          "answer": "The sum of 27 and 18 is 45.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01715774997137487,
+          "subsequent_s": 0.2541789987590164
+        },
+        {
+          "prompt": "Give only the sum of 16 and 21.",
+          "expected": "37",
+          "answer": "The sum of 16 and 21 is 37.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014880166971124709,
+          "subsequent_s": 0.25203196005895734
+        },
+        {
+          "prompt": "Give only the sum of 34 and 8.",
+          "expected": "42",
+          "answer": "The sum of 34 and 8 is 42.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.016076624975539744,
+          "subsequent_s": 0.22890050010755658
+        },
+        {
+          "prompt": "Give only the sum of 30 and 16.",
+          "expected": "46",
+          "answer": "The sum of 30 and 16 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01749770890455693,
+          "subsequent_s": 0.25740283529739827
+        },
+        {
+          "prompt": "Give only the sum of 25 and 5.",
+          "expected": "30",
+          "answer": "The sum of 25 and 5 is 30.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01531937497202307,
+          "subsequent_s": 0.22279308282304555
+        },
+        {
+          "prompt": "Give only the sum of 41 and 21.",
+          "expected": "62",
+          "answer": "The sum of 41 and 21 is 62.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01637920900247991,
+          "subsequent_s": 0.2537560414057225
+        },
+        {
+          "prompt": "Give only the sum of 18 and 10.",
+          "expected": "28",
+          "answer": "The sum of 18 and 10 is 28.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014648917014710605,
+          "subsequent_s": 0.23754333390388638
+        },
+        {
+          "prompt": "Give only the sum of 41 and 13.",
+          "expected": "54",
+          "answer": "The sum of 41 and 13 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.02011916704941541,
+          "subsequent_s": 0.23755350220017135
+        },
+        {
+          "prompt": "Give only the sum of 43 and 11.",
+          "expected": "54",
+          "answer": "The sum of 43 and 11 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014092541998252273,
+          "subsequent_s": 0.2567704558605328
+        },
+        {
+          "prompt": "Give only the sum of 34 and 6.",
+          "expected": "40",
+          "answer": "The sum of 34 and 6 is 30.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.017543624970130622,
+          "subsequent_s": 0.22792924905661494
+        },
+        {
+          "prompt": "Give only the sum of 33 and 12.",
+          "expected": "45",
+          "answer": "The sum of 33 and 12 is 45.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.022203749977052212,
+          "subsequent_s": 0.23563025170005858
+        },
+        {
+          "prompt": "Give only the sum of 31 and 22.",
+          "expected": "53",
+          "answer": "The sum of 31 and 22 is 53.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015929915942251682,
+          "subsequent_s": 0.22981712431646883
+        },
+        {
+          "prompt": "Give only the sum of 32 and 7.",
+          "expected": "39",
+          "answer": "The sum of 32 and 7 is 39.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014645709074102342,
+          "subsequent_s": 0.2182345420587808
+        },
+        {
+          "prompt": "Give only the sum of 22 and 16.",
+          "expected": "38",
+          "answer": "The sum of 22 and 16 is 38.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.017374832998029888,
+          "subsequent_s": 0.2354890019632876
+        },
+        {
+          "prompt": "Give only the sum of 39 and 6.",
+          "expected": "45",
+          "answer": "The sum of 39 and 6 is 45.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014135541045106947,
+          "subsequent_s": 0.22960420628078282
+        },
+        {
+          "prompt": "Give only the sum of 15 and 9.",
+          "expected": "24",
+          "answer": "The sum of 15 and 9 is 24.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.015082875033840537,
+          "subsequent_s": 0.23605679417960346
+        },
+        {
+          "prompt": "Give only the sum of 43 and 15.",
+          "expected": "58",
+          "answer": "The sum of 43 and 15 is 58.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01426891703158617,
+          "subsequent_s": 0.22240103990770876
+        },
+        {
+          "prompt": "Convert window to all capitals. Give only the converted word.",
+          "expected": "WINDOW",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to convert text to all",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.013919707969762385,
+          "subsequent_s": 0.2767104981467128
+        },
+        {
+          "prompt": "Convert blanket to all capitals. Give only the converted word.",
+          "expected": "BLANKET",
+          "answer": "Blanket is converted to all capitals.",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.01410758402198553,
+          "subsequent_s": 0.13522437505889684
+        },
+        {
+          "prompt": "Convert orbit to all capitals. Give only the converted word.",
+          "expected": "ORBIT",
+          "answer": "Convert orbit to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.014299207949079573,
+          "subsequent_s": 0.19168445805553347
+        },
+        {
+          "prompt": "Convert candle to all capitals. Give only the converted word.",
+          "expected": "CANDLE",
+          "answer": "CANDLE!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.014193583047017455,
+          "subsequent_s": 0.05702091695275158
+        },
+        {
+          "prompt": "Convert sleeve to all capitals. Give only the converted word.",
+          "expected": "SLEEVE",
+          "answer": "Sleeve to all capitals.",
+          "correct": false,
+          "steps": 8,
+          "first_s": 0.013841542066074908,
+          "subsequent_s": 0.10331066697835922
+        },
+        {
+          "prompt": "Convert basket to all capitals. Give only the converted word.",
+          "expected": "BASKET",
+          "answer": "Basket -> Basket\n\nBasket -> Basket",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.014749749912880361,
+          "subsequent_s": 0.15781745803542435
+        },
+        {
+          "prompt": "Convert glass to all capitals. Give only the converted word.",
+          "expected": "GLASS",
+          "answer": "Glass",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.015625083004124463,
+          "subsequent_s": 0.030832334072329104
+        },
+        {
+          "prompt": "Convert towel to all capitals. Give only the converted word.",
+          "expected": "TOWEL",
+          "answer": "TOWEL!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.014598042005673051,
+          "subsequent_s": 0.06881762517150491
+        },
+        {
+          "prompt": "Convert dust to all capitals. Give only the converted word.",
+          "expected": "DUST",
+          "answer": "DUST TO ALL CAPITAL. Give only the converted word.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014627457945607603,
+          "subsequent_s": 0.22187541925814003
+        },
+        {
+          "prompt": "Convert milk to all capitals. Give only the converted word.",
+          "expected": "MILK",
+          "answer": "Milk!",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.015930332941934466,
+          "subsequent_s": 0.04523725004401058
+        },
+        {
+          "prompt": "Convert dawn to all capitals. Give only the converted word.",
+          "expected": "DAWN",
+          "answer": "Dawn is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.01542991609312594,
+          "subsequent_s": 0.12906633177772164
+        },
+        {
+          "prompt": "Convert crown to all capitals. Give only the converted word.",
+          "expected": "CROWN",
+          "answer": "Crown",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.01837566599715501,
+          "subsequent_s": 0.034371082903817296
+        },
+        {
+          "prompt": "Convert sphere to all capitals. Give only the converted word.",
+          "expected": "SPHERE",
+          "answer": "Sphere to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.014458000077866018,
+          "subsequent_s": 0.0929044159129262
+        },
+        {
+          "prompt": "Convert frame to all capitals. Give only the converted word.",
+          "expected": "FRAME",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.016552707995288074,
+          "subsequent_s": 0.1587606251705438
+        },
+        {
+          "prompt": "Convert pond to all capitals. Give only the converted word.",
+          "expected": "POND",
+          "answer": "Pond -> POND",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.016350124962627888,
+          "subsequent_s": 0.08210687292739749
+        },
+        {
+          "prompt": "Convert panel to all capitals. Give only the converted word.",
+          "expected": "PANEL",
+          "answer": "Panel to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014150875038467348,
+          "subsequent_s": 0.17114833288360387
+        },
+        {
+          "prompt": "Convert spoke to all capitals. Give only the converted word.",
+          "expected": "SPOKE",
+          "answer": "Spoke to all capitals.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.01670241600368172,
+          "subsequent_s": 0.09012233302928507
+        },
+        {
+          "prompt": "Convert clasp to all capitals. Give only the converted word.",
+          "expected": "CLASP",
+          "answer": "Clasp",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.015977125032804906,
+          "subsequent_s": 0.0285135000012815
+        },
+        {
+          "prompt": "Convert coin to all capitals. Give only the converted word.",
+          "expected": "COIN",
+          "answer": "Convert coin to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.014144707936793566,
+          "subsequent_s": 0.19203500088769943
+        },
+        {
+          "prompt": "Convert wheel to all capitals. Give only the converted word.",
+          "expected": "WHEEL",
+          "answer": "Wheel to All",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.016520709032192826,
+          "subsequent_s": 0.06678012409247458
+        },
+        {
+          "prompt": "Convert park to all capitals. Give only the converted word.",
+          "expected": "PARK",
+          "answer": "Park -> Park\n\nPark -> Park",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.01691220805514604,
+          "subsequent_s": 0.13022662524599582
+        },
+        {
+          "prompt": "Convert bone to all capitals. Give only the converted word.",
+          "expected": "BONE",
+          "answer": "BONE TO ALL CAPITAL.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.01681154198013246,
+          "subsequent_s": 0.13547883392311633
+        },
+        {
+          "prompt": "Convert scale to all capitals. Give only the converted word.",
+          "expected": "SCALE",
+          "answer": "Scale to All Capitals",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.014960833010263741,
+          "subsequent_s": 0.08283916814252734
+        },
+        {
+          "prompt": "Convert bench to all capitals. Give only the converted word.",
+          "expected": "BENCH",
+          "answer": "Bench",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.014605292002670467,
+          "subsequent_s": 0.03239829104859382
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ff2Fd",
+          "expected": "ff2Fd",
+          "answer": "ff2Fd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.020090291975066066,
+          "subsequent_s": 0.06324766704346985
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: acEaA",
+          "expected": "acEaA",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016527124913409352,
+          "subsequent_s": 0.18290750088635832
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: bCC9F",
+          "expected": "bCC9F",
+          "answer": "bCC9F",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015770375030115247,
+          "subsequent_s": 0.06759241700638086
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 82dFd",
+          "expected": "82dFd",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014303750009275973,
+          "subsequent_s": 0.21769512817263603
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 92a7f",
+          "expected": "92a7f",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.015951666049659252,
+          "subsequent_s": 0.18804883514530957
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACeAD",
+          "expected": "ACeAD",
+          "answer": "ACeAD",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.016424000030383468,
+          "subsequent_s": 0.04605204192921519
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 8BeEd",
+          "expected": "8BeEd",
+          "answer": "8BeEd",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.015437875059433281,
+          "subsequent_s": 0.05109745904337615
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 7Beda",
+          "expected": "7Beda",
+          "answer": "7Beda",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.015121042029932141,
+          "subsequent_s": 0.04652866697870195
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dfBEC",
+          "expected": "dfBEC",
+          "answer": "dfBEC",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.014335792046040297,
+          "subsequent_s": 0.04939041496254504
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EdfC",
+          "expected": "2EdfC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014737625024281442,
+          "subsequent_s": 0.1924503737827763
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 9Dd8a",
+          "expected": "9Dd8a",
+          "answer": "9Dd8a",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.01759174990002066,
+          "subsequent_s": 0.08532566716894507
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACF2c",
+          "expected": "ACF2c",
+          "answer": "ACF2c",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.018841957906261086,
+          "subsequent_s": 0.06207641586661339
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: aEBa8",
+          "expected": "aEBa8",
+          "answer": "aEBa8",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015434084110893309,
+          "subsequent_s": 0.0663113750051707
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: d2d9c",
+          "expected": "d2d9c",
+          "answer": "d2d9c",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.014346792013384402,
+          "subsequent_s": 0.0877053322037682
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: CaCbB",
+          "expected": "CaCbB",
+          "answer": "CaCbB",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015943583101034164,
+          "subsequent_s": 0.067947042058222
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: B827A",
+          "expected": "B827A",
+          "answer": "B827A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.014771334012039006,
+          "subsequent_s": 0.07939524902030826
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: e7b9A",
+          "expected": "e7b9A",
+          "answer": "e7b9A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.016201375052332878,
+          "subsequent_s": 0.08083654311485589
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: A2Cec",
+          "expected": "A2Cec",
+          "answer": "A2Cec",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.0207565410528332,
+          "subsequent_s": 0.06744270795024931
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: cB8EE",
+          "expected": "cB8EE",
+          "answer": "cB8EE",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.017262208042666316,
+          "subsequent_s": 0.0617545418208465
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: AFccA",
+          "expected": "AFccA",
+          "answer": "AFccA",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.015817250008694828,
+          "subsequent_s": 0.0513217089464888
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 992eB",
+          "expected": "992eB",
+          "answer": "992eB",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.01596837490797043,
+          "subsequent_s": 0.08186537295114249
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EFaC",
+          "expected": "2EFaC",
+          "answer": "2EFaC",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015811415971256793,
+          "subsequent_s": 0.07576191693078727
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: F7bcD",
+          "expected": "F7bcD",
+          "answer": "F7bcD",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015845458023250103,
+          "subsequent_s": 0.06844595889560878
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dAcAe",
+          "expected": "dAcAe",
+          "answer": "dAcAe",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014668666990473866,
+          "subsequent_s": 0.059688791050575674
+        }
+      ],
+      "correct": 20,
+      "elapsed_s": 11.581716541899368,
+      "params": 363561856
+    },
+    "shuffled-42": {
+      "bpb": 1.322125394889568,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "Give only the sum of 38 and 5.",
+          "expected": "43",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015455333050340414,
+          "subsequent_s": 0.30146437510848045
+        },
+        {
+          "prompt": "Give only the sum of 36 and 10.",
+          "expected": "46",
+          "answer": "The sum of 36 and 10 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014233084046281874,
+          "subsequent_s": 0.23521379136946052
+        },
+        {
+          "prompt": "Give only the sum of 12 and 19.",
+          "expected": "31",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015829583047889173,
+          "subsequent_s": 0.3003355822293088
+        },
+        {
+          "prompt": "Give only the sum of 15 and 15.",
+          "expected": "30",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014748499961569905,
+          "subsequent_s": 0.29535591998137534
+        },
+        {
+          "prompt": "Give only the sum of 27 and 15.",
+          "expected": "42",
+          "answer": "The sum of 27 and 15 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014642333029769361,
+          "subsequent_s": 0.23660054162610322
+        },
+        {
+          "prompt": "Give only the sum of 29 and 13.",
+          "expected": "42",
+          "answer": "The sum of 29 and 13 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014361874898895621,
+          "subsequent_s": 0.24218341591767967
+        },
+        {
+          "prompt": "Give only the sum of 23 and 19.",
+          "expected": "42",
+          "answer": "The sum of 23 and 19 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.019747458049096167,
+          "subsequent_s": 0.2353732082992792
+        },
+        {
+          "prompt": "Give only the sum of 27 and 18.",
+          "expected": "45",
+          "answer": "The sum of 27 and 18 is 45.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01449079206213355,
+          "subsequent_s": 0.23143158294260502
+        },
+        {
+          "prompt": "Give only the sum of 16 and 21.",
+          "expected": "37",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.0146455840440467,
+          "subsequent_s": 0.295206748181954
+        },
+        {
+          "prompt": "Give only the sum of 34 and 8.",
+          "expected": "42",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.013948999927379191,
+          "subsequent_s": 0.2961677120765671
+        },
+        {
+          "prompt": "Give only the sum of 30 and 16.",
+          "expected": "46",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01441658299881965,
+          "subsequent_s": 0.28971404291223735
+        },
+        {
+          "prompt": "Give only the sum of 25 and 5.",
+          "expected": "30",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01500316709280014,
+          "subsequent_s": 0.28556033270433545
+        },
+        {
+          "prompt": "Give only the sum of 41 and 21.",
+          "expected": "62",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015701166004873812,
+          "subsequent_s": 0.2939419560134411
+        },
+        {
+          "prompt": "Give only the sum of 18 and 10.",
+          "expected": "28",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015532915946096182,
+          "subsequent_s": 0.29045391688123345
+        },
+        {
+          "prompt": "Give only the sum of 41 and 13.",
+          "expected": "54",
+          "answer": "The sum of 41 and 13 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.013989166007377207,
+          "subsequent_s": 0.22555999807082117
+        },
+        {
+          "prompt": "Give only the sum of 43 and 11.",
+          "expected": "54",
+          "answer": "I'm sorry for the misunderstanding, but as an AI, I don't have the ability to calculate",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.016165542067028582,
+          "subsequent_s": 0.2867157480213791
+        },
+        {
+          "prompt": "Give only the sum of 34 and 6.",
+          "expected": "40",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.014316749991849065,
+          "subsequent_s": 0.272723582922481
+        },
+        {
+          "prompt": "Give only the sum of 33 and 12.",
+          "expected": "45",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.013990457984618843,
+          "subsequent_s": 0.29462279297877103
+        },
+        {
+          "prompt": "Give only the sum of 31 and 22.",
+          "expected": "53",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015500458073802292,
+          "subsequent_s": 0.30120445718057454
+        },
+        {
+          "prompt": "Give only the sum of 32 and 7.",
+          "expected": "39",
+          "answer": "The sum of 32 and 7 is 49.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014503874932415783,
+          "subsequent_s": 0.21324262290727347
+        },
+        {
+          "prompt": "Give only the sum of 22 and 16.",
+          "expected": "38",
+          "answer": "The sum of 22 and 16 is 38.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014280957984738052,
+          "subsequent_s": 0.23737629188690335
+        },
+        {
+          "prompt": "Give only the sum of 39 and 6.",
+          "expected": "45",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.016672166995704174,
+          "subsequent_s": 0.2889730421593413
+        },
+        {
+          "prompt": "Give only the sum of 15 and 9.",
+          "expected": "24",
+          "answer": "I'm sorry, but as an AI, I don't have the ability to perform arithmetic operations.",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.015358709031715989,
+          "subsequent_s": 0.2984945389907807
+        },
+        {
+          "prompt": "Give only the sum of 43 and 15.",
+          "expected": "58",
+          "answer": "The sum of 43 and 15 is 58.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.021079374942928553,
+          "subsequent_s": 0.2430054588476196
+        },
+        {
+          "prompt": "Convert window to all capitals. Give only the converted word.",
+          "expected": "WINDOW",
+          "answer": "I'm ready to assist you.",
+          "correct": false,
+          "steps": 8,
+          "first_s": 0.014019374968484044,
+          "subsequent_s": 0.11830504110548645
+        },
+        {
+          "prompt": "Convert blanket to all capitals. Give only the converted word.",
+          "expected": "BLANKET",
+          "answer": "Blanket is converted to all capitals.",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.01746483298484236,
+          "subsequent_s": 0.14598016790114343
+        },
+        {
+          "prompt": "Convert orbit to all capitals. Give only the converted word.",
+          "expected": "ORBIT",
+          "answer": "Convert orbit to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.01676750008482486,
+          "subsequent_s": 0.19480962213128805
+        },
+        {
+          "prompt": "Convert candle to all capitals. Give only the converted word.",
+          "expected": "CANDLE",
+          "answer": "Convert \"Candle\" to all uppercase.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.014066874980926514,
+          "subsequent_s": 0.1559447911567986
+        },
+        {
+          "prompt": "Convert sleeve to all capitals. Give only the converted word.",
+          "expected": "SLEEVE",
+          "answer": "Sleeve to All Capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.015962500008754432,
+          "subsequent_s": 0.21128937404137105
+        },
+        {
+          "prompt": "Convert basket to all capitals. Give only the converted word.",
+          "expected": "BASKET",
+          "answer": "Basket is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.014037917018868029,
+          "subsequent_s": 0.12152341683395207
+        },
+        {
+          "prompt": "Convert glass to all capitals. Give only the converted word.",
+          "expected": "GLASS",
+          "answer": "Glass",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.014630167046561837,
+          "subsequent_s": 0.03173216700088233
+        },
+        {
+          "prompt": "Convert towel to all capitals. Give only the converted word.",
+          "expected": "TOWEL",
+          "answer": "TOWEL!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.014446416986174881,
+          "subsequent_s": 0.06090154207777232
+        },
+        {
+          "prompt": "Convert dust to all capitals. Give only the converted word.",
+          "expected": "DUST",
+          "answer": "Dust to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.014570708968676627,
+          "subsequent_s": 0.09089337708428502
+        },
+        {
+          "prompt": "Convert milk to all capitals. Give only the converted word.",
+          "expected": "MILK",
+          "answer": "Milk!",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.014267291058786213,
+          "subsequent_s": 0.046275793109089136
+        },
+        {
+          "prompt": "Convert dawn to all capitals. Give only the converted word.",
+          "expected": "DAWN",
+          "answer": "Dawn is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.015803207992576063,
+          "subsequent_s": 0.12307166482787579
+        },
+        {
+          "prompt": "Convert crown to all capitals. Give only the converted word.",
+          "expected": "CROWN",
+          "answer": "Crown",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.015848125098273158,
+          "subsequent_s": 0.028782667010091245
+        },
+        {
+          "prompt": "Convert sphere to all capitals. Give only the converted word.",
+          "expected": "SPHERE",
+          "answer": "Sphere to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.014865875011309981,
+          "subsequent_s": 0.10263329197186977
+        },
+        {
+          "prompt": "Convert frame to all capitals. Give only the converted word.",
+          "expected": "FRAME",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.015866165980696678,
+          "subsequent_s": 0.17068929108791053
+        },
+        {
+          "prompt": "Convert pond to all capitals. Give only the converted word.",
+          "expected": "POND",
+          "answer": "Pond -> POND",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.016190708032809198,
+          "subsequent_s": 0.08329912496265024
+        },
+        {
+          "prompt": "Convert panel to all capitals. Give only the converted word.",
+          "expected": "PANEL",
+          "answer": "Panel to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016474790987558663,
+          "subsequent_s": 0.17585595685523003
+        },
+        {
+          "prompt": "Convert spoke to all capitals. Give only the converted word.",
+          "expected": "SPOKE",
+          "answer": "Spoke to all capitals.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.016328207915648818,
+          "subsequent_s": 0.09977066714782268
+        },
+        {
+          "prompt": "Convert clasp to all capitals. Give only the converted word.",
+          "expected": "CLASP",
+          "answer": "Clasp",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.016593582928180695,
+          "subsequent_s": 0.03489208302926272
+        },
+        {
+          "prompt": "Convert coin to all capitals. Give only the converted word.",
+          "expected": "COIN",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01655545795802027,
+          "subsequent_s": 0.16315887484233826
+        },
+        {
+          "prompt": "Convert wheel to all capitals. Give only the converted word.",
+          "expected": "WHEEL",
+          "answer": "Wheel to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.01416870893444866,
+          "subsequent_s": 0.08924708410631865
+        },
+        {
+          "prompt": "Convert park to all capitals. Give only the converted word.",
+          "expected": "PARK",
+          "answer": "I'm ready to assist you.",
+          "correct": false,
+          "steps": 8,
+          "first_s": 0.015857124933972955,
+          "subsequent_s": 0.10665254306513816
+        },
+        {
+          "prompt": "Convert bone to all capitals. Give only the converted word.",
+          "expected": "BONE",
+          "answer": "bone",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.014244707999750972,
+          "subsequent_s": 0.015950875007547438
+        },
+        {
+          "prompt": "Convert scale to all capitals. Give only the converted word.",
+          "expected": "SCALE",
+          "answer": "Scale to All Capitals",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.01630070898681879,
+          "subsequent_s": 0.07371637388132513
+        },
+        {
+          "prompt": "Convert bench to all capitals. Give only the converted word.",
+          "expected": "BENCH",
+          "answer": "Bench",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.016050499980337918,
+          "subsequent_s": 0.028609708067961037
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ff2Fd",
+          "expected": "ff2Fd",
+          "answer": "ff2Fd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.013762707938440144,
+          "subsequent_s": 0.06065008498262614
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: acEaA",
+          "expected": "acEaA",
+          "answer": "AcEaA",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.01619216601829976,
+          "subsequent_s": 0.060158042004331946
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: bCC9F",
+          "expected": "bCC9F",
+          "answer": "bCC9F",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014721333980560303,
+          "subsequent_s": 0.06114808318670839
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 82dFd",
+          "expected": "82dFd",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.015763457980938256,
+          "subsequent_s": 0.16576687607448548
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 92a7f",
+          "expected": "92a7f",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014215874951332808,
+          "subsequent_s": 0.166947040008381
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACeAD",
+          "expected": "ACeAD",
+          "answer": "ACeAD",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.016114416997879744,
+          "subsequent_s": 0.04470258392393589
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 8BeEd",
+          "expected": "8BeEd",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016561374999582767,
+          "subsequent_s": 0.17763887392356992
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 7Beda",
+          "expected": "7Beda",
+          "answer": "7Beda",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.01674620807170868,
+          "subsequent_s": 0.05137670808471739
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dfBEC",
+          "expected": "dfBEC",
+          "answer": "dfBEC",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.014264125027693808,
+          "subsequent_s": 0.05330699903424829
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EdfC",
+          "expected": "2EdfC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016006582998670638,
+          "subsequent_s": 0.17182508506812155
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 9Dd8a",
+          "expected": "9Dd8a",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.016632833052426577,
+          "subsequent_s": 0.17686862405389547
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACF2c",
+          "expected": "ACF2c",
+          "answer": "ACF2c",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01749975001439452,
+          "subsequent_s": 0.06010304298251867
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: aEBa8",
+          "expected": "aEBa8",
+          "answer": "aEBa8",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015480792033486068,
+          "subsequent_s": 0.062242081854492426
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: d2d9c",
+          "expected": "d2d9c",
+          "answer": "d2d9c",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.014583708951249719,
+          "subsequent_s": 0.080190125037916
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: CaCbB",
+          "expected": "CaCbB",
+          "answer": "CaCbB",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014393166988156736,
+          "subsequent_s": 0.06292791699524969
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: B827A",
+          "expected": "B827A",
+          "answer": "B827A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.016518208081834018,
+          "subsequent_s": 0.08029829303268343
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: e7b9A",
+          "expected": "e7b9A",
+          "answer": "e7b9A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.016466790926642716,
+          "subsequent_s": 0.0823762088548392
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: A2Cec",
+          "expected": "A2Cec",
+          "answer": "A2Cec",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014476167038083076,
+          "subsequent_s": 0.064163584029302
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: cB8EE",
+          "expected": "cB8EE",
+          "answer": "cB8EE",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.016045125084929168,
+          "subsequent_s": 0.0626459987834096
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: AFccA",
+          "expected": "AFccA",
+          "answer": "AFCCA",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.017704208032228053,
+          "subsequent_s": 0.05274079099763185
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 992eB",
+          "expected": "992eB",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014408083981834352,
+          "subsequent_s": 0.1785580002469942
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EFaC",
+          "expected": "2EFaC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.015011374955065548,
+          "subsequent_s": 0.17809458298143
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: F7bcD",
+          "expected": "F7bcD",
+          "answer": "F7bcD",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015496749896556139,
+          "subsequent_s": 0.06347599904984236
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dAcAe",
+          "expected": "dAcAe",
+          "answer": "dAcAe",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014554957975633442,
+          "subsequent_s": 0.06205391709227115
+        }
+      ],
+      "correct": 15,
+      "elapsed_s": 12.447528040967882,
+      "params": 363561856
+    },
+    "shuffled-43": {
+      "bpb": 1.3253209524571077,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "Give only the sum of 38 and 5.",
+          "expected": "43",
+          "answer": "The sum of 38 and 5 is 43.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01384179200977087,
+          "subsequent_s": 0.2258084180066362
+        },
+        {
+          "prompt": "Give only the sum of 36 and 10.",
+          "expected": "46",
+          "answer": "The sum of 36 and 10 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.02200125006493181,
+          "subsequent_s": 0.22755991492886096
+        },
+        {
+          "prompt": "Give only the sum of 12 and 19.",
+          "expected": "31",
+          "answer": "The sum of 12 and 19 is 31.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014148749993182719,
+          "subsequent_s": 0.21974458207841963
+        },
+        {
+          "prompt": "Give only the sum of 15 and 15.",
+          "expected": "30",
+          "answer": "The sum of 15 and 15 is 30.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015712000080384314,
+          "subsequent_s": 0.21993316803127527
+        },
+        {
+          "prompt": "Give only the sum of 27 and 15.",
+          "expected": "42",
+          "answer": "The sum of 27 and 15 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014285875018686056,
+          "subsequent_s": 0.2203992900904268
+        },
+        {
+          "prompt": "Give only the sum of 29 and 13.",
+          "expected": "42",
+          "answer": "The sum of 29 and 13 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014094916987232864,
+          "subsequent_s": 0.2294244571821764
+        },
+        {
+          "prompt": "Give only the sum of 23 and 19.",
+          "expected": "42",
+          "answer": "The sum of 23 and 19 is 42.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01690708310343325,
+          "subsequent_s": 0.24193562613800168
+        },
+        {
+          "prompt": "Give only the sum of 27 and 18.",
+          "expected": "45",
+          "answer": "The sum of 27 and 18 is 45.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015445958939380944,
+          "subsequent_s": 0.23964408435858786
+        },
+        {
+          "prompt": "Give only the sum of 16 and 21.",
+          "expected": "37",
+          "answer": "The sum of 16 and 21 is 37.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01699029200244695,
+          "subsequent_s": 0.2451459189178422
+        },
+        {
+          "prompt": "Give only the sum of 34 and 8.",
+          "expected": "42",
+          "answer": "The sum of 34 and 8 is 42.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.015553542063571513,
+          "subsequent_s": 0.20670183282345533
+        },
+        {
+          "prompt": "Give only the sum of 30 and 16.",
+          "expected": "46",
+          "answer": "The sum of 30 and 16 is 46.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01627683301921934,
+          "subsequent_s": 0.22477658290881664
+        },
+        {
+          "prompt": "Give only the sum of 25 and 5.",
+          "expected": "30",
+          "answer": "The sum of 25 and 5 is 30.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01469991693738848,
+          "subsequent_s": 0.24046275194268674
+        },
+        {
+          "prompt": "Give only the sum of 41 and 21.",
+          "expected": "62",
+          "answer": "The sum of 41 and 21 is 62.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01754245802294463,
+          "subsequent_s": 0.2410142100416124
+        },
+        {
+          "prompt": "Give only the sum of 18 and 10.",
+          "expected": "28",
+          "answer": "The sum of 18 and 10 is 28.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014685958973132074,
+          "subsequent_s": 0.24973383452743292
+        },
+        {
+          "prompt": "Give only the sum of 41 and 13.",
+          "expected": "54",
+          "answer": "The sum of 41 and 13 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.02252358407713473,
+          "subsequent_s": 0.24179024901241064
+        },
+        {
+          "prompt": "Give only the sum of 43 and 11.",
+          "expected": "54",
+          "answer": "The sum of 43 and 11 is 54.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01655254210345447,
+          "subsequent_s": 0.22882379090879112
+        },
+        {
+          "prompt": "Give only the sum of 34 and 6.",
+          "expected": "40",
+          "answer": "The sum of 34 and 6 is 30.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01475320803001523,
+          "subsequent_s": 0.20931350090540946
+        },
+        {
+          "prompt": "Give only the sum of 33 and 12.",
+          "expected": "45",
+          "answer": "The sum of 33 and 12 is 45.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014005125034600496,
+          "subsequent_s": 0.22754504368640482
+        },
+        {
+          "prompt": "Give only the sum of 31 and 22.",
+          "expected": "53",
+          "answer": "The sum of 31 and 22 is 53.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.015319125028327107,
+          "subsequent_s": 0.22106537397485226
+        },
+        {
+          "prompt": "Give only the sum of 32 and 7.",
+          "expected": "39",
+          "answer": "The sum of 32 and 7 is 39.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.014378582942299545,
+          "subsequent_s": 0.2081165803829208
+        },
+        {
+          "prompt": "Give only the sum of 22 and 16.",
+          "expected": "38",
+          "answer": "The sum of 22 and 16 is 38.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.01404995797201991,
+          "subsequent_s": 0.23013062682002783
+        },
+        {
+          "prompt": "Give only the sum of 39 and 6.",
+          "expected": "45",
+          "answer": "The sum of 39 and 6 is 45.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.016939916997216642,
+          "subsequent_s": 0.21209608507342637
+        },
+        {
+          "prompt": "Give only the sum of 15 and 9.",
+          "expected": "24",
+          "answer": "The sum of 15 and 9 is 24.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.01469437510240823,
+          "subsequent_s": 0.22081020683981478
+        },
+        {
+          "prompt": "Give only the sum of 43 and 15.",
+          "expected": "58",
+          "answer": "The sum of 43 and 15 is 58.",
+          "correct": false,
+          "steps": 16,
+          "first_s": 0.014635207946412265,
+          "subsequent_s": 0.23762316827196628
+        },
+        {
+          "prompt": "Convert window to all capitals. Give only the converted word.",
+          "expected": "WINDOW",
+          "answer": "I'm sorry for any confusion, but as an AI, I don't have the ability to convert",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01408829097636044,
+          "subsequent_s": 0.2911350830690935
+        },
+        {
+          "prompt": "Convert blanket to all capitals. Give only the converted word.",
+          "expected": "BLANKET",
+          "answer": "Blanket!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.014377916930243373,
+          "subsequent_s": 0.056907833903096616
+        },
+        {
+          "prompt": "Convert orbit to all capitals. Give only the converted word.",
+          "expected": "ORBIT",
+          "answer": "Convert orbit to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.017471791012212634,
+          "subsequent_s": 0.1871805819682777
+        },
+        {
+          "prompt": "Convert candle to all capitals. Give only the converted word.",
+          "expected": "CANDLE",
+          "answer": "CANDLE TO ALL CAPITAL.",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.018718749983236194,
+          "subsequent_s": 0.14098724827636033
+        },
+        {
+          "prompt": "Convert sleeve to all capitals. Give only the converted word.",
+          "expected": "SLEEVE",
+          "answer": "Sleeve to All Capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 15,
+          "first_s": 0.015133332926779985,
+          "subsequent_s": 0.2252075020223856
+        },
+        {
+          "prompt": "Convert basket to all capitals. Give only the converted word.",
+          "expected": "BASKET",
+          "answer": "Basket is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.014080499997362494,
+          "subsequent_s": 0.12362758384551853
+        },
+        {
+          "prompt": "Convert glass to all capitals. Give only the converted word.",
+          "expected": "GLASS",
+          "answer": "Glass!",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.014033791027031839,
+          "subsequent_s": 0.04575079202186316
+        },
+        {
+          "prompt": "Convert towel to all capitals. Give only the converted word.",
+          "expected": "TOWEL",
+          "answer": "TOWEL!",
+          "correct": false,
+          "steps": 5,
+          "first_s": 0.020661541959270835,
+          "subsequent_s": 0.059394999872893095
+        },
+        {
+          "prompt": "Convert dust to all capitals. Give only the converted word.",
+          "expected": "DUST",
+          "answer": "Dust to All Capitals",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.016420040978118777,
+          "subsequent_s": 0.09468808502424508
+        },
+        {
+          "prompt": "Convert milk to all capitals. Give only the converted word.",
+          "expected": "MILK",
+          "answer": "Milk!",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.015498083899728954,
+          "subsequent_s": 0.04817974811885506
+        },
+        {
+          "prompt": "Convert dawn to all capitals. Give only the converted word.",
+          "expected": "DAWN",
+          "answer": "Dawn is converted to all capitals.",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.014277332928031683,
+          "subsequent_s": 0.12404049991164356
+        },
+        {
+          "prompt": "Convert crown to all capitals. Give only the converted word.",
+          "expected": "CROWN",
+          "answer": "Crown",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.014553166925907135,
+          "subsequent_s": 0.029190124943852425
+        },
+        {
+          "prompt": "Convert sphere to all capitals. Give only the converted word.",
+          "expected": "SPHERE",
+          "answer": "Sphere to All Caps.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.013814874924719334,
+          "subsequent_s": 0.08936833497136831
+        },
+        {
+          "prompt": "Convert frame to all capitals. Give only the converted word.",
+          "expected": "FRAME",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01405524997971952,
+          "subsequent_s": 0.14920633484143764
+        },
+        {
+          "prompt": "Convert pond to all capitals. Give only the converted word.",
+          "expected": "POND",
+          "answer": "Pond -> POND\n\nPond -> POND",
+          "correct": false,
+          "steps": 13,
+          "first_s": 0.014067540992982686,
+          "subsequent_s": 0.17938937491271645
+        },
+        {
+          "prompt": "Convert panel to all capitals. Give only the converted word.",
+          "expected": "PANEL",
+          "answer": "Panel to all capitals. Give only the converted word.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014672499964945018,
+          "subsequent_s": 0.1628257087431848
+        },
+        {
+          "prompt": "Convert spoke to all capitals. Give only the converted word.",
+          "expected": "SPOKE",
+          "answer": "Spoke to all capitals.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.01406783307902515,
+          "subsequent_s": 0.0893906248966232
+        },
+        {
+          "prompt": "Convert clasp to all capitals. Give only the converted word.",
+          "expected": "CLASP",
+          "answer": "Clasp",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.01713191601447761,
+          "subsequent_s": 0.028676707996055484
+        },
+        {
+          "prompt": "Convert coin to all capitals. Give only the converted word.",
+          "expected": "COIN",
+          "answer": "I'm ready to assist you with your request.",
+          "correct": false,
+          "steps": 11,
+          "first_s": 0.01452987501397729,
+          "subsequent_s": 0.14741620875429362
+        },
+        {
+          "prompt": "Convert wheel to all capitals. Give only the converted word.",
+          "expected": "WHEEL",
+          "answer": "Wheel to All Caps",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.014341583009809256,
+          "subsequent_s": 0.07121141592506319
+        },
+        {
+          "prompt": "Convert park to all capitals. Give only the converted word.",
+          "expected": "PARK",
+          "answer": "Park -> Park\n\nPark -> Park",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.01413583301473409,
+          "subsequent_s": 0.1140915839932859
+        },
+        {
+          "prompt": "Convert bone to all capitals. Give only the converted word.",
+          "expected": "BONE",
+          "answer": "BONE TO ALL CAPITAL. ONLY THE CONVERTED WORD.",
+          "correct": false,
+          "steps": 18,
+          "first_s": 0.014791541965678334,
+          "subsequent_s": 0.2538886241381988
+        },
+        {
+          "prompt": "Convert scale to all capitals. Give only the converted word.",
+          "expected": "SCALE",
+          "answer": "Scale to All Capitals",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.01585454191081226,
+          "subsequent_s": 0.07786050089634955
+        },
+        {
+          "prompt": "Convert bench to all capitals. Give only the converted word.",
+          "expected": "BENCH",
+          "answer": "Bench",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.014292750041931868,
+          "subsequent_s": 0.03193254198413342
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ff2Fd",
+          "expected": "ff2Fd",
+          "answer": "ff2Fd",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014139875071123242,
+          "subsequent_s": 0.056608957005664706
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: acEaA",
+          "expected": "acEaA",
+          "answer": "I'm ready to assist you with your coding needs. Can you please provide the code you need help",
+          "correct": false,
+          "steps": 20,
+          "first_s": 0.01437920902390033,
+          "subsequent_s": 0.28057029319461435
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: bCC9F",
+          "expected": "bCC9F",
+          "answer": "bCC9F",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01423433399759233,
+          "subsequent_s": 0.05884212383534759
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 82dFd",
+          "expected": "82dFd",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.01448174996767193,
+          "subsequent_s": 0.16344749799463898
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 92a7f",
+          "expected": "92a7f",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014478333992883563,
+          "subsequent_s": 0.16279233701061457
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACeAD",
+          "expected": "ACeAD",
+          "answer": "ACeAD",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.01392624992877245,
+          "subsequent_s": 0.04281270899809897
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 8BeEd",
+          "expected": "8BeEd",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014459958067163825,
+          "subsequent_s": 0.16242208518087864
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 7Beda",
+          "expected": "7Beda",
+          "answer": "7Beda",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.013972916989587247,
+          "subsequent_s": 0.04775075102224946
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dfBEC",
+          "expected": "dfBEC",
+          "answer": "dfBEC",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.016105958027765155,
+          "subsequent_s": 0.044683541054837406
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EdfC",
+          "expected": "2EdfC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.017124334000982344,
+          "subsequent_s": 0.17182650172617286
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 9Dd8a",
+          "expected": "9Dd8a",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014994916040450335,
+          "subsequent_s": 0.1720487099373713
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: ACF2c",
+          "expected": "ACF2c",
+          "answer": "ACF2c",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01389241695869714,
+          "subsequent_s": 0.05918754218146205
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: aEBa8",
+          "expected": "aEBa8",
+          "answer": "aEBa8",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.015703791985288262,
+          "subsequent_s": 0.056056875037029386
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: d2d9c",
+          "expected": "d2d9c",
+          "answer": "d2d9c",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.01619679108262062,
+          "subsequent_s": 0.0706519999075681
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: CaCbB",
+          "expected": "CaCbB",
+          "answer": "CaCbB",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014199833036400378,
+          "subsequent_s": 0.058258666191250086
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: B827A",
+          "expected": "B827A",
+          "answer": "B827A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.01389904203824699,
+          "subsequent_s": 0.07280933286529034
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: e7b9A",
+          "expected": "e7b9A",
+          "answer": "e7b9A",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.013866749941371381,
+          "subsequent_s": 0.07245433412026614
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: A2Cec",
+          "expected": "A2Cec",
+          "answer": "A2Cec",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014395999955013394,
+          "subsequent_s": 0.056567124905996025
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: cB8EE",
+          "expected": "cB8EE",
+          "answer": "cB8EB",
+          "correct": false,
+          "steps": 6,
+          "first_s": 0.01432479196228087,
+          "subsequent_s": 0.07120987598318607
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: AFccA",
+          "expected": "AFccA",
+          "answer": "AFCCA",
+          "correct": false,
+          "steps": 4,
+          "first_s": 0.014551540953107178,
+          "subsequent_s": 0.043206374859437346
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 992eB",
+          "expected": "992eB",
+          "answer": "992eB",
+          "correct": true,
+          "steps": 6,
+          "first_s": 0.014038541936315596,
+          "subsequent_s": 0.0764478340279311
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: 2EFaC",
+          "expected": "2EFaC",
+          "answer": "I'm ready to assist you with your programming needs.",
+          "correct": false,
+          "steps": 12,
+          "first_s": 0.014053542050532997,
+          "subsequent_s": 0.16379445826169103
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: F7bcD",
+          "expected": "F7bcD",
+          "answer": "F7bcD",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014173125033266842,
+          "subsequent_s": 0.05706766596995294
+        },
+        {
+          "prompt": "Repeat this code exactly, with no extra text: dAcAe",
+          "expected": "dAcAe",
+          "answer": "dAcAe",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01568987499922514,
+          "subsequent_s": 0.05841487494762987
+        }
+      ],
+      "correct": 15,
+      "elapsed_s": 11.750443707918748,
+      "params": 363561856
+    }
+  },
+  "fit": {
+    "transplant": {
+      "tokens": 90,
+      "seconds": 0.064614332979545
+    },
+    "shuffled-41": {
+      "tokens": 90,
+      "seconds": 0.17042058298829943
+    },
+    "shuffled-42": {
+      "tokens": 90,
+      "seconds": 0.10180037503596395
+    },
+    "shuffled-43": {
+      "tokens": 90,
+      "seconds": 0.10346554208081216
+    }
+  },
+  "total_s": 76.37257912498899,
+  "mlx_peak_bytes": 1551605204
+}

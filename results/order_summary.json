@@ -1,0 +1,232 @@
+{
+  "+/integer": {
+    "baseline": {
+      "equations": 0,
+      "value_or_equation": 30,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 30
+    },
+    "175": {
+      "equations": 0,
+      "value_or_equation": 0,
+      "first_both": 5,
+      "first_total": 17,
+      "correct_total": 0
+    },
+    "448": {
+      "equations": 0,
+      "value_or_equation": 25,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 25
+    }
+  },
+  "+/short": {
+    "baseline": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    },
+    "175": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    },
+    "448": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    }
+  },
+  "+/reference": {
+    "baseline": {
+      "equations": 0,
+      "value_or_equation": 29,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 29
+    },
+    "175": {
+      "equations": 0,
+      "value_or_equation": 0,
+      "first_both": 15,
+      "first_total": 31,
+      "correct_total": 0
+    },
+    "448": {
+      "equations": 0,
+      "value_or_equation": 24,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 24
+    }
+  },
+  "-/integer": {
+    "baseline": {
+      "equations": 0,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 32
+    },
+    "175": {
+      "equations": 0,
+      "value_or_equation": 12,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 12
+    },
+    "448": {
+      "equations": 0,
+      "value_or_equation": 28,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 28
+    }
+  },
+  "-/short": {
+    "baseline": {
+      "equations": 31,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 1
+    },
+    "175": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    },
+    "448": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    }
+  },
+  "*/integer": {
+    "baseline": {
+      "equations": 0,
+      "value_or_equation": 27,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 27
+    },
+    "175": {
+      "equations": 0,
+      "value_or_equation": 9,
+      "first_both": 0,
+      "first_total": 2,
+      "correct_total": 9
+    },
+    "448": {
+      "equations": 0,
+      "value_or_equation": 28,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 28
+    }
+  },
+  "*/short": {
+    "baseline": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    },
+    "175": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    },
+    "448": {
+      "equations": 32,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 0
+    }
+  },
+  "*/reference": {
+    "baseline": {
+      "equations": 0,
+      "value_or_equation": 28,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 28
+    },
+    "175": {
+      "equations": 0,
+      "value_or_equation": 22,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 22
+    },
+    "448": {
+      "equations": 0,
+      "value_or_equation": 19,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 19
+    }
+  },
+  "max/integer": {
+    "baseline": {
+      "equations": 0,
+      "value_or_equation": 18,
+      "first_both": 0,
+      "first_total": 2,
+      "correct_total": 18
+    },
+    "175": {
+      "equations": 0,
+      "value_or_equation": 16,
+      "first_both": 0,
+      "first_total": 0,
+      "correct_total": 16
+    },
+    "448": {
+      "equations": 0,
+      "value_or_equation": 19,
+      "first_both": 0,
+      "first_total": 3,
+      "correct_total": 19
+    }
+  },
+  "min/integer": {
+    "baseline": {
+      "equations": 0,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 16,
+      "correct_total": 32
+    },
+    "175": {
+      "equations": 0,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 16,
+      "correct_total": 32
+    },
+    "448": {
+      "equations": 0,
+      "value_or_equation": 32,
+      "first_both": 0,
+      "first_total": 16,
+      "correct_total": 32
+    }
+  }
+}

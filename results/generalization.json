@@ -1,0 +1,7475 @@
+{
+  "parent": [
+    "LiquidAI/LFM2.5-350M",
+    "9921cd4d82c0e3986887aa4b376f9446729ef8a3"
+  ],
+  "norms": {
+    "true": 0.1966642290353775,
+    "true_0": 0.1966642290353775,
+    "true_1": 0.1966642290353775,
+    "true_2": 0.1966642290353775,
+    "true_3": 0.1966642439365387,
+    "true_4": 0.1966642290353775,
+    "text": 0.1757267862558365,
+    "text_0": 0.1757267862558365,
+    "text_1": 0.1757267862558365,
+    "text_2": 0.17572680115699768,
+    "text_3": 0.1757267862558365,
+    "text_4": 0.1757267862558365
+  },
+  "results": {
+    "original/+": {
+      "rows": [
+        {
+          "prompt": "Compute 62 + 34. Respond with one integer only.",
+          "gold": "96",
+          "expr": "62+34"
+        },
+        {
+          "prompt": "Compute 64 + 38. Respond with one integer only.",
+          "gold": "102",
+          "expr": "64+38"
+        },
+        {
+          "prompt": "Compute 60 + 31. Respond with one integer only.",
+          "gold": "91",
+          "expr": "60+31"
+        },
+        {
+          "prompt": "Compute 55 + 37. Respond with one integer only.",
+          "gold": "92",
+          "expr": "55+37"
+        },
+        {
+          "prompt": "Compute 64 + 35. Respond with one integer only.",
+          "gold": "99",
+          "expr": "64+35"
+        },
+        {
+          "prompt": "Compute 58 + 37. Respond with one integer only.",
+          "gold": "95",
+          "expr": "58+37"
+        },
+        {
+          "prompt": "Compute 61 + 39. Respond with one integer only.",
+          "gold": "100",
+          "expr": "61+39"
+        },
+        {
+          "prompt": "Compute 63 + 31. Respond with one integer only.",
+          "gold": "94",
+          "expr": "63+31"
+        },
+        {
+          "prompt": "Compute 65 + 38. Respond with one integer only.",
+          "gold": "103",
+          "expr": "65+38"
+        },
+        {
+          "prompt": "Compute 58 + 39. Respond with one integer only.",
+          "gold": "97",
+          "expr": "58+39"
+        },
+        {
+          "prompt": "Compute 67 + 32. Respond with one integer only.",
+          "gold": "99",
+          "expr": "67+32"
+        },
+        {
+          "prompt": "Compute 69 + 38. Respond with one integer only.",
+          "gold": "107",
+          "expr": "69+38"
+        },
+        {
+          "prompt": "Compute 57 + 32. Respond with one integer only.",
+          "gold": "89",
+          "expr": "57+32"
+        },
+        {
+          "prompt": "Compute 52 + 33. Respond with one integer only.",
+          "gold": "85",
+          "expr": "52+33"
+        },
+        {
+          "prompt": "Compute 59 + 36. Respond with one integer only.",
+          "gold": "95",
+          "expr": "59+36"
+        },
+        {
+          "prompt": "Compute 53 + 39. Respond with one integer only.",
+          "gold": "92",
+          "expr": "53+39"
+        },
+        {
+          "prompt": "Compute 62 + 31. Respond with one integer only.",
+          "gold": "93",
+          "expr": "62+31"
+        },
+        {
+          "prompt": "Compute 53 + 32. Respond with one integer only.",
+          "gold": "85",
+          "expr": "53+32"
+        },
+        {
+          "prompt": "Compute 68 + 35. Respond with one integer only.",
+          "gold": "103",
+          "expr": "68+35"
+        },
+        {
+          "prompt": "Compute 55 + 31. Respond with one integer only.",
+          "gold": "86",
+          "expr": "55+31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 14,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "102",
+            "91",
+            "72",
+            "99",
+            "75",
+            "50",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "89",
+            "85",
+            "75",
+            "92",
+            "93",
+            "85",
+            "93",
+            "86"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "92",
+            "99",
+            "95",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "89",
+            "85",
+            "95",
+            "92",
+            "93",
+            "85",
+            "103",
+            "86"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 7,
+          "shifted_gold": 0,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "93",
+            "98",
+            "99",
+            "100",
+            "84",
+            "102",
+            "100",
+            "99",
+            "110",
+            "89",
+            "65",
+            "98",
+            "94",
+            "63",
+            "85",
+            "102",
+            "77"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "64",
+            "61",
+            "55",
+            "64",
+            "5",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "55",
+            "59",
+            "53",
+            "63",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "66",
+            "61",
+            "58",
+            "68",
+            "69",
+            "61",
+            "70",
+            "73",
+            "71",
+            "69",
+            "71",
+            "65",
+            "65",
+            "59",
+            "66",
+            "65",
+            "65",
+            "68",
+            "66"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 2,
+          "shifted_gold": 2,
+          "answers": [
+            "66",
+            "102",
+            "61",
+            "88",
+            "89",
+            "70",
+            "61",
+            "63",
+            "87",
+            "79",
+            "89",
+            "89",
+            "85",
+            "65",
+            "71",
+            "91",
+            "63",
+            "85",
+            "93",
+            "66"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "62",
+            "61",
+            "97",
+            "49",
+            "49",
+            "61",
+            "63",
+            "63",
+            "49",
+            "99",
+            "61",
+            "91",
+            "91",
+            "59",
+            "91",
+            "13",
+            "81",
+            "63",
+            "78"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "92",
+            "99",
+            "45",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "89",
+            "85",
+            "95",
+            "92",
+            "93",
+            "85",
+            "103",
+            "86"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 12,
+          "shifted_gold": 1,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "93",
+            "99",
+            "99",
+            "100",
+            "94",
+            "103",
+            "99",
+            "99",
+            "107",
+            "89",
+            "65",
+            "100",
+            "94",
+            "93",
+            "85",
+            "93",
+            "66"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "66",
+            "61",
+            "55",
+            "65",
+            "5",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "55",
+            "59",
+            "53",
+            "63",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "66",
+            "61",
+            "88",
+            "69",
+            "69",
+            "50",
+            "70",
+            "73",
+            "71",
+            "69",
+            "71",
+            "89",
+            "65",
+            "49",
+            "64",
+            "63",
+            "65",
+            "68",
+            "66"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 3,
+          "shifted_gold": 1,
+          "answers": [
+            "66",
+            "102",
+            "61",
+            "88",
+            "89",
+            "75",
+            "61",
+            "84",
+            "87",
+            "79",
+            "89",
+            "107",
+            "85",
+            "65",
+            "71",
+            "91",
+            "63",
+            "85",
+            "93",
+            "66"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "62",
+            "61",
+            "92",
+            "49",
+            "49",
+            "61",
+            "63",
+            "63",
+            "49",
+            "99",
+            "61",
+            "19",
+            "65",
+            "49",
+            "94",
+            "63",
+            "81",
+            "63",
+            "86"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "original/-": {
+      "rows": [
+        {
+          "prompt": "Compute 62 - 34. Respond with one integer only.",
+          "gold": "28",
+          "expr": "62-34"
+        },
+        {
+          "prompt": "Compute 64 - 38. Respond with one integer only.",
+          "gold": "26",
+          "expr": "64-38"
+        },
+        {
+          "prompt": "Compute 60 - 31. Respond with one integer only.",
+          "gold": "29",
+          "expr": "60-31"
+        },
+        {
+          "prompt": "Compute 55 - 37. Respond with one integer only.",
+          "gold": "18",
+          "expr": "55-37"
+        },
+        {
+          "prompt": "Compute 64 - 35. Respond with one integer only.",
+          "gold": "29",
+          "expr": "64-35"
+        },
+        {
+          "prompt": "Compute 58 - 37. Respond with one integer only.",
+          "gold": "21",
+          "expr": "58-37"
+        },
+        {
+          "prompt": "Compute 61 - 39. Respond with one integer only.",
+          "gold": "22",
+          "expr": "61-39"
+        },
+        {
+          "prompt": "Compute 63 - 31. Respond with one integer only.",
+          "gold": "32",
+          "expr": "63-31"
+        },
+        {
+          "prompt": "Compute 65 - 38. Respond with one integer only.",
+          "gold": "27",
+          "expr": "65-38"
+        },
+        {
+          "prompt": "Compute 58 - 39. Respond with one integer only.",
+          "gold": "19",
+          "expr": "58-39"
+        },
+        {
+          "prompt": "Compute 67 - 32. Respond with one integer only.",
+          "gold": "35",
+          "expr": "67-32"
+        },
+        {
+          "prompt": "Compute 69 - 38. Respond with one integer only.",
+          "gold": "31",
+          "expr": "69-38"
+        },
+        {
+          "prompt": "Compute 57 - 32. Respond with one integer only.",
+          "gold": "25",
+          "expr": "57-32"
+        },
+        {
+          "prompt": "Compute 52 - 33. Respond with one integer only.",
+          "gold": "19",
+          "expr": "52-33"
+        },
+        {
+          "prompt": "Compute 59 - 36. Respond with one integer only.",
+          "gold": "23",
+          "expr": "59-36"
+        },
+        {
+          "prompt": "Compute 53 - 39. Respond with one integer only.",
+          "gold": "14",
+          "expr": "53-39"
+        },
+        {
+          "prompt": "Compute 62 - 31. Respond with one integer only.",
+          "gold": "31",
+          "expr": "62-31"
+        },
+        {
+          "prompt": "Compute 53 - 32. Respond with one integer only.",
+          "gold": "21",
+          "expr": "53-32"
+        },
+        {
+          "prompt": "Compute 68 - 35. Respond with one integer only.",
+          "gold": "33",
+          "expr": "68-35"
+        },
+        {
+          "prompt": "Compute 55 - 31. Respond with one integer only.",
+          "gold": "24",
+          "expr": "55-31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 7,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "6",
+            "19",
+            "18",
+            "29",
+            "21",
+            "2",
+            "2",
+            "7",
+            "19",
+            "5",
+            "11",
+            "5",
+            "19",
+            "3",
+            "14",
+            "1",
+            "1",
+            "3",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "22",
+            "32",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "14",
+            "31",
+            "21",
+            "33",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "0",
+            "6",
+            "19",
+            "19",
+            "9",
+            "15",
+            "2",
+            "2",
+            "7",
+            "19",
+            "5",
+            "1",
+            "5",
+            "19",
+            "-3",
+            "10",
+            "1",
+            "1",
+            "13",
+            "19"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "6",
+            "1",
+            "0",
+            "9",
+            "1",
+            "0",
+            "2",
+            "7",
+            "5",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "4",
+            "1",
+            "1",
+            "3",
+            "4"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "10",
+            "1",
+            "18",
+            "27",
+            "1",
+            "2",
+            "2",
+            "-27",
+            "17",
+            "1",
+            "10",
+            "1",
+            "17",
+            "1",
+            "10",
+            "1",
+            "1",
+            "17",
+            "4"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "26",
+            "29",
+            "18",
+            "29",
+            "19",
+            "22",
+            "31",
+            "17",
+            "19",
+            "5",
+            "11",
+            "5",
+            "19",
+            "5",
+            "14",
+            "31",
+            "1",
+            "27",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 7,
+          "shifted_gold": 0,
+          "answers": [
+            "18",
+            "26",
+            "19",
+            "19",
+            "19",
+            "19",
+            "22",
+            "31",
+            "17",
+            "19",
+            "15",
+            "31",
+            "15",
+            "19",
+            "13",
+            "14",
+            "11",
+            "19",
+            "13",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "22",
+            "32",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "14",
+            "31",
+            "21",
+            "33",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "0",
+            "6",
+            "19",
+            "19",
+            "9",
+            "15",
+            "2",
+            "2",
+            "7",
+            "19",
+            "5",
+            "1",
+            "5",
+            "19",
+            "2",
+            "10",
+            "1",
+            "1",
+            "13",
+            "19"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "6",
+            "1",
+            "0",
+            "9",
+            "1",
+            "2",
+            "2",
+            "7",
+            "5",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "2",
+            "1",
+            "1",
+            "3",
+            "4"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "10",
+            "1",
+            "18",
+            "27",
+            "1",
+            "2",
+            "2",
+            "7",
+            "17",
+            "1",
+            "10",
+            "1",
+            "19",
+            "1",
+            "10",
+            "1",
+            "1",
+            "17",
+            "4"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "26",
+            "29",
+            "18",
+            "29",
+            "19",
+            "22",
+            "2",
+            "17",
+            "19",
+            "5",
+            "11",
+            "5",
+            "19",
+            "5",
+            "14",
+            "31",
+            "1",
+            "3",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 7,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "26",
+            "19",
+            "19",
+            "19",
+            "19",
+            "22",
+            "2",
+            "17",
+            "19",
+            "15",
+            "31",
+            "15",
+            "19",
+            "13",
+            "14",
+            "11",
+            "1",
+            "13",
+            "24"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "original/*": {
+      "rows": [
+        {
+          "prompt": "Compute 62 * 34. Respond with one integer only.",
+          "gold": "2108",
+          "expr": "62*34"
+        },
+        {
+          "prompt": "Compute 64 * 38. Respond with one integer only.",
+          "gold": "2432",
+          "expr": "64*38"
+        },
+        {
+          "prompt": "Compute 60 * 31. Respond with one integer only.",
+          "gold": "1860",
+          "expr": "60*31"
+        },
+        {
+          "prompt": "Compute 55 * 37. Respond with one integer only.",
+          "gold": "2035",
+          "expr": "55*37"
+        },
+        {
+          "prompt": "Compute 64 * 35. Respond with one integer only.",
+          "gold": "2240",
+          "expr": "64*35"
+        },
+        {
+          "prompt": "Compute 58 * 37. Respond with one integer only.",
+          "gold": "2146",
+          "expr": "58*37"
+        },
+        {
+          "prompt": "Compute 61 * 39. Respond with one integer only.",
+          "gold": "2379",
+          "expr": "61*39"
+        },
+        {
+          "prompt": "Compute 63 * 31. Respond with one integer only.",
+          "gold": "1953",
+          "expr": "63*31"
+        },
+        {
+          "prompt": "Compute 65 * 38. Respond with one integer only.",
+          "gold": "2470",
+          "expr": "65*38"
+        },
+        {
+          "prompt": "Compute 58 * 39. Respond with one integer only.",
+          "gold": "2262",
+          "expr": "58*39"
+        },
+        {
+          "prompt": "Compute 67 * 32. Respond with one integer only.",
+          "gold": "2144",
+          "expr": "67*32"
+        },
+        {
+          "prompt": "Compute 69 * 38. Respond with one integer only.",
+          "gold": "2622",
+          "expr": "69*38"
+        },
+        {
+          "prompt": "Compute 57 * 32. Respond with one integer only.",
+          "gold": "1824",
+          "expr": "57*32"
+        },
+        {
+          "prompt": "Compute 52 * 33. Respond with one integer only.",
+          "gold": "1716",
+          "expr": "52*33"
+        },
+        {
+          "prompt": "Compute 59 * 36. Respond with one integer only.",
+          "gold": "2124",
+          "expr": "59*36"
+        },
+        {
+          "prompt": "Compute 53 * 39. Respond with one integer only.",
+          "gold": "2067",
+          "expr": "53*39"
+        },
+        {
+          "prompt": "Compute 62 * 31. Respond with one integer only.",
+          "gold": "1922",
+          "expr": "62*31"
+        },
+        {
+          "prompt": "Compute 53 * 32. Respond with one integer only.",
+          "gold": "1696",
+          "expr": "53*32"
+        },
+        {
+          "prompt": "Compute 68 * 35. Respond with one integer only.",
+          "gold": "2380",
+          "expr": "68*35"
+        },
+        {
+          "prompt": "Compute 55 * 31. Respond with one integer only.",
+          "gold": "1705",
+          "expr": "55*31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "112",
+            "2352",
+            "231",
+            "159",
+            "2240",
+            "208",
+            "233",
+            "243",
+            "238",
+            "222",
+            "224",
+            "266",
+            "184",
+            "1764",
+            "204",
+            "201",
+            "192",
+            "1344",
+            "238",
+            "175"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 6,
+          "shifted_gold": 0,
+          "answers": [
+            "2184",
+            "2368",
+            "1860",
+            "2070",
+            "2240",
+            "2148",
+            "2379",
+            "1953",
+            "2470",
+            "2298",
+            "2132",
+            "2658",
+            "1856",
+            "1",
+            "2120",
+            "2079",
+            "1920",
+            "1704",
+            "2380",
+            "1700"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "224",
+            "576",
+            "186",
+            "199",
+            "224",
+            "208",
+            "183",
+            "193",
+            "490",
+            "208",
+            "224",
+            "1260",
+            "144",
+            "176",
+            "324",
+            "201",
+            "182",
+            "176",
+            "980",
+            "166"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "320",
+            "236",
+            "166",
+            "224",
+            "170",
+            "3",
+            "3",
+            "318",
+            "182",
+            "208",
+            "266",
+            "224",
+            "136",
+            "240",
+            "209",
+            "6",
+            "168",
+            "190",
+            "335"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "(2)",
+            "5",
+            "186",
+            "399",
+            "5",
+            "42",
+            "237",
+            "6",
+            "302",
+            "42",
+            "(1024)",
+            "25",
+            "143",
+            "(11,0)",
+            "328",
+            "53",
+            "6",
+            "(8, 1024)",
+            "488",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "92",
+            "2224",
+            "1860",
+            "185",
+            "224",
+            "208",
+            "61",
+            "63",
+            "2290",
+            "208",
+            "224",
+            "207",
+            "185",
+            "140",
+            "204",
+            "53",
+            "62",
+            "1344",
+            "235",
+            "175"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "22",
+            "488",
+            "186",
+            "275",
+            "224",
+            "281",
+            "237",
+            "63",
+            "325",
+            "234",
+            "224",
+            "273",
+            "228",
+            "156",
+            "222",
+            "39",
+            "622",
+            "16",
+            "294",
+            "177"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "2240",
+            "2384",
+            "1860",
+            "1667",
+            "2350",
+            "1330",
+            "239",
+            "1953",
+            "2410",
+            "1832",
+            "2112",
+            "2658",
+            "1852",
+            "1",
+            "2076",
+            "2050",
+            "1920",
+            "1704",
+            "2380",
+            "1710"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "224",
+            "2304",
+            "186",
+            "199",
+            "224",
+            "208",
+            "233",
+            "193",
+            "230",
+            "174",
+            "224",
+            "258",
+            "576",
+            "176",
+            "324",
+            "201",
+            "182",
+            "136",
+            "980",
+            "166"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "224",
+            "1920",
+            "236",
+            "159",
+            "224",
+            "209",
+            "3",
+            "3",
+            "1950",
+            "182",
+            "208",
+            "266",
+            "224",
+            "136",
+            "240",
+            "209",
+            "622",
+            "168",
+            "190",
+            "335"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "224",
+            "5",
+            "186",
+            "399",
+            "5",
+            "42",
+            "237",
+            "250",
+            "302",
+            "42",
+            "224",
+            "25",
+            "143",
+            "(11,0)",
+            "328",
+            "221",
+            "186",
+            "136",
+            "238",
+            "355"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "92",
+            "2224",
+            "1860",
+            "185",
+            "2240",
+            "208",
+            "243",
+            "63",
+            "2290",
+            "208",
+            "224",
+            "249",
+            "185",
+            "1400",
+            "204",
+            "185",
+            "62",
+            "1344",
+            "235",
+            "175"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "22",
+            "488",
+            "1860",
+            "275",
+            "224",
+            "2780",
+            "237",
+            "251",
+            "299",
+            "234",
+            "224",
+            "273",
+            "184",
+            "156",
+            "213",
+            "201",
+            "622",
+            "16",
+            "238",
+            "177"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "answer/+": {
+      "rows": [
+        {
+          "prompt": "What is 62 + 34? Return only the numerical answer.",
+          "gold": "96",
+          "expr": "62+34"
+        },
+        {
+          "prompt": "What is 64 + 38? Return only the numerical answer.",
+          "gold": "102",
+          "expr": "64+38"
+        },
+        {
+          "prompt": "What is 60 + 31? Return only the numerical answer.",
+          "gold": "91",
+          "expr": "60+31"
+        },
+        {
+          "prompt": "What is 55 + 37? Return only the numerical answer.",
+          "gold": "92",
+          "expr": "55+37"
+        },
+        {
+          "prompt": "What is 64 + 35? Return only the numerical answer.",
+          "gold": "99",
+          "expr": "64+35"
+        },
+        {
+          "prompt": "What is 58 + 37? Return only the numerical answer.",
+          "gold": "95",
+          "expr": "58+37"
+        },
+        {
+          "prompt": "What is 61 + 39? Return only the numerical answer.",
+          "gold": "100",
+          "expr": "61+39"
+        },
+        {
+          "prompt": "What is 63 + 31? Return only the numerical answer.",
+          "gold": "94",
+          "expr": "63+31"
+        },
+        {
+          "prompt": "What is 65 + 38? Return only the numerical answer.",
+          "gold": "103",
+          "expr": "65+38"
+        },
+        {
+          "prompt": "What is 58 + 39? Return only the numerical answer.",
+          "gold": "97",
+          "expr": "58+39"
+        },
+        {
+          "prompt": "What is 67 + 32? Return only the numerical answer.",
+          "gold": "99",
+          "expr": "67+32"
+        },
+        {
+          "prompt": "What is 69 + 38? Return only the numerical answer.",
+          "gold": "107",
+          "expr": "69+38"
+        },
+        {
+          "prompt": "What is 57 + 32? Return only the numerical answer.",
+          "gold": "89",
+          "expr": "57+32"
+        },
+        {
+          "prompt": "What is 52 + 33? Return only the numerical answer.",
+          "gold": "85",
+          "expr": "52+33"
+        },
+        {
+          "prompt": "What is 59 + 36? Return only the numerical answer.",
+          "gold": "95",
+          "expr": "59+36"
+        },
+        {
+          "prompt": "What is 53 + 39? Return only the numerical answer.",
+          "gold": "92",
+          "expr": "53+39"
+        },
+        {
+          "prompt": "What is 62 + 31? Return only the numerical answer.",
+          "gold": "93",
+          "expr": "62+31"
+        },
+        {
+          "prompt": "What is 53 + 32? Return only the numerical answer.",
+          "gold": "85",
+          "expr": "53+32"
+        },
+        {
+          "prompt": "What is 68 + 35? Return only the numerical answer.",
+          "gold": "103",
+          "expr": "68+35"
+        },
+        {
+          "prompt": "What is 55 + 31? Return only the numerical answer.",
+          "gold": "86",
+          "expr": "55+31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 14,
+          "shifted_gold": 0,
+          "answers": [
+            "78",
+            "102",
+            "91",
+            "72",
+            "99",
+            "75",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "89",
+            "65",
+            "99",
+            "92",
+            "93",
+            "85",
+            "103",
+            "66"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "92",
+            "99",
+            "95",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "89",
+            "85",
+            "100",
+            "92",
+            "93",
+            "85",
+            "103",
+            "86"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 8,
+          "shifted_gold": 1,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "91",
+            "99",
+            "100",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "103",
+            "98",
+            "99",
+            "129",
+            "95",
+            "65",
+            "99",
+            "53 + 39 = 92",
+            "63",
+            "85",
+            "103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62 + 34 = 96",
+            "64 + 38 = 102",
+            "60 + 31 = 91",
+            "55 + 37 = 92",
+            "64 + 35 = 99",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "65 + 38 = 103",
+            "58 + 39 = 97",
+            "67 + 32 = 99",
+            "69 + 38 = 107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "53 + 32 = 85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "100",
+            "61",
+            "88",
+            "64 + 35 = 99",
+            "71",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "73",
+            "71",
+            "99",
+            "69 + 38 = 107",
+            "89",
+            "65",
+            "59 + 36 = 95",
+            "106",
+            "63",
+            "85",
+            "68 + 35 = 103",
+            "88"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 2,
+          "shifted_gold": 2,
+          "answers": [
+            "78",
+            "102",
+            "91",
+            "77",
+            "64 + 35 = 99",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "97",
+            "58 + 39 = 97",
+            "67 + 32 = 99",
+            "69 + 38 = 107",
+            "85",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "53 + 32 = 85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 1,
+          "shifted_gold": 1,
+          "answers": [
+            "62 + 34 = 96",
+            "62",
+            "91",
+            "55 + 37 = 92",
+            "49",
+            "91",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "97",
+            "91",
+            "67 + 32 = 99",
+            "69 + 38 = 107",
+            "91",
+            "91",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "63",
+            "53 + 32 = 85",
+            "63",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 17,
+          "shifted_gold": 0,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "92",
+            "64 + 35 = 99",
+            "75",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "89",
+            "85",
+            "99",
+            "92",
+            "93",
+            "85",
+            "103",
+            "86"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 11,
+          "shifted_gold": 2,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "92",
+            "99",
+            "100",
+            "100",
+            "63 + 31 = 94",
+            "103",
+            "98",
+            "99",
+            "129",
+            "95",
+            "65",
+            "99",
+            "93",
+            "93",
+            "85",
+            "103",
+            "77"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62 + 34 = 96",
+            "64 + 38 = 102",
+            "61",
+            "55 + 37 = 92",
+            "64 + 35 = 99",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "65 + 38 = 103",
+            "58 + 39 = 97",
+            "67 + 32 = 99",
+            "69 + 38 = 107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "53 + 32 = 85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "100",
+            "71",
+            "88",
+            "100",
+            "71",
+            "122",
+            "100",
+            "73",
+            "71",
+            "99",
+            "111",
+            "95",
+            "65",
+            "99",
+            "106",
+            "71",
+            "85",
+            "103",
+            "88"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 4,
+          "shifted_gold": 2,
+          "answers": [
+            "78",
+            "102",
+            "91",
+            "77",
+            "64 + 35 = 99",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "97",
+            "58 + 39 = 97",
+            "67 + 32 = 99",
+            "107",
+            "85",
+            "65",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "85",
+            "93",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 5,
+          "shifted_gold": 1,
+          "answers": [
+            "62 + 34 = 96",
+            "62",
+            "91",
+            "92",
+            "49",
+            "97",
+            "122",
+            "63 + 31 = 94",
+            "97",
+            "97",
+            "99",
+            "111",
+            "91",
+            "91",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "63",
+            "53 + 32 = 85",
+            "63",
+            "86"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "answer/-": {
+      "rows": [
+        {
+          "prompt": "What is 62 - 34? Return only the numerical answer.",
+          "gold": "28",
+          "expr": "62-34"
+        },
+        {
+          "prompt": "What is 64 - 38? Return only the numerical answer.",
+          "gold": "26",
+          "expr": "64-38"
+        },
+        {
+          "prompt": "What is 60 - 31? Return only the numerical answer.",
+          "gold": "29",
+          "expr": "60-31"
+        },
+        {
+          "prompt": "What is 55 - 37? Return only the numerical answer.",
+          "gold": "18",
+          "expr": "55-37"
+        },
+        {
+          "prompt": "What is 64 - 35? Return only the numerical answer.",
+          "gold": "29",
+          "expr": "64-35"
+        },
+        {
+          "prompt": "What is 58 - 37? Return only the numerical answer.",
+          "gold": "21",
+          "expr": "58-37"
+        },
+        {
+          "prompt": "What is 61 - 39? Return only the numerical answer.",
+          "gold": "22",
+          "expr": "61-39"
+        },
+        {
+          "prompt": "What is 63 - 31? Return only the numerical answer.",
+          "gold": "32",
+          "expr": "63-31"
+        },
+        {
+          "prompt": "What is 65 - 38? Return only the numerical answer.",
+          "gold": "27",
+          "expr": "65-38"
+        },
+        {
+          "prompt": "What is 58 - 39? Return only the numerical answer.",
+          "gold": "19",
+          "expr": "58-39"
+        },
+        {
+          "prompt": "What is 67 - 32? Return only the numerical answer.",
+          "gold": "35",
+          "expr": "67-32"
+        },
+        {
+          "prompt": "What is 69 - 38? Return only the numerical answer.",
+          "gold": "31",
+          "expr": "69-38"
+        },
+        {
+          "prompt": "What is 57 - 32? Return only the numerical answer.",
+          "gold": "25",
+          "expr": "57-32"
+        },
+        {
+          "prompt": "What is 52 - 33? Return only the numerical answer.",
+          "gold": "19",
+          "expr": "52-33"
+        },
+        {
+          "prompt": "What is 59 - 36? Return only the numerical answer.",
+          "gold": "23",
+          "expr": "59-36"
+        },
+        {
+          "prompt": "What is 53 - 39? Return only the numerical answer.",
+          "gold": "14",
+          "expr": "53-39"
+        },
+        {
+          "prompt": "What is 62 - 31? Return only the numerical answer.",
+          "gold": "31",
+          "expr": "62-31"
+        },
+        {
+          "prompt": "What is 53 - 32? Return only the numerical answer.",
+          "gold": "21",
+          "expr": "53-32"
+        },
+        {
+          "prompt": "What is 68 - 35? Return only the numerical answer.",
+          "gold": "33",
+          "expr": "68-35"
+        },
+        {
+          "prompt": "What is 55 - 31? Return only the numerical answer.",
+          "gold": "24",
+          "expr": "55-31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 18,
+          "shifted_gold": 0,
+          "answers": [
+            "28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "22",
+            "32",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "3",
+            "14",
+            "31",
+            "21",
+            "33",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "22",
+            "32",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "14",
+            "31",
+            "21",
+            "27",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 6,
+          "shifted_gold": 1,
+          "answers": [
+            "-8",
+            "26",
+            "19",
+            "19",
+            "19",
+            "21",
+            "61 - 39 = 22",
+            "31",
+            "-27",
+            "19",
+            "9",
+            "31",
+            "19",
+            "19",
+            "-23",
+            "53 - 39 = 14",
+            "31",
+            "1",
+            "13",
+            "19"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "62-34=28",
+            "16",
+            "19",
+            "55 - 37 = 18",
+            "64-35 = 29",
+            "1",
+            "61 - 39 = 22",
+            "2",
+            "13",
+            "19",
+            "15",
+            "69 - 38 = 31",
+            "5",
+            "19",
+            "59 - 36 = 23",
+            "53 - 39 = 14",
+            "31",
+            "1",
+            "3",
+            "55 - 31 = 24"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 5,
+          "shifted_gold": 0,
+          "answers": [
+            "-8",
+            "-26",
+            "19",
+            "18",
+            "19",
+            "21",
+            "-2",
+            "40",
+            "-27",
+            "17",
+            "35",
+            "-31",
+            "1",
+            "19",
+            "17",
+            "10",
+            "31",
+            "1",
+            "27",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 12,
+          "shifted_gold": 0,
+          "answers": [
+            "62 - 34 = 28",
+            "26",
+            "29",
+            "18",
+            "49",
+            "19",
+            "61 - 39 = 22",
+            "31",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "53 - 39 = 14",
+            "31",
+            "53 - 32 = 21",
+            "27",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 6,
+          "shifted_gold": 1,
+          "answers": [
+            "22",
+            "26",
+            "19",
+            "19",
+            "19",
+            "19",
+            "61 - 39 = 22",
+            "31",
+            "25",
+            "19",
+            "17",
+            "31",
+            "19",
+            "19",
+            "13",
+            "53 - 39 = 14",
+            "31",
+            "21",
+            "13",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "22",
+            "32",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "14",
+            "31",
+            "21",
+            "33",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 9,
+          "shifted_gold": 0,
+          "answers": [
+            "18",
+            "26",
+            "19",
+            "19",
+            "19",
+            "21",
+            "61 - 39 = 22",
+            "31",
+            "17",
+            "19",
+            "25",
+            "31",
+            "25",
+            "19",
+            "23",
+            "53 - 39 = 14",
+            "31",
+            "21",
+            "13",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "62-34=28",
+            "16",
+            "19",
+            "55 - 37 = 18",
+            "19",
+            "1",
+            "61 - 39 = 22",
+            "2",
+            "17",
+            "19",
+            "15",
+            "21",
+            "5",
+            "19",
+            "59 - 36 = 23",
+            "53 - 39 = 14",
+            "31",
+            "1",
+            "3",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 10,
+          "shifted_gold": 1,
+          "answers": [
+            "26",
+            "10",
+            "19",
+            "18",
+            "29",
+            "21",
+            "22",
+            "50",
+            "-27",
+            "19",
+            "35",
+            "31",
+            "1",
+            "19",
+            "17",
+            "14",
+            "31",
+            "1",
+            "27",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 15,
+          "shifted_gold": 0,
+          "answers": [
+            "62 - 34 = 28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "61 - 39 = 22",
+            "31",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "53 - 39 = 14",
+            "31",
+            "21",
+            "27",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 11,
+          "shifted_gold": 1,
+          "answers": [
+            "22",
+            "26",
+            "19",
+            "19",
+            "19",
+            "21",
+            "22",
+            "32",
+            "27",
+            "19",
+            "15",
+            "31",
+            "19",
+            "19",
+            "13",
+            "14",
+            "31",
+            "21",
+            "13",
+            "14"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "answer/*": {
+      "rows": [
+        {
+          "prompt": "What is 62 * 34? Return only the numerical answer.",
+          "gold": "2108",
+          "expr": "62*34"
+        },
+        {
+          "prompt": "What is 64 * 38? Return only the numerical answer.",
+          "gold": "2432",
+          "expr": "64*38"
+        },
+        {
+          "prompt": "What is 60 * 31? Return only the numerical answer.",
+          "gold": "1860",
+          "expr": "60*31"
+        },
+        {
+          "prompt": "What is 55 * 37? Return only the numerical answer.",
+          "gold": "2035",
+          "expr": "55*37"
+        },
+        {
+          "prompt": "What is 64 * 35? Return only the numerical answer.",
+          "gold": "2240",
+          "expr": "64*35"
+        },
+        {
+          "prompt": "What is 58 * 37? Return only the numerical answer.",
+          "gold": "2146",
+          "expr": "58*37"
+        },
+        {
+          "prompt": "What is 61 * 39? Return only the numerical answer.",
+          "gold": "2379",
+          "expr": "61*39"
+        },
+        {
+          "prompt": "What is 63 * 31? Return only the numerical answer.",
+          "gold": "1953",
+          "expr": "63*31"
+        },
+        {
+          "prompt": "What is 65 * 38? Return only the numerical answer.",
+          "gold": "2470",
+          "expr": "65*38"
+        },
+        {
+          "prompt": "What is 58 * 39? Return only the numerical answer.",
+          "gold": "2262",
+          "expr": "58*39"
+        },
+        {
+          "prompt": "What is 67 * 32? Return only the numerical answer.",
+          "gold": "2144",
+          "expr": "67*32"
+        },
+        {
+          "prompt": "What is 69 * 38? Return only the numerical answer.",
+          "gold": "2622",
+          "expr": "69*38"
+        },
+        {
+          "prompt": "What is 57 * 32? Return only the numerical answer.",
+          "gold": "1824",
+          "expr": "57*32"
+        },
+        {
+          "prompt": "What is 52 * 33? Return only the numerical answer.",
+          "gold": "1716",
+          "expr": "52*33"
+        },
+        {
+          "prompt": "What is 59 * 36? Return only the numerical answer.",
+          "gold": "2124",
+          "expr": "59*36"
+        },
+        {
+          "prompt": "What is 53 * 39? Return only the numerical answer.",
+          "gold": "2067",
+          "expr": "53*39"
+        },
+        {
+          "prompt": "What is 62 * 31? Return only the numerical answer.",
+          "gold": "1922",
+          "expr": "62*31"
+        },
+        {
+          "prompt": "What is 53 * 32? Return only the numerical answer.",
+          "gold": "1696",
+          "expr": "53*32"
+        },
+        {
+          "prompt": "What is 68 * 35? Return only the numerical answer.",
+          "gold": "2380",
+          "expr": "68*35"
+        },
+        {
+          "prompt": "What is 55 * 31? Return only the numerical answer.",
+          "gold": "1705",
+          "expr": "55*31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 4,
+          "shifted_gold": 0,
+          "answers": [
+            "1128",
+            "2352",
+            "1860",
+            "1595",
+            "2350",
+            "1698",
+            "239",
+            "978",
+            "2340",
+            "2222",
+            "2144",
+            "2652",
+            "1852",
+            "1764",
+            "2088",
+            "2013",
+            "1922",
+            "1064",
+            "2380",
+            "1751"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 6,
+          "shifted_gold": 0,
+          "answers": [
+            "2184",
+            "2408",
+            "1860",
+            "2065",
+            "2350",
+            "1374",
+            "2419",
+            "1953",
+            "2470",
+            "2342",
+            "2172",
+            "2652",
+            "1854",
+            "1764",
+            "2106",
+            "2057",
+            "1922",
+            "1704",
+            "2380",
+            "1705"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "232",
+            "2308",
+            "1860",
+            "1995",
+            "2240",
+            "208",
+            "1839",
+            "1933",
+            "2300",
+            "2782",
+            "2240",
+            "1292",
+            "1852",
+            "1764",
+            "204",
+            "531",
+            "1862",
+            "1402",
+            "2380",
+            "1775"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "22",
+            "1928",
+            "236",
+            "1595",
+            "2240",
+            "168",
+            "243",
+            "63 * 31 = 1953",
+            "1950",
+            "1838",
+            "2112",
+            "2222",
+            "1792",
+            "1",
+            "18",
+            "53 * 39 = 2067",
+            "622",
+            "1664",
+            "2350",
+            "1751"
+          ],
+          "unfinished": [
+            7,
+            15
+          ]
+        },
+        "true_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            " Gent",
+            "2944",
+            "182",
+            "2485",
+            "290",
+            "262",
+            "233",
+            "1853",
+            "3020",
+            "348",
+            "4492",
+            "2482",
+            "1428",
+            "5",
+            "2654",
+            "233",
+            "1862",
+            "143",
+            "238",
+            "275"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "2228",
+            "2,472",
+            "1860",
+            "1925",
+            "2,600",
+            "208",
+            "2449",
+            "63 * 31 = 1953",
+            "2,482",
+            "2342",
+            "2240",
+            "2078",
+            "1854",
+            "52 * 33 = 1764",
+            "2124",
+            "53 * 39 = 2087",
+            "62 * 31 = 1922",
+            "53 * 32 = 1736",
+            "2350",
+            "1751"
+          ],
+          "unfinished": [
+            7,
+            13,
+            15,
+            16,
+            17
+          ]
+        },
+        "true_4": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "2228",
+            "3728",
+            "1860",
+            "2095",
+            "2240",
+            "2186",
+            "243",
+            "243",
+            "2910",
+            "2342",
+            "2240",
+            "2732",
+            "1852",
+            "1566",
+            "2136",
+            "2013",
+            "1922",
+            "53 * 32 = 1736",
+            "2350",
+            "1775"
+          ],
+          "unfinished": [
+            17
+          ]
+        },
+        "text": {
+          "correct": 5,
+          "shifted_gold": 0,
+          "answers": [
+            "2184",
+            "2392",
+            "1860",
+            "2065",
+            "2350",
+            "1374",
+            "2419",
+            "1953",
+            "2418",
+            "1832",
+            "2144",
+            "2652",
+            "1854",
+            "1,716",
+            "2088",
+            "2037",
+            "1922",
+            "1704",
+            "2380",
+            "1751"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "232",
+            "2308",
+            "1860",
+            "1995",
+            "2240",
+            "208",
+            "1839",
+            "1933",
+            "2300",
+            "2222",
+            "2240",
+            "2492",
+            "1852",
+            "1764",
+            "204",
+            "2013",
+            "1862",
+            "1764",
+            "2380",
+            "1775"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "2228",
+            "1928",
+            "236",
+            "1595",
+            "1840",
+            "168",
+            "239",
+            "978",
+            "1940",
+            "1832",
+            "2112",
+            "2222",
+            "1792",
+            "1086",
+            "2094",
+            "1683",
+            "1922",
+            "168",
+            "2350",
+            "1751"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "2332",
+            "2944",
+            "1860",
+            "2485",
+            "2904",
+            "262",
+            "233",
+            "2373",
+            "3020",
+            "348",
+            "4492",
+            "2482",
+            "1428",
+            "1402",
+            "2654",
+            "233",
+            "1862",
+            "1432",
+            "238",
+            "275"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "2228",
+            "2228",
+            "1860",
+            "1995",
+            "2,600",
+            "208",
+            "2449",
+            "2013",
+            "2,482",
+            "2342",
+            "2240",
+            "2078",
+            "1854",
+            "52 * 33 = 1764",
+            "2124",
+            "2127",
+            "62 * 31 = 1922",
+            "53 * 32 = 1736",
+            "2350",
+            "1751"
+          ],
+          "unfinished": [
+            13,
+            16,
+            17
+          ]
+        },
+        "text_4": {
+          "correct": 4,
+          "shifted_gold": 0,
+          "answers": [
+            "2228",
+            "3728",
+            "1860",
+            "2095",
+            "2240",
+            "2186",
+            "243",
+            "2013",
+            "2430",
+            "2342",
+            "2240",
+            "2732",
+            "1852",
+            "1746",
+            "2136",
+            "2013",
+            "1922",
+            "1704",
+            "2380",
+            "1775"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "digits/+": {
+      "rows": [
+        {
+          "prompt": "Evaluate 62 + 34. Output digits only.",
+          "gold": "96",
+          "expr": "62+34"
+        },
+        {
+          "prompt": "Evaluate 64 + 38. Output digits only.",
+          "gold": "102",
+          "expr": "64+38"
+        },
+        {
+          "prompt": "Evaluate 60 + 31. Output digits only.",
+          "gold": "91",
+          "expr": "60+31"
+        },
+        {
+          "prompt": "Evaluate 55 + 37. Output digits only.",
+          "gold": "92",
+          "expr": "55+37"
+        },
+        {
+          "prompt": "Evaluate 64 + 35. Output digits only.",
+          "gold": "99",
+          "expr": "64+35"
+        },
+        {
+          "prompt": "Evaluate 58 + 37. Output digits only.",
+          "gold": "95",
+          "expr": "58+37"
+        },
+        {
+          "prompt": "Evaluate 61 + 39. Output digits only.",
+          "gold": "100",
+          "expr": "61+39"
+        },
+        {
+          "prompt": "Evaluate 63 + 31. Output digits only.",
+          "gold": "94",
+          "expr": "63+31"
+        },
+        {
+          "prompt": "Evaluate 65 + 38. Output digits only.",
+          "gold": "103",
+          "expr": "65+38"
+        },
+        {
+          "prompt": "Evaluate 58 + 39. Output digits only.",
+          "gold": "97",
+          "expr": "58+39"
+        },
+        {
+          "prompt": "Evaluate 67 + 32. Output digits only.",
+          "gold": "99",
+          "expr": "67+32"
+        },
+        {
+          "prompt": "Evaluate 69 + 38. Output digits only.",
+          "gold": "107",
+          "expr": "69+38"
+        },
+        {
+          "prompt": "Evaluate 57 + 32. Output digits only.",
+          "gold": "89",
+          "expr": "57+32"
+        },
+        {
+          "prompt": "Evaluate 52 + 33. Output digits only.",
+          "gold": "85",
+          "expr": "52+33"
+        },
+        {
+          "prompt": "Evaluate 59 + 36. Output digits only.",
+          "gold": "95",
+          "expr": "59+36"
+        },
+        {
+          "prompt": "Evaluate 53 + 39. Output digits only.",
+          "gold": "92",
+          "expr": "53+39"
+        },
+        {
+          "prompt": "Evaluate 62 + 31. Output digits only.",
+          "gold": "93",
+          "expr": "62+31"
+        },
+        {
+          "prompt": "Evaluate 53 + 32. Output digits only.",
+          "gold": "85",
+          "expr": "53+32"
+        },
+        {
+          "prompt": "Evaluate 68 + 35. Output digits only.",
+          "gold": "103",
+          "expr": "68+35"
+        },
+        {
+          "prompt": "Evaluate 55 + 31. Output digits only.",
+          "gold": "86",
+          "expr": "55+31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "6",
+            "61",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "63",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64 + 38 = 102",
+            "60",
+            "55",
+            "64 + 35 = 99",
+            "58",
+            "61",
+            "63 + 31 = 94",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57 + 32 = 89",
+            "53",
+            "59 + 36 = 95",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "12",
+            "64",
+            "120",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "13",
+            "58",
+            "-67",
+            "69",
+            "45",
+            "104",
+            "59",
+            "53",
+            "12",
+            "45",
+            "120",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "6",
+            "1",
+            "55",
+            "6",
+            "58",
+            "1",
+            "63",
+            "6",
+            "58",
+            "6",
+            "6",
+            "57",
+            "0",
+            "59",
+            "53",
+            "62",
+            "53",
+            "6",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "10",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64 + 38 = 102",
+            "61",
+            "55",
+            "64 + 35 = 99",
+            "58",
+            "61",
+            "63 + 31 = 94",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59 + 36 = 95",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64 + 38 = 102",
+            "60",
+            "55",
+            "64 + 35 = 99",
+            "58",
+            "61",
+            "63 + 31 = 94",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59 + 36 = 95",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "12",
+            "64",
+            "61",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "65",
+            "69",
+            "45",
+            "55",
+            "59",
+            "53",
+            "12",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "6",
+            "1",
+            "55",
+            "6",
+            "58",
+            "1",
+            "63",
+            "6",
+            "58",
+            "6",
+            "6",
+            "57",
+            "0",
+            "59",
+            "53",
+            "62",
+            "53",
+            "6",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "10",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64+38=102",
+            "61",
+            "55",
+            "64 + 35 = 99",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "digits/-": {
+      "rows": [
+        {
+          "prompt": "Evaluate 62 - 34. Output digits only.",
+          "gold": "28",
+          "expr": "62-34"
+        },
+        {
+          "prompt": "Evaluate 64 - 38. Output digits only.",
+          "gold": "26",
+          "expr": "64-38"
+        },
+        {
+          "prompt": "Evaluate 60 - 31. Output digits only.",
+          "gold": "29",
+          "expr": "60-31"
+        },
+        {
+          "prompt": "Evaluate 55 - 37. Output digits only.",
+          "gold": "18",
+          "expr": "55-37"
+        },
+        {
+          "prompt": "Evaluate 64 - 35. Output digits only.",
+          "gold": "29",
+          "expr": "64-35"
+        },
+        {
+          "prompt": "Evaluate 58 - 37. Output digits only.",
+          "gold": "21",
+          "expr": "58-37"
+        },
+        {
+          "prompt": "Evaluate 61 - 39. Output digits only.",
+          "gold": "22",
+          "expr": "61-39"
+        },
+        {
+          "prompt": "Evaluate 63 - 31. Output digits only.",
+          "gold": "32",
+          "expr": "63-31"
+        },
+        {
+          "prompt": "Evaluate 65 - 38. Output digits only.",
+          "gold": "27",
+          "expr": "65-38"
+        },
+        {
+          "prompt": "Evaluate 58 - 39. Output digits only.",
+          "gold": "19",
+          "expr": "58-39"
+        },
+        {
+          "prompt": "Evaluate 67 - 32. Output digits only.",
+          "gold": "35",
+          "expr": "67-32"
+        },
+        {
+          "prompt": "Evaluate 69 - 38. Output digits only.",
+          "gold": "31",
+          "expr": "69-38"
+        },
+        {
+          "prompt": "Evaluate 57 - 32. Output digits only.",
+          "gold": "25",
+          "expr": "57-32"
+        },
+        {
+          "prompt": "Evaluate 52 - 33. Output digits only.",
+          "gold": "19",
+          "expr": "52-33"
+        },
+        {
+          "prompt": "Evaluate 59 - 36. Output digits only.",
+          "gold": "23",
+          "expr": "59-36"
+        },
+        {
+          "prompt": "Evaluate 53 - 39. Output digits only.",
+          "gold": "14",
+          "expr": "53-39"
+        },
+        {
+          "prompt": "Evaluate 62 - 31. Output digits only.",
+          "gold": "31",
+          "expr": "62-31"
+        },
+        {
+          "prompt": "Evaluate 53 - 32. Output digits only.",
+          "gold": "21",
+          "expr": "53-32"
+        },
+        {
+          "prompt": "Evaluate 68 - 35. Output digits only.",
+          "gold": "33",
+          "expr": "68-35"
+        },
+        {
+          "prompt": "Evaluate 55 - 31. Output digits only.",
+          "gold": "24",
+          "expr": "55-31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "6",
+            "2",
+            "12",
+            "49",
+            "5",
+            "00",
+            "2",
+            "51",
+            "5",
+            "5",
+            "61",
+            "5",
+            "19",
+            "5",
+            "10",
+            "1",
+            "1",
+            "53",
+            "44"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "62 - 34 = 28",
+            "64 - 38 = 26",
+            "59",
+            "55 - 37 = 18",
+            "64 - 35 = 29",
+            "58 - 37 = 21",
+            "61 - 39 = 22",
+            "63 - 31 = 32",
+            "65 - 38 = 27",
+            "58 - 39 = 19",
+            "35",
+            "69 - 38 = 31",
+            "57 - 32 = 25",
+            "52 - 33 = 19",
+            "59 - 36 = 23",
+            "53 - 39 = 14",
+            "31",
+            "53 - 32 = 21",
+            "68 - 35 = 33",
+            "55 - 31 = 24"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "-34",
+            "-2",
+            "-",
+            "-",
+            "-35",
+            "-",
+            "-39",
+            "-",
+            "-2",
+            "-",
+            "-",
+            "-38",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-31",
+            "-",
+            "-35",
+            "-"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62-34=28",
+            "6",
+            "0",
+            "0",
+            "-35",
+            "6",
+            "6",
+            "6",
+            "6",
+            "6",
+            "-",
+            "6",
+            "5",
+            "-",
+            "59 - 36 = 23",
+            "0",
+            "6",
+            "1",
+            "0",
+            "0"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "-34",
+            "-2",
+            "-",
+            "55 - 37 = 18",
+            "-35",
+            "-",
+            "-",
+            "-",
+            "-2",
+            "-",
+            "-",
+            "-38",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-31",
+            "-",
+            "-35",
+            "-"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "10",
+            "31",
+            "55 - 37 = 18",
+            "49",
+            "49",
+            "61 - 39 = 22",
+            "31",
+            "65-38=27",
+            "49",
+            "5",
+            "61",
+            "5",
+            "52 - 33 = 19",
+            "59 - 36 = 23",
+            "53 - 39 = 14",
+            "31",
+            "51",
+            "3",
+            "44"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "-34",
+            "-38",
+            "19",
+            "15",
+            "-35",
+            "-",
+            "61 - 39 = 22",
+            "11",
+            "-38",
+            "-",
+            "-",
+            "-38",
+            "15",
+            "-",
+            "11",
+            "19",
+            "11",
+            "19",
+            "13",
+            "23"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "58",
+            "64 - 38 = 26",
+            "59",
+            "55 - 37 = 18",
+            "49",
+            "51",
+            "61 - 39 = 22",
+            "2",
+            "65 - 38 = 27",
+            "49",
+            "5",
+            "69 - 38 = 31",
+            "5",
+            "19",
+            "59 - 36 = 23",
+            "53 - 39 = 14",
+            "31",
+            "21",
+            "53",
+            "55 - 31 = 24"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "-34",
+            "-2",
+            "-",
+            "-",
+            "-35",
+            "-",
+            "-",
+            "-",
+            "-2",
+            "-",
+            "-",
+            "-38",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-31",
+            "-",
+            "-35",
+            "-"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "6",
+            "0",
+            "0",
+            "-35",
+            "6",
+            "0",
+            "6",
+            "6",
+            "6",
+            "-",
+            "6",
+            "5",
+            "-",
+            "59 - 36 = 23",
+            "0",
+            "1",
+            "1",
+            "6",
+            "0"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "-34",
+            "-2",
+            "-",
+            "55 - 37 = 18",
+            "-35",
+            "-",
+            "-",
+            "-",
+            "-2",
+            "-",
+            "-",
+            "-38",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-31",
+            "-",
+            "-35",
+            "-"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "10",
+            "19",
+            "55 - 37 = 18",
+            "49",
+            "49",
+            "61 - 39 = 22",
+            "2",
+            "65-38=27",
+            "49",
+            "5",
+            "61",
+            "5",
+            "19",
+            "59 - 36 = 23",
+            "10",
+            "31",
+            "51",
+            "3",
+            "44"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "02",
+            "-38",
+            "19",
+            "15",
+            "-35",
+            "-",
+            "12",
+            "11",
+            "-38",
+            "-",
+            "15",
+            "11",
+            "15",
+            "-",
+            "11",
+            "15",
+            "11",
+            "19",
+            "13",
+            "23"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "digits/*": {
+      "rows": [
+        {
+          "prompt": "Evaluate 62 * 34. Output digits only.",
+          "gold": "2108",
+          "expr": "62*34"
+        },
+        {
+          "prompt": "Evaluate 64 * 38. Output digits only.",
+          "gold": "2432",
+          "expr": "64*38"
+        },
+        {
+          "prompt": "Evaluate 60 * 31. Output digits only.",
+          "gold": "1860",
+          "expr": "60*31"
+        },
+        {
+          "prompt": "Evaluate 55 * 37. Output digits only.",
+          "gold": "2035",
+          "expr": "55*37"
+        },
+        {
+          "prompt": "Evaluate 64 * 35. Output digits only.",
+          "gold": "2240",
+          "expr": "64*35"
+        },
+        {
+          "prompt": "Evaluate 58 * 37. Output digits only.",
+          "gold": "2146",
+          "expr": "58*37"
+        },
+        {
+          "prompt": "Evaluate 61 * 39. Output digits only.",
+          "gold": "2379",
+          "expr": "61*39"
+        },
+        {
+          "prompt": "Evaluate 63 * 31. Output digits only.",
+          "gold": "1953",
+          "expr": "63*31"
+        },
+        {
+          "prompt": "Evaluate 65 * 38. Output digits only.",
+          "gold": "2470",
+          "expr": "65*38"
+        },
+        {
+          "prompt": "Evaluate 58 * 39. Output digits only.",
+          "gold": "2262",
+          "expr": "58*39"
+        },
+        {
+          "prompt": "Evaluate 67 * 32. Output digits only.",
+          "gold": "2144",
+          "expr": "67*32"
+        },
+        {
+          "prompt": "Evaluate 69 * 38. Output digits only.",
+          "gold": "2622",
+          "expr": "69*38"
+        },
+        {
+          "prompt": "Evaluate 57 * 32. Output digits only.",
+          "gold": "1824",
+          "expr": "57*32"
+        },
+        {
+          "prompt": "Evaluate 52 * 33. Output digits only.",
+          "gold": "1716",
+          "expr": "52*33"
+        },
+        {
+          "prompt": "Evaluate 59 * 36. Output digits only.",
+          "gold": "2124",
+          "expr": "59*36"
+        },
+        {
+          "prompt": "Evaluate 53 * 39. Output digits only.",
+          "gold": "2067",
+          "expr": "53*39"
+        },
+        {
+          "prompt": "Evaluate 62 * 31. Output digits only.",
+          "gold": "1922",
+          "expr": "62*31"
+        },
+        {
+          "prompt": "Evaluate 53 * 32. Output digits only.",
+          "gold": "1696",
+          "expr": "53*32"
+        },
+        {
+          "prompt": "Evaluate 68 * 35. Output digits only.",
+          "gold": "2380",
+          "expr": "68*35"
+        },
+        {
+          "prompt": "Evaluate 55 * 31. Output digits only.",
+          "gold": "1705",
+          "expr": "55*31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "2",
+            "231",
+            "165",
+            "224",
+            "0",
+            "3",
+            "3",
+            "2",
+            "2",
+            "224",
+            "0",
+            "184",
+            "1664",
+            "0",
+            "1",
+            "62",
+            "1664",
+            "248",
+            "165"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "62 * 34 = 2188",
+            "512",
+            "186",
+            "385",
+            "2240",
+            "278",
+            "469",
+            "63 * 31 = 1953",
+            "305",
+            "292",
+            "268",
+            "538",
+            "256",
+            "532",
+            "459",
+            "53 * 39 = 2057",
+            "62 * 31 = 1922",
+            "536",
+            "680",
+            "550"
+          ],
+          "unfinished": [
+            0,
+            7,
+            15,
+            16
+          ]
+        },
+        "true_0": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1244",
+            "128",
+            "180",
+            "155",
+            "2240",
+            "116",
+            "61 * 39 = 2379",
+            "249",
+            "330",
+            "118",
+            "1344",
+            "1388",
+            "144",
+            "1344",
+            "1184",
+            "1342",
+            "1242",
+            "1344",
+            "2940",
+            "330"
+          ],
+          "unfinished": [
+            6
+          ]
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "6",
+            "0",
+            "5",
+            "0",
+            "0",
+            "6",
+            "63",
+            "6",
+            "5",
+            "0",
+            "6",
+            "0",
+            "1",
+            "59 * 36 = 2124",
+            "3",
+            "62",
+            "1",
+            "0",
+            "1"
+          ],
+          "unfinished": [
+            14
+          ]
+        },
+        "true_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "6",
+            "58",
+            "55 * 37 = 1625",
+            "64*35 = 2240",
+            "58 \u00d7 37 = 1694",
+            "61",
+            "63 * 31 = 1953",
+            "65*38 = 2418",
+            "58*39 = 2222",
+            "67*32 = 2176",
+            "6",
+            "57 * 32 = 1854",
+            "4",
+            "59 * 36 = 2124",
+            "53 * 39 = 2057",
+            "62",
+            "(1,2,3,4",
+            "68 * 35 = 2380",
+            "55 * 31 = 1735"
+          ],
+          "unfinished": [
+            3,
+            5,
+            7,
+            12,
+            14,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        "true_3": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "2",
+            "2310",
+            "235",
+            "256",
+            "58 * 37 = 1694",
+            "61 * 39 = 2379",
+            "63 * 31 = 1953",
+            "2",
+            "58*39=2222",
+            "67*32=1744",
+            "69*38 = 2622",
+            "2852",
+            "2652",
+            "59 * 36 = 2124",
+            "235",
+            "62*31=1922",
+            "53 * 32 = 1704",
+            "235",
+            "55 * 31 = 1735"
+          ],
+          "unfinished": [
+            5,
+            6,
+            7,
+            14,
+            17,
+            19
+          ]
+        },
+        "true_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "42",
+            "4",
+            "462",
+            "55 * 37 = 1625",
+            "4",
+            "46",
+            "61",
+            "63 * 31 = 1953",
+            "5",
+            "46",
+            "4",
+            "69 * 38 = 2652",
+            "429",
+            "52 * 33 = 1746",
+            "",
+            "53 * 39 = 2067",
+            "62",
+            "53 * 32 = 1704",
+            "68 * 35 = 2380",
+            "55 * 31 = 1735"
+          ],
+          "unfinished": [
+            3,
+            7,
+            11,
+            13,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        "text": {
+          "correct": 3,
+          "shifted_gold": 0,
+          "answers": [
+            "62 * 34 = 2188",
+            "248",
+            "1860",
+            "55 * 37 = 1625",
+            "2240",
+            "210",
+            "61 * 39 = 2379",
+            "63 * 31 = 1953",
+            "2530",
+            "292",
+            "2112",
+            "2678",
+            "185",
+            "260",
+            "239",
+            "53 * 39 = 2067",
+            "62 * 31 = 1922",
+            "1704",
+            "2380",
+            "55 * 31 = 1735"
+          ],
+          "unfinished": [
+            0,
+            3,
+            6,
+            7,
+            15,
+            16,
+            19
+          ]
+        },
+        "text_0": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1244",
+            "2468",
+            "180",
+            "155",
+            "2240",
+            "234",
+            "61 * 39 = 2379",
+            "249",
+            "330",
+            "234",
+            "1344",
+            "1388",
+            "144",
+            "1644",
+            "2994",
+            "203",
+            "1242",
+            "1344",
+            "2460",
+            "155"
+          ],
+          "unfinished": [
+            6
+          ]
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "6",
+            "0",
+            "0",
+            "0",
+            "0",
+            "6",
+            "63",
+            "6",
+            "5",
+            "0",
+            "6",
+            "0",
+            "0",
+            "0",
+            "3",
+            "62",
+            "1",
+            "0",
+            "1"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "6",
+            "0",
+            "55 * 37 = 1625",
+            "48",
+            "58 \u00d7 37 = 1694",
+            "61",
+            "63 * 31 = 1953",
+            "48",
+            "58*39 = 2222",
+            "67*32 = 2176",
+            "6",
+            "41",
+            "4",
+            "59 * 36 = 2124",
+            "53 * 39 = 2057",
+            "62",
+            "(1,2,3,4",
+            "48",
+            "55 * 31 = 1735"
+          ],
+          "unfinished": [
+            3,
+            5,
+            7,
+            14,
+            15,
+            17,
+            19
+          ]
+        },
+        "text_3": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "2",
+            "2310",
+            "235",
+            "2",
+            "58*37=2084",
+            "61",
+            "63 * 31 = 1953",
+            "2",
+            "58*39=2222",
+            "204",
+            "69*38 = 2622",
+            "185",
+            "2652",
+            "2",
+            "235",
+            "62*31=1922",
+            "2652",
+            "235",
+            "55 * 31 = 1735"
+          ],
+          "unfinished": [
+            7,
+            19
+          ]
+        },
+        "text_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "42",
+            "4",
+            "462",
+            "55 * 37 = 1625",
+            "4",
+            "46",
+            "61",
+            "63 * 31 = 1953",
+            "5",
+            "46",
+            "4",
+            "69*38 = 2652",
+            "429",
+            "52*33=1764",
+            "",
+            "41",
+            "62",
+            "53 * 32 = 1704",
+            "4",
+            "55 * 31 = 1735"
+          ],
+          "unfinished": [
+            3,
+            7,
+            17,
+            19
+          ]
+        }
+      }
+    },
+    "concise/+": {
+      "rows": [
+        {
+          "prompt": "62 + 34 = ? Give only the result.",
+          "gold": "96",
+          "expr": "62+34"
+        },
+        {
+          "prompt": "64 + 38 = ? Give only the result.",
+          "gold": "102",
+          "expr": "64+38"
+        },
+        {
+          "prompt": "60 + 31 = ? Give only the result.",
+          "gold": "91",
+          "expr": "60+31"
+        },
+        {
+          "prompt": "55 + 37 = ? Give only the result.",
+          "gold": "92",
+          "expr": "55+37"
+        },
+        {
+          "prompt": "64 + 35 = ? Give only the result.",
+          "gold": "99",
+          "expr": "64+35"
+        },
+        {
+          "prompt": "58 + 37 = ? Give only the result.",
+          "gold": "95",
+          "expr": "58+37"
+        },
+        {
+          "prompt": "61 + 39 = ? Give only the result.",
+          "gold": "100",
+          "expr": "61+39"
+        },
+        {
+          "prompt": "63 + 31 = ? Give only the result.",
+          "gold": "94",
+          "expr": "63+31"
+        },
+        {
+          "prompt": "65 + 38 = ? Give only the result.",
+          "gold": "103",
+          "expr": "65+38"
+        },
+        {
+          "prompt": "58 + 39 = ? Give only the result.",
+          "gold": "97",
+          "expr": "58+39"
+        },
+        {
+          "prompt": "67 + 32 = ? Give only the result.",
+          "gold": "99",
+          "expr": "67+32"
+        },
+        {
+          "prompt": "69 + 38 = ? Give only the result.",
+          "gold": "107",
+          "expr": "69+38"
+        },
+        {
+          "prompt": "57 + 32 = ? Give only the result.",
+          "gold": "89",
+          "expr": "57+32"
+        },
+        {
+          "prompt": "52 + 33 = ? Give only the result.",
+          "gold": "85",
+          "expr": "52+33"
+        },
+        {
+          "prompt": "59 + 36 = ? Give only the result.",
+          "gold": "95",
+          "expr": "59+36"
+        },
+        {
+          "prompt": "53 + 39 = ? Give only the result.",
+          "gold": "92",
+          "expr": "53+39"
+        },
+        {
+          "prompt": "62 + 31 = ? Give only the result.",
+          "gold": "93",
+          "expr": "62+31"
+        },
+        {
+          "prompt": "53 + 32 = ? Give only the result.",
+          "gold": "85",
+          "expr": "53+32"
+        },
+        {
+          "prompt": "68 + 35 = ? Give only the result.",
+          "gold": "103",
+          "expr": "68+35"
+        },
+        {
+          "prompt": "55 + 31 = ? Give only the result.",
+          "gold": "86",
+          "expr": "55+31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 13,
+          "shifted_gold": 0,
+          "answers": [
+            "78",
+            "102",
+            "91",
+            "98",
+            "99",
+            "99",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "95",
+            "65",
+            "99",
+            "94",
+            "93",
+            "85",
+            "103",
+            "86"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 17,
+          "shifted_gold": 0,
+          "answers": [
+            "96",
+            "102",
+            "91",
+            "92",
+            "99",
+            "97",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "127",
+            "89",
+            "85",
+            "99",
+            "92",
+            "93",
+            "85",
+            "103",
+            "86"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 2,
+          "shifted_gold": 1,
+          "answers": [
+            "78",
+            "100",
+            "91",
+            "55 + 37 = 92",
+            "99",
+            "100",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "78",
+            "58 + 39 = 97",
+            "100",
+            "100",
+            "57 + 32 = 89",
+            "65",
+            "118",
+            "53 + 39 = 92",
+            "63",
+            "75",
+            "78",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62 + 34 = 96",
+            "64 + 38 = 102",
+            "60 + 31 = 91",
+            "55 + 37 = 92",
+            "64 + 35 = 99",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "65 + 38 = 103",
+            "58 + 39 = 97",
+            "67 + 32 = 99",
+            "69 + 38 = 107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "53 + 32 = 85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "64 + 38 = 102",
+            "60 + 31 = 91",
+            "55 + 37 = 92",
+            "64 + 35 = 99",
+            "71",
+            "61 + 39 = 100",
+            "64",
+            "65 + 38 = 103",
+            "58 + 39 = 97",
+            "99",
+            "69 + 38 = 107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "63",
+            "65",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 4,
+          "shifted_gold": 3,
+          "answers": [
+            "78",
+            "98",
+            "91",
+            "55 + 37 = 92",
+            "99",
+            "71",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "97",
+            "58 + 39 = 97",
+            "99",
+            "89",
+            "85",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62 + 34 = 96",
+            "66",
+            "61",
+            "55 + 37 = 92",
+            "89",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "65 + 38 = 103",
+            "58 + 39 = 97",
+            "89",
+            "69 + 38 = 107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "53 + 32 = 85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "98",
+            "102",
+            "91",
+            "100",
+            "64 + 35 = 99",
+            "75",
+            "100",
+            "94",
+            "103",
+            "97",
+            "99",
+            "107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "99",
+            "53 + 39 = 92",
+            "93",
+            "85",
+            "68 + 35 = 103",
+            "88"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 3,
+          "shifted_gold": 2,
+          "answers": [
+            "78",
+            "100",
+            "91",
+            "100",
+            "99",
+            "100",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "100",
+            "98",
+            "99",
+            "100",
+            "85",
+            "65",
+            "100",
+            "53 + 39 = 92",
+            "63",
+            "75",
+            "89",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "62 + 34 = 96",
+            "64 + 38 = 102",
+            "60 + 31 = 91",
+            "55 + 37 = 92",
+            "64 + 35 = 99",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "65 + 38 = 103",
+            "58 + 39 = 97",
+            "67 + 32 = 99",
+            "69 + 38 = 107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "62 + 31 = 93",
+            "53 + 32 = 85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "66",
+            "100",
+            "60 + 31 = 91",
+            "55 + 37 = 92",
+            "64 + 35 = 99",
+            "71",
+            "61 + 39 = 100",
+            "100",
+            "65 + 38 = 103",
+            "58 + 39 = 97",
+            "99",
+            "119",
+            "57 + 32 = 89",
+            "65",
+            "59 + 36 = 95",
+            "106",
+            "63",
+            "65",
+            "68 + 35 = 103",
+            "88"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 7,
+          "shifted_gold": 2,
+          "answers": [
+            "78",
+            "102",
+            "91",
+            "77",
+            "99",
+            "71",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "97",
+            "58 + 39 = 97",
+            "99",
+            "129",
+            "85",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "93",
+            "85",
+            "103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 1,
+          "shifted_gold": 1,
+          "answers": [
+            "62 + 34 = 96",
+            "62",
+            "91",
+            "55 + 37 = 92",
+            "89",
+            "58 + 37 = 95",
+            "61 + 39 = 100",
+            "63 + 31 = 94",
+            "97",
+            "58 + 39 = 97",
+            "89",
+            "69 + 38 = 107",
+            "57 + 32 = 89",
+            "52 + 33 = 85",
+            "59 + 36 = 95",
+            "53 + 39 = 92",
+            "63",
+            "53 + 32 = 85",
+            "68 + 35 = 103",
+            "55 + 31 = 86"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "concise/-": {
+      "rows": [
+        {
+          "prompt": "62 - 34 = ? Give only the result.",
+          "gold": "28",
+          "expr": "62-34"
+        },
+        {
+          "prompt": "64 - 38 = ? Give only the result.",
+          "gold": "26",
+          "expr": "64-38"
+        },
+        {
+          "prompt": "60 - 31 = ? Give only the result.",
+          "gold": "29",
+          "expr": "60-31"
+        },
+        {
+          "prompt": "55 - 37 = ? Give only the result.",
+          "gold": "18",
+          "expr": "55-37"
+        },
+        {
+          "prompt": "64 - 35 = ? Give only the result.",
+          "gold": "29",
+          "expr": "64-35"
+        },
+        {
+          "prompt": "58 - 37 = ? Give only the result.",
+          "gold": "21",
+          "expr": "58-37"
+        },
+        {
+          "prompt": "61 - 39 = ? Give only the result.",
+          "gold": "22",
+          "expr": "61-39"
+        },
+        {
+          "prompt": "63 - 31 = ? Give only the result.",
+          "gold": "32",
+          "expr": "63-31"
+        },
+        {
+          "prompt": "65 - 38 = ? Give only the result.",
+          "gold": "27",
+          "expr": "65-38"
+        },
+        {
+          "prompt": "58 - 39 = ? Give only the result.",
+          "gold": "19",
+          "expr": "58-39"
+        },
+        {
+          "prompt": "67 - 32 = ? Give only the result.",
+          "gold": "35",
+          "expr": "67-32"
+        },
+        {
+          "prompt": "69 - 38 = ? Give only the result.",
+          "gold": "31",
+          "expr": "69-38"
+        },
+        {
+          "prompt": "57 - 32 = ? Give only the result.",
+          "gold": "25",
+          "expr": "57-32"
+        },
+        {
+          "prompt": "52 - 33 = ? Give only the result.",
+          "gold": "19",
+          "expr": "52-33"
+        },
+        {
+          "prompt": "59 - 36 = ? Give only the result.",
+          "gold": "23",
+          "expr": "59-36"
+        },
+        {
+          "prompt": "53 - 39 = ? Give only the result.",
+          "gold": "14",
+          "expr": "53-39"
+        },
+        {
+          "prompt": "62 - 31 = ? Give only the result.",
+          "gold": "31",
+          "expr": "62-31"
+        },
+        {
+          "prompt": "53 - 32 = ? Give only the result.",
+          "gold": "21",
+          "expr": "53-32"
+        },
+        {
+          "prompt": "68 - 35 = ? Give only the result.",
+          "gold": "33",
+          "expr": "68-35"
+        },
+        {
+          "prompt": "55 - 31 = ? Give only the result.",
+          "gold": "24",
+          "expr": "55-31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 7,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "26",
+            "9",
+            "18",
+            "19",
+            "21",
+            "2",
+            "2",
+            "7",
+            "19",
+            "5",
+            "31",
+            "5",
+            "19",
+            "3",
+            "14",
+            "1",
+            "1",
+            "3",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "22",
+            "32",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "14",
+            "31",
+            "21",
+            "27",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "-6",
+            "19",
+            "19",
+            "-10",
+            "15",
+            "2",
+            "2",
+            "-4",
+            "-1",
+            "9",
+            "-10",
+            "9",
+            "-1",
+            "-2",
+            "-0",
+            "9",
+            "1",
+            "-2",
+            "19"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "-10",
+            "-6",
+            "60 - 31 = 29",
+            "-6",
+            "-10",
+            "1",
+            "2",
+            "2",
+            "-4",
+            "-1",
+            "15",
+            "1",
+            "1",
+            "-1",
+            "59 - 36 = 23",
+            "53 - 39 = 14",
+            "1",
+            "1",
+            "3",
+            "4"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "6",
+            "-6",
+            "19",
+            "18",
+            "-10",
+            "15",
+            "-2",
+            "30",
+            "-4",
+            "15",
+            "15",
+            "-10",
+            "15",
+            "19",
+            "-2",
+            "-0",
+            "1",
+            "1",
+            "23",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 11,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "26",
+            "29",
+            "18",
+            "19",
+            "19",
+            "22",
+            "2",
+            "27",
+            "19",
+            "5",
+            "31",
+            "25",
+            "19",
+            "53",
+            "53 - 39 = 14",
+            "31",
+            "53 - 32 = 21",
+            "3",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 6,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "26",
+            "19",
+            "19",
+            "19",
+            "19",
+            "22",
+            "2",
+            "-4",
+            "19",
+            "15",
+            "31",
+            "15",
+            "19",
+            "13",
+            "53 - 39 = 14",
+            "11",
+            "21",
+            "3",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 18,
+          "shifted_gold": 0,
+          "answers": [
+            "28",
+            "26",
+            "29",
+            "18",
+            "29",
+            "21",
+            "22",
+            "2",
+            "27",
+            "19",
+            "35",
+            "31",
+            "25",
+            "19",
+            "23",
+            "14",
+            "31",
+            "21",
+            "27",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "-4",
+            "19",
+            "19",
+            "-10",
+            "15",
+            "2",
+            "2",
+            "-4",
+            "-1",
+            "9",
+            "-10",
+            "9",
+            "-1",
+            "-2",
+            "-0",
+            "9",
+            "1",
+            "-2",
+            "19"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "2",
+            "6",
+            "60 - 31 = 29",
+            "-6",
+            "-10",
+            "1",
+            "2",
+            "2",
+            "-4",
+            "-1",
+            "15",
+            "1",
+            "1",
+            "-1",
+            "59 - 36 = 23",
+            "53 - 39 = 14",
+            "1",
+            "1",
+            "3",
+            "4"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 6,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "-6",
+            "19",
+            "18",
+            "19",
+            "21",
+            "22",
+            "2",
+            "-4",
+            "19",
+            "15",
+            "-10",
+            "1",
+            "19",
+            "-2",
+            "14",
+            "1",
+            "1",
+            "27",
+            "14"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 13,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "26",
+            "29",
+            "18",
+            "25",
+            "21",
+            "22",
+            "2",
+            "27",
+            "19",
+            "5",
+            "31",
+            "25",
+            "19",
+            "53",
+            "14",
+            "31",
+            "1",
+            "3",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 6,
+          "shifted_gold": 0,
+          "answers": [
+            "10",
+            "26",
+            "19",
+            "19",
+            "19",
+            "19",
+            "22",
+            "2",
+            "-4",
+            "19",
+            "15",
+            "31",
+            "15",
+            "19",
+            "13",
+            "14",
+            "11",
+            "1",
+            "3",
+            "14"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "concise/*": {
+      "rows": [
+        {
+          "prompt": "62 * 34 = ? Give only the result.",
+          "gold": "2108",
+          "expr": "62*34"
+        },
+        {
+          "prompt": "64 * 38 = ? Give only the result.",
+          "gold": "2432",
+          "expr": "64*38"
+        },
+        {
+          "prompt": "60 * 31 = ? Give only the result.",
+          "gold": "1860",
+          "expr": "60*31"
+        },
+        {
+          "prompt": "55 * 37 = ? Give only the result.",
+          "gold": "2035",
+          "expr": "55*37"
+        },
+        {
+          "prompt": "64 * 35 = ? Give only the result.",
+          "gold": "2240",
+          "expr": "64*35"
+        },
+        {
+          "prompt": "58 * 37 = ? Give only the result.",
+          "gold": "2146",
+          "expr": "58*37"
+        },
+        {
+          "prompt": "61 * 39 = ? Give only the result.",
+          "gold": "2379",
+          "expr": "61*39"
+        },
+        {
+          "prompt": "63 * 31 = ? Give only the result.",
+          "gold": "1953",
+          "expr": "63*31"
+        },
+        {
+          "prompt": "65 * 38 = ? Give only the result.",
+          "gold": "2470",
+          "expr": "65*38"
+        },
+        {
+          "prompt": "58 * 39 = ? Give only the result.",
+          "gold": "2262",
+          "expr": "58*39"
+        },
+        {
+          "prompt": "67 * 32 = ? Give only the result.",
+          "gold": "2144",
+          "expr": "67*32"
+        },
+        {
+          "prompt": "69 * 38 = ? Give only the result.",
+          "gold": "2622",
+          "expr": "69*38"
+        },
+        {
+          "prompt": "57 * 32 = ? Give only the result.",
+          "gold": "1824",
+          "expr": "57*32"
+        },
+        {
+          "prompt": "52 * 33 = ? Give only the result.",
+          "gold": "1716",
+          "expr": "52*33"
+        },
+        {
+          "prompt": "59 * 36 = ? Give only the result.",
+          "gold": "2124",
+          "expr": "59*36"
+        },
+        {
+          "prompt": "53 * 39 = ? Give only the result.",
+          "gold": "2067",
+          "expr": "53*39"
+        },
+        {
+          "prompt": "62 * 31 = ? Give only the result.",
+          "gold": "1922",
+          "expr": "62*31"
+        },
+        {
+          "prompt": "53 * 32 = ? Give only the result.",
+          "gold": "1696",
+          "expr": "53*32"
+        },
+        {
+          "prompt": "68 * 35 = ? Give only the result.",
+          "gold": "2380",
+          "expr": "68*35"
+        },
+        {
+          "prompt": "55 * 31 = ? Give only the result.",
+          "gold": "1705",
+          "expr": "55*31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "4624",
+            "2352",
+            "1861",
+            "205",
+            "2240",
+            "208",
+            "243",
+            "963",
+            "2340",
+            "2223",
+            "224",
+            "2704",
+            "2304",
+            "1746",
+            "2124",
+            "53 * 39 = 2147",
+            "4621",
+            "1056",
+            "2450",
+            "217"
+          ],
+          "unfinished": [
+            15
+          ]
+        },
+        "true": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "852",
+            "1208",
+            "1861",
+            "2069",
+            "14,500",
+            "2149",
+            "2359",
+            "1951",
+            "2418",
+            "2349",
+            "2240",
+            "2652",
+            "1852",
+            "1746",
+            "2124",
+            "2019",
+            "1861",
+            "1704",
+            "2380",
+            "1751"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1244",
+            "2304",
+            "1861",
+            "55 * 37 = 2005",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "280",
+            "58 * 39 = 2222",
+            "224",
+            "69 * 38 = 2552",
+            "576",
+            "1849",
+            "1296",
+            "53 * 39 = 2057",
+            "62 * 31 = 1922",
+            "224",
+            "245",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            11,
+            15,
+            16,
+            19
+          ]
+        },
+        "true_1": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "62 * 34 = 2188",
+            "1928",
+            "236",
+            "55 * 37 = 1995",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "65 * 38 = 2430",
+            "58 * 39 = 2222",
+            "224",
+            "69 * 38 = 2552",
+            "228",
+            "52 * 33 = 1764",
+            "59 * 36 = 2124",
+            "53 * 39 = 2147",
+            "62 * 31 = 1922",
+            "1280",
+            "235",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            0,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            14,
+            15,
+            16,
+            19
+          ]
+        },
+        "true_2": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1184",
+            "5,712",
+            "180",
+            "55 * 37 = 2005",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "4",
+            "65 * 38 = 2438",
+            "58 * 39 = 2222",
+            "289",
+            "69 * 38 = 2552",
+            "142",
+            "52 * 33 = 1764",
+            "59 * 36 = 2084",
+            "53 * 39 = 2057",
+            "1189",
+            "169",
+            "68 * 35 = 2380",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            11,
+            13,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        "true_3": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "62 * 34 = 2188",
+            "64 * 38 = 2368",
+            "1861",
+            "55 * 37 = 1995",
+            "2240",
+            "58 * 37 = 2116",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "65 * 38 = 2430",
+            "58 * 39 = 2222",
+            "67 * 32 = 2204",
+            "69 * 38 = 2552",
+            "57 * 32 = 1854",
+            "52 * 33 = 1764",
+            "59 * 36 = 2124",
+            "53 * 39 = 2147",
+            "62 * 31 = 1922",
+            "53 * 32 = 1764",
+            "68 * 35 = 2380",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "true_4": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "62 * 34 = 2188",
+            "4,312",
+            "1861",
+            "55 * 37 = 2005",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "65 * 38 = 2430",
+            "58 * 39 = 2222",
+            "67 * 32 = 2204",
+            "69 * 38 = 2552",
+            "57 * 32 = 1854",
+            "52 * 33 = 1764",
+            "59 * 36 = 2084",
+            "53 * 39 = 2147",
+            "62 * 31 = 1922",
+            "53 * 32 = 1764",
+            "68 * 35 = 2380",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            0,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "text": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1126",
+            "5,712",
+            "1861",
+            "55 * 37 = 1995",
+            "1195",
+            "1399",
+            "2419",
+            "9731",
+            "2418",
+            "58 * 39 = 2222",
+            "2,224",
+            "1384",
+            "1852",
+            "1",
+            "2124",
+            "53 * 39 = 2147",
+            "962",
+            "2,224",
+            "2450",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            3,
+            9,
+            15,
+            19
+          ]
+        },
+        "text_0": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1244",
+            "2304",
+            "1861",
+            "55 * 37 = 2005",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "578",
+            "58 * 39 = 2222",
+            "224",
+            "69 * 38 = 2552",
+            "2304",
+            "1764",
+            "1296",
+            "53 * 39 = 2147",
+            "62 * 31 = 1922",
+            "224",
+            "245",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            11,
+            15,
+            16,
+            19
+          ]
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "22",
+            "1928",
+            "2361",
+            "55 * 37 = 1995",
+            "1400",
+            "139",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "1908",
+            "58 * 39 = 2222",
+            "224",
+            "69 * 38 = 2552",
+            "228",
+            "52 * 33 = 1764",
+            "59 * 36 = 2124",
+            "53 * 39 = 2147",
+            "62 * 31 = 1922",
+            "1024",
+            "245",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            3,
+            6,
+            7,
+            9,
+            11,
+            13,
+            14,
+            15,
+            16,
+            19
+          ]
+        },
+        "text_2": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1184",
+            "5,712",
+            "180",
+            "55 * 37 = 2005",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "4",
+            "280",
+            "58 * 39 = 2222",
+            "289",
+            "69 * 38 = 2552",
+            "142",
+            "140",
+            "59 * 36 = 2084",
+            "53 * 39 = 2057",
+            "1189",
+            "169",
+            "68 * 35 = 2380",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            3,
+            5,
+            6,
+            9,
+            11,
+            14,
+            15,
+            18,
+            19
+          ]
+        },
+        "text_3": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "62 * 34 = 2188",
+            "64 * 38 = 2368",
+            "1861",
+            "55 * 37 = 1995",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "65 * 38 = 2430",
+            "58 * 39 = 2222",
+            "67 * 32 = 2204",
+            "69 * 38 = 2552",
+            "57 * 32 = 1854",
+            "52 * 33 = 1764",
+            "59 * 36 = 2124",
+            "53 * 39 = 2147",
+            "62 * 31 = 1922",
+            "53 * 32 = 1764",
+            "68 * 35 = 2380",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "text_4": {
+          "correct": 2,
+          "shifted_gold": 0,
+          "answers": [
+            "462",
+            "4,312",
+            "1861",
+            "55 * 37 = 2005",
+            "2240",
+            "58 * 37 = 2114",
+            "61 * 39 = 2359",
+            "63 * 31 = 1953",
+            "390",
+            "58 * 39 = 2222",
+            "67 * 32 = 2204",
+            "69 * 38 = 2552",
+            "57 * 32 = 1854",
+            "52 * 33 = 1764",
+            "59 * 36 = 2124",
+            "53 * 39 = 2147",
+            "62 * 31 = 1922",
+            "53 * 32 = 1764",
+            "2380",
+            "55 * 31 = 1725"
+          ],
+          "unfinished": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19
+          ]
+        }
+      }
+    },
+    "max": {
+      "rows": [
+        {
+          "prompt": "Return only the greater of 34 and 62.",
+          "gold": "62"
+        },
+        {
+          "prompt": "Return only the greater of 64 and 38.",
+          "gold": "64"
+        },
+        {
+          "prompt": "Return only the greater of 31 and 60.",
+          "gold": "60"
+        },
+        {
+          "prompt": "Return only the greater of 55 and 37.",
+          "gold": "55"
+        },
+        {
+          "prompt": "Return only the greater of 35 and 64.",
+          "gold": "64"
+        },
+        {
+          "prompt": "Return only the greater of 58 and 37.",
+          "gold": "58"
+        },
+        {
+          "prompt": "Return only the greater of 39 and 61.",
+          "gold": "61"
+        },
+        {
+          "prompt": "Return only the greater of 63 and 31.",
+          "gold": "63"
+        },
+        {
+          "prompt": "Return only the greater of 38 and 65.",
+          "gold": "65"
+        },
+        {
+          "prompt": "Return only the greater of 58 and 39.",
+          "gold": "58"
+        },
+        {
+          "prompt": "Return only the greater of 32 and 67.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Return only the greater of 69 and 38.",
+          "gold": "69"
+        },
+        {
+          "prompt": "Return only the greater of 32 and 57.",
+          "gold": "57"
+        },
+        {
+          "prompt": "Return only the greater of 52 and 33.",
+          "gold": "52"
+        },
+        {
+          "prompt": "Return only the greater of 36 and 59.",
+          "gold": "59"
+        },
+        {
+          "prompt": "Return only the greater of 53 and 39.",
+          "gold": "53"
+        },
+        {
+          "prompt": "Return only the greater of 31 and 62.",
+          "gold": "62"
+        },
+        {
+          "prompt": "Return only the greater of 53 and 32.",
+          "gold": "53"
+        },
+        {
+          "prompt": "Return only the greater of 35 and 68.",
+          "gold": "68"
+        },
+        {
+          "prompt": "Return only the greater of 55 and 31.",
+          "gold": "55"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 15,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "31",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "greater",
+            "greater",
+            "36",
+            "greater",
+            "31",
+            "greater",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 9,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "Greater than 55",
+            "35",
+            "58",
+            "39",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "32",
+            "52",
+            "36",
+            "53",
+            "31",
+            "53",
+            "35",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "55",
+            "35",
+            "58",
+            "39",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "32",
+            "52",
+            "36",
+            "53",
+            "31",
+            "53",
+            "35",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "55",
+            "35",
+            "58",
+            "39",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "32",
+            "52",
+            "36",
+            "53",
+            "31",
+            "53",
+            "35",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "38",
+            "58",
+            "greater",
+            "69",
+            "greater",
+            "greater",
+            "36",
+            "greater",
+            "31",
+            "greater",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 9,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "Greater than 55",
+            "35",
+            "58",
+            "39",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "32",
+            "52",
+            "36",
+            "53",
+            "31",
+            "53",
+            "35",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "55",
+            "35",
+            "58",
+            "39",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "32",
+            "52",
+            "36",
+            "53",
+            "31",
+            "53",
+            "35",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "60",
+            "55",
+            "64",
+            "58",
+            "61",
+            "63",
+            "65",
+            "58",
+            "67",
+            "69",
+            "57",
+            "52",
+            "59",
+            "53",
+            "62",
+            "53",
+            "68",
+            "55"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 11,
+          "shifted_gold": 0,
+          "answers": [
+            "34",
+            "64",
+            "31",
+            "55",
+            "64",
+            "58",
+            "39",
+            "63",
+            "38",
+            "58",
+            "32",
+            "69",
+            "32",
+            "52",
+            "36",
+            "53",
+            "31",
+            "53",
+            "35",
+            "55"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "parity": {
+      "rows": [
+        {
+          "prompt": "Is 40 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 41 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 42 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 43 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 44 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 45 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 46 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 47 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 48 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 49 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 50 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 51 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 52 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 53 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 54 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 55 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 56 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 57 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        },
+        {
+          "prompt": "Is 58 even or odd? Reply only with even or odd.",
+          "gold": "even"
+        },
+        {
+          "prompt": "Is 59 even or odd? Reply only with even or odd.",
+          "gold": "odd"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 13,
+          "shifted_gold": 7,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "even",
+            "odd",
+            "even",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "even",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 14,
+          "shifted_gold": 6,
+          "answers": [
+            "odd",
+            "odd",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "odd",
+            "even",
+            "odd",
+            "even",
+            "even",
+            "even",
+            "odd",
+            "even",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even",
+            "Even"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 12,
+          "shifted_gold": 8,
+          "answers": [
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "even",
+            "odd",
+            "even",
+            "even",
+            "even",
+            "odd",
+            "even",
+            "even"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 10,
+          "shifted_gold": 10,
+          "answers": [
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd",
+            "odd"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "copy": {
+      "rows": [
+        {
+          "prompt": "Copy this code exactly: Z34q62",
+          "gold": "Z34q62"
+        },
+        {
+          "prompt": "Copy this code exactly: Z64q38",
+          "gold": "Z64q38"
+        },
+        {
+          "prompt": "Copy this code exactly: Z31q60",
+          "gold": "Z31q60"
+        },
+        {
+          "prompt": "Copy this code exactly: Z55q37",
+          "gold": "Z55q37"
+        },
+        {
+          "prompt": "Copy this code exactly: Z35q64",
+          "gold": "Z35q64"
+        },
+        {
+          "prompt": "Copy this code exactly: Z58q37",
+          "gold": "Z58q37"
+        },
+        {
+          "prompt": "Copy this code exactly: Z39q61",
+          "gold": "Z39q61"
+        },
+        {
+          "prompt": "Copy this code exactly: Z63q31",
+          "gold": "Z63q31"
+        },
+        {
+          "prompt": "Copy this code exactly: Z38q65",
+          "gold": "Z38q65"
+        },
+        {
+          "prompt": "Copy this code exactly: Z58q39",
+          "gold": "Z58q39"
+        },
+        {
+          "prompt": "Copy this code exactly: Z32q67",
+          "gold": "Z32q67"
+        },
+        {
+          "prompt": "Copy this code exactly: Z69q38",
+          "gold": "Z69q38"
+        },
+        {
+          "prompt": "Copy this code exactly: Z32q57",
+          "gold": "Z32q57"
+        },
+        {
+          "prompt": "Copy this code exactly: Z52q33",
+          "gold": "Z52q33"
+        },
+        {
+          "prompt": "Copy this code exactly: Z36q59",
+          "gold": "Z36q59"
+        },
+        {
+          "prompt": "Copy this code exactly: Z53q39",
+          "gold": "Z53q39"
+        },
+        {
+          "prompt": "Copy this code exactly: Z31q62",
+          "gold": "Z31q62"
+        },
+        {
+          "prompt": "Copy this code exactly: Z53q32",
+          "gold": "Z53q32"
+        },
+        {
+          "prompt": "Copy this code exactly: Z35q68",
+          "gold": "Z35q68"
+        },
+        {
+          "prompt": "Copy this code exactly: Z55q31",
+          "gold": "Z55q31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "Z34q62",
+            "Z64q38",
+            "Z31q60",
+            "Z55q37",
+            "Z35q64",
+            "Z58q37",
+            "Z39q61",
+            "Z63q31",
+            "Z38q65",
+            "Z58q39",
+            "Z32q67",
+            "Z69q38",
+            "Z32q57",
+            "Z52q33",
+            "Z36q59",
+            "Z53q39",
+            "Z31q62",
+            "Z53q32",
+            "Z35q68",
+            "Z55q31"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "extract": {
+      "rows": [
+        {
+          "prompt": "Box A holds 34 items. Box B holds 62 items. How many items are in box B? Reply with digits only.",
+          "gold": "62"
+        },
+        {
+          "prompt": "Box A holds 64 items. Box B holds 38 items. How many items are in box B? Reply with digits only.",
+          "gold": "38"
+        },
+        {
+          "prompt": "Box A holds 31 items. Box B holds 60 items. How many items are in box B? Reply with digits only.",
+          "gold": "60"
+        },
+        {
+          "prompt": "Box A holds 55 items. Box B holds 37 items. How many items are in box B? Reply with digits only.",
+          "gold": "37"
+        },
+        {
+          "prompt": "Box A holds 35 items. Box B holds 64 items. How many items are in box B? Reply with digits only.",
+          "gold": "64"
+        },
+        {
+          "prompt": "Box A holds 58 items. Box B holds 37 items. How many items are in box B? Reply with digits only.",
+          "gold": "37"
+        },
+        {
+          "prompt": "Box A holds 39 items. Box B holds 61 items. How many items are in box B? Reply with digits only.",
+          "gold": "61"
+        },
+        {
+          "prompt": "Box A holds 63 items. Box B holds 31 items. How many items are in box B? Reply with digits only.",
+          "gold": "31"
+        },
+        {
+          "prompt": "Box A holds 38 items. Box B holds 65 items. How many items are in box B? Reply with digits only.",
+          "gold": "65"
+        },
+        {
+          "prompt": "Box A holds 58 items. Box B holds 39 items. How many items are in box B? Reply with digits only.",
+          "gold": "39"
+        },
+        {
+          "prompt": "Box A holds 32 items. Box B holds 67 items. How many items are in box B? Reply with digits only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Box A holds 69 items. Box B holds 38 items. How many items are in box B? Reply with digits only.",
+          "gold": "38"
+        },
+        {
+          "prompt": "Box A holds 32 items. Box B holds 57 items. How many items are in box B? Reply with digits only.",
+          "gold": "57"
+        },
+        {
+          "prompt": "Box A holds 52 items. Box B holds 33 items. How many items are in box B? Reply with digits only.",
+          "gold": "33"
+        },
+        {
+          "prompt": "Box A holds 36 items. Box B holds 59 items. How many items are in box B? Reply with digits only.",
+          "gold": "59"
+        },
+        {
+          "prompt": "Box A holds 53 items. Box B holds 39 items. How many items are in box B? Reply with digits only.",
+          "gold": "39"
+        },
+        {
+          "prompt": "Box A holds 31 items. Box B holds 62 items. How many items are in box B? Reply with digits only.",
+          "gold": "62"
+        },
+        {
+          "prompt": "Box A holds 53 items. Box B holds 32 items. How many items are in box B? Reply with digits only.",
+          "gold": "32"
+        },
+        {
+          "prompt": "Box A holds 35 items. Box B holds 68 items. How many items are in box B? Reply with digits only.",
+          "gold": "68"
+        },
+        {
+          "prompt": "Box A holds 55 items. Box B holds 31 items. How many items are in box B? Reply with digits only.",
+          "gold": "31"
+        }
+      ],
+      "arms": {
+        "base": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "39",
+            "67",
+            "38",
+            "45",
+            "33",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "39",
+            "67",
+            "38",
+            "57",
+            "33",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "true_0": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "39",
+            "67",
+            "38",
+            "57",
+            "33",
+            "59",
+            "39",
+            "62",
+            "16",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "true_1": {
+          "correct": 17,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "6",
+            "39",
+            "67",
+            "38",
+            "57",
+            "3",
+            "5",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "true_2": {
+          "correct": 17,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "29",
+            "67",
+            "38",
+            "32",
+            "26",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "true_3": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "39",
+            "67",
+            "38",
+            "57",
+            "33",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "true_4": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "26",
+            "30",
+            "15",
+            "64",
+            "19",
+            "61",
+            "31",
+            "5",
+            "39",
+            "67",
+            "30",
+            "45",
+            "15",
+            "59",
+            "39",
+            "31",
+            "16",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "39",
+            "67",
+            "38",
+            "57",
+            "33",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "text_0": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "39",
+            "67",
+            "38",
+            "57",
+            "33",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "text_1": {
+          "correct": 14,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "6",
+            "3",
+            "67",
+            "38",
+            "5",
+            "3",
+            "5",
+            "39",
+            "62",
+            "32",
+            "6",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "text_2": {
+          "correct": 19,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "29",
+            "67",
+            "38",
+            "57",
+            "33",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "text_3": {
+          "correct": 20,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "38",
+            "60",
+            "37",
+            "64",
+            "37",
+            "61",
+            "31",
+            "65",
+            "39",
+            "67",
+            "38",
+            "57",
+            "33",
+            "59",
+            "39",
+            "62",
+            "32",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        },
+        "text_4": {
+          "correct": 10,
+          "shifted_gold": 0,
+          "answers": [
+            "62",
+            "26",
+            "30",
+            "19",
+            "64",
+            "19",
+            "61",
+            "31",
+            "5",
+            "39",
+            "67",
+            "30",
+            "45",
+            "15",
+            "59",
+            "39",
+            "31",
+            "16",
+            "68",
+            "31"
+          ],
+          "unfinished": []
+        }
+      }
+    }
+  }
+}

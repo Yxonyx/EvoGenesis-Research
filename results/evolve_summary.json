@@ -1,0 +1,104 @@
+{
+  "base": {
+    "new": 22,
+    "original": 18,
+    "controls": [
+      16,
+      0,
+      11,
+      24,
+      24
+    ],
+    "pairs_better_equal_worse": [
+      0,
+      24,
+      0
+    ],
+    "unfinished": 21
+  },
+  "equation": {
+    "new": 2,
+    "original": 54,
+    "controls": [
+      24,
+      0,
+      12,
+      24,
+      24
+    ],
+    "pairs_better_equal_worse": [
+      14,
+      6,
+      4
+    ],
+    "unfinished": 24
+  },
+  "text": {
+    "new": 28,
+    "original": 48,
+    "controls": [
+      24,
+      0,
+      12,
+      6,
+      24
+    ],
+    "pairs_better_equal_worse": [
+      18,
+      4,
+      2
+    ],
+    "unfinished": 42
+  },
+  "cross": {
+    "new": 10,
+    "original": 18,
+    "controls": [
+      24,
+      0,
+      12,
+      24,
+      24
+    ],
+    "pairs_better_equal_worse": [
+      2,
+      12,
+      10
+    ],
+    "unfinished": 23
+  },
+  "mutation": {
+    "new": 22,
+    "original": 47,
+    "controls": [
+      23,
+      0,
+      12,
+      24,
+      24
+    ],
+    "pairs_better_equal_worse": [
+      15,
+      8,
+      1
+    ],
+    "unfinished": 23
+  },
+  "random": {
+    "new": 33,
+    "original": 47,
+    "controls": [
+      24,
+      1,
+      10,
+      24,
+      24
+    ],
+    "pairs_better_equal_worse": [
+      19,
+      4,
+      1
+    ],
+    "unfinished": 24
+  }
+}

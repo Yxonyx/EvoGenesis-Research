@@ -1,0 +1,7807 @@
+{
+  "model": [
+    "LiquidAI/LFM2.5-350M",
+    "9921cd4d82c0e3986887aa4b376f9446729ef8a3"
+  ],
+  "data": {
+    "+/integer/small": [
+      [
+        13,
+        28,
+        "Compute 13 + 28. Respond with one integer only.",
+        41
+      ],
+      [
+        15,
+        26,
+        "Compute 15 + 26. Respond with one integer only.",
+        41
+      ],
+      [
+        16,
+        25,
+        "Compute 16 + 25. Respond with one integer only.",
+        41
+      ],
+      [
+        15,
+        29,
+        "Compute 15 + 29. Respond with one integer only.",
+        44
+      ],
+      [
+        16,
+        30,
+        "Compute 16 + 30. Respond with one integer only.",
+        46
+      ],
+      [
+        17,
+        23,
+        "Compute 17 + 23. Respond with one integer only.",
+        40
+      ],
+      [
+        15,
+        24,
+        "Compute 15 + 24. Respond with one integer only.",
+        39
+      ],
+      [
+        13,
+        27,
+        "Compute 13 + 27. Respond with one integer only.",
+        40
+      ],
+      [
+        15,
+        28,
+        "Compute 15 + 28. Respond with one integer only.",
+        43
+      ],
+      [
+        17,
+        29,
+        "Compute 17 + 29. Respond with one integer only.",
+        46
+      ],
+      [
+        18,
+        30,
+        "Compute 18 + 30. Respond with one integer only.",
+        48
+      ],
+      [
+        16,
+        28,
+        "Compute 16 + 28. Respond with one integer only.",
+        44
+      ],
+      [
+        14,
+        23,
+        "Compute 14 + 23. Respond with one integer only.",
+        37
+      ],
+      [
+        11,
+        26,
+        "Compute 11 + 26. Respond with one integer only.",
+        37
+      ],
+      [
+        14,
+        27,
+        "Compute 14 + 27. Respond with one integer only.",
+        41
+      ],
+      [
+        18,
+        23,
+        "Compute 18 + 23. Respond with one integer only.",
+        41
+      ]
+    ],
+    "+/integer/large": [
+      [
+        28,
+        13,
+        "Compute 28 + 13. Respond with one integer only.",
+        41
+      ],
+      [
+        26,
+        15,
+        "Compute 26 + 15. Respond with one integer only.",
+        41
+      ],
+      [
+        25,
+        16,
+        "Compute 25 + 16. Respond with one integer only.",
+        41
+      ],
+      [
+        29,
+        15,
+        "Compute 29 + 15. Respond with one integer only.",
+        44
+      ],
+      [
+        30,
+        16,
+        "Compute 30 + 16. Respond with one integer only.",
+        46
+      ],
+      [
+        23,
+        17,
+        "Compute 23 + 17. Respond with one integer only.",
+        40
+      ],
+      [
+        24,
+        15,
+        "Compute 24 + 15. Respond with one integer only.",
+        39
+      ],
+      [
+        27,
+        13,
+        "Compute 27 + 13. Respond with one integer only.",
+        40
+      ],
+      [
+        28,
+        15,
+        "Compute 28 + 15. Respond with one integer only.",
+        43
+      ],
+      [
+        29,
+        17,
+        "Compute 29 + 17. Respond with one integer only.",
+        46
+      ],
+      [
+        30,
+        18,
+        "Compute 30 + 18. Respond with one integer only.",
+        48
+      ],
+      [
+        28,
+        16,
+        "Compute 28 + 16. Respond with one integer only.",
+        44
+      ],
+      [
+        23,
+        14,
+        "Compute 23 + 14. Respond with one integer only.",
+        37
+      ],
+      [
+        26,
+        11,
+        "Compute 26 + 11. Respond with one integer only.",
+        37
+      ],
+      [
+        27,
+        14,
+        "Compute 27 + 14. Respond with one integer only.",
+        41
+      ],
+      [
+        23,
+        18,
+        "Compute 23 + 18. Respond with one integer only.",
+        41
+      ]
+    ],
+    "+/short/small": [
+      [
+        13,
+        28,
+        "What is 13 + 28? Give just the answer.",
+        41
+      ],
+      [
+        15,
+        26,
+        "What is 15 + 26? Give just the answer.",
+        41
+      ],
+      [
+        16,
+        25,
+        "What is 16 + 25? Give just the answer.",
+        41
+      ],
+      [
+        15,
+        29,
+        "What is 15 + 29? Give just the answer.",
+        44
+      ],
+      [
+        16,
+        30,
+        "What is 16 + 30? Give just the answer.",
+        46
+      ],
+      [
+        17,
+        23,
+        "What is 17 + 23? Give just the answer.",
+        40
+      ],
+      [
+        15,
+        24,
+        "What is 15 + 24? Give just the answer.",
+        39
+      ],
+      [
+        13,
+        27,
+        "What is 13 + 27? Give just the answer.",
+        40
+      ],
+      [
+        15,
+        28,
+        "What is 15 + 28? Give just the answer.",
+        43
+      ],
+      [
+        17,
+        29,
+        "What is 17 + 29? Give just the answer.",
+        46
+      ],
+      [
+        18,
+        30,
+        "What is 18 + 30? Give just the answer.",
+        48
+      ],
+      [
+        16,
+        28,
+        "What is 16 + 28? Give just the answer.",
+        44
+      ],
+      [
+        14,
+        23,
+        "What is 14 + 23? Give just the answer.",
+        37
+      ],
+      [
+        11,
+        26,
+        "What is 11 + 26? Give just the answer.",
+        37
+      ],
+      [
+        14,
+        27,
+        "What is 14 + 27? Give just the answer.",
+        41
+      ],
+      [
+        18,
+        23,
+        "What is 18 + 23? Give just the answer.",
+        41
+      ]
+    ],
+    "+/short/large": [
+      [
+        28,
+        13,
+        "What is 28 + 13? Give just the answer.",
+        41
+      ],
+      [
+        26,
+        15,
+        "What is 26 + 15? Give just the answer.",
+        41
+      ],
+      [
+        25,
+        16,
+        "What is 25 + 16? Give just the answer.",
+        41
+      ],
+      [
+        29,
+        15,
+        "What is 29 + 15? Give just the answer.",
+        44
+      ],
+      [
+        30,
+        16,
+        "What is 30 + 16? Give just the answer.",
+        46
+      ],
+      [
+        23,
+        17,
+        "What is 23 + 17? Give just the answer.",
+        40
+      ],
+      [
+        24,
+        15,
+        "What is 24 + 15? Give just the answer.",
+        39
+      ],
+      [
+        27,
+        13,
+        "What is 27 + 13? Give just the answer.",
+        40
+      ],
+      [
+        28,
+        15,
+        "What is 28 + 15? Give just the answer.",
+        43
+      ],
+      [
+        29,
+        17,
+        "What is 29 + 17? Give just the answer.",
+        46
+      ],
+      [
+        30,
+        18,
+        "What is 30 + 18? Give just the answer.",
+        48
+      ],
+      [
+        28,
+        16,
+        "What is 28 + 16? Give just the answer.",
+        44
+      ],
+      [
+        23,
+        14,
+        "What is 23 + 14? Give just the answer.",
+        37
+      ],
+      [
+        26,
+        11,
+        "What is 26 + 11? Give just the answer.",
+        37
+      ],
+      [
+        27,
+        14,
+        "What is 27 + 14? Give just the answer.",
+        41
+      ],
+      [
+        23,
+        18,
+        "What is 23 + 18? Give just the answer.",
+        41
+      ]
+    ],
+    "+/reference/small": [
+      [
+        13,
+        28,
+        "Compute 13 + 28. Respond with digits only.",
+        41
+      ],
+      [
+        15,
+        26,
+        "Compute 15 + 26. Respond with digits only.",
+        41
+      ],
+      [
+        16,
+        25,
+        "Compute 16 + 25. Respond with digits only.",
+        41
+      ],
+      [
+        15,
+        29,
+        "Compute 15 + 29. Respond with digits only.",
+        44
+      ],
+      [
+        16,
+        30,
+        "Compute 16 + 30. Respond with digits only.",
+        46
+      ],
+      [
+        17,
+        23,
+        "Compute 17 + 23. Respond with digits only.",
+        40
+      ],
+      [
+        15,
+        24,
+        "Compute 15 + 24. Respond with digits only.",
+        39
+      ],
+      [
+        13,
+        27,
+        "Compute 13 + 27. Respond with digits only.",
+        40
+      ],
+      [
+        15,
+        28,
+        "Compute 15 + 28. Respond with digits only.",
+        43
+      ],
+      [
+        17,
+        29,
+        "Compute 17 + 29. Respond with digits only.",
+        46
+      ],
+      [
+        18,
+        30,
+        "Compute 18 + 30. Respond with digits only.",
+        48
+      ],
+      [
+        16,
+        28,
+        "Compute 16 + 28. Respond with digits only.",
+        44
+      ],
+      [
+        14,
+        23,
+        "Compute 14 + 23. Respond with digits only.",
+        37
+      ],
+      [
+        11,
+        26,
+        "Compute 11 + 26. Respond with digits only.",
+        37
+      ],
+      [
+        14,
+        27,
+        "Compute 14 + 27. Respond with digits only.",
+        41
+      ],
+      [
+        18,
+        23,
+        "Compute 18 + 23. Respond with digits only.",
+        41
+      ]
+    ],
+    "+/reference/large": [
+      [
+        28,
+        13,
+        "Compute 28 + 13. Respond with digits only.",
+        41
+      ],
+      [
+        26,
+        15,
+        "Compute 26 + 15. Respond with digits only.",
+        41
+      ],
+      [
+        25,
+        16,
+        "Compute 25 + 16. Respond with digits only.",
+        41
+      ],
+      [
+        29,
+        15,
+        "Compute 29 + 15. Respond with digits only.",
+        44
+      ],
+      [
+        30,
+        16,
+        "Compute 30 + 16. Respond with digits only.",
+        46
+      ],
+      [
+        23,
+        17,
+        "Compute 23 + 17. Respond with digits only.",
+        40
+      ],
+      [
+        24,
+        15,
+        "Compute 24 + 15. Respond with digits only.",
+        39
+      ],
+      [
+        27,
+        13,
+        "Compute 27 + 13. Respond with digits only.",
+        40
+      ],
+      [
+        28,
+        15,
+        "Compute 28 + 15. Respond with digits only.",
+        43
+      ],
+      [
+        29,
+        17,
+        "Compute 29 + 17. Respond with digits only.",
+        46
+      ],
+      [
+        30,
+        18,
+        "Compute 30 + 18. Respond with digits only.",
+        48
+      ],
+      [
+        28,
+        16,
+        "Compute 28 + 16. Respond with digits only.",
+        44
+      ],
+      [
+        23,
+        14,
+        "Compute 23 + 14. Respond with digits only.",
+        37
+      ],
+      [
+        26,
+        11,
+        "Compute 26 + 11. Respond with digits only.",
+        37
+      ],
+      [
+        27,
+        14,
+        "Compute 27 + 14. Respond with digits only.",
+        41
+      ],
+      [
+        23,
+        18,
+        "Compute 23 + 18. Respond with digits only.",
+        41
+      ]
+    ],
+    "-/integer/small": [
+      [
+        13,
+        28,
+        "Compute 13 - 28. Respond with one integer only.",
+        -15
+      ],
+      [
+        15,
+        26,
+        "Compute 15 - 26. Respond with one integer only.",
+        -11
+      ],
+      [
+        16,
+        25,
+        "Compute 16 - 25. Respond with one integer only.",
+        -9
+      ],
+      [
+        15,
+        29,
+        "Compute 15 - 29. Respond with one integer only.",
+        -14
+      ],
+      [
+        16,
+        30,
+        "Compute 16 - 30. Respond with one integer only.",
+        -14
+      ],
+      [
+        17,
+        23,
+        "Compute 17 - 23. Respond with one integer only.",
+        -6
+      ],
+      [
+        15,
+        24,
+        "Compute 15 - 24. Respond with one integer only.",
+        -9
+      ],
+      [
+        13,
+        27,
+        "Compute 13 - 27. Respond with one integer only.",
+        -14
+      ],
+      [
+        15,
+        28,
+        "Compute 15 - 28. Respond with one integer only.",
+        -13
+      ],
+      [
+        17,
+        29,
+        "Compute 17 - 29. Respond with one integer only.",
+        -12
+      ],
+      [
+        18,
+        30,
+        "Compute 18 - 30. Respond with one integer only.",
+        -12
+      ],
+      [
+        16,
+        28,
+        "Compute 16 - 28. Respond with one integer only.",
+        -12
+      ],
+      [
+        14,
+        23,
+        "Compute 14 - 23. Respond with one integer only.",
+        -9
+      ],
+      [
+        11,
+        26,
+        "Compute 11 - 26. Respond with one integer only.",
+        -15
+      ],
+      [
+        14,
+        27,
+        "Compute 14 - 27. Respond with one integer only.",
+        -13
+      ],
+      [
+        18,
+        23,
+        "Compute 18 - 23. Respond with one integer only.",
+        -5
+      ]
+    ],
+    "-/integer/large": [
+      [
+        28,
+        13,
+        "Compute 28 - 13. Respond with one integer only.",
+        15
+      ],
+      [
+        26,
+        15,
+        "Compute 26 - 15. Respond with one integer only.",
+        11
+      ],
+      [
+        25,
+        16,
+        "Compute 25 - 16. Respond with one integer only.",
+        9
+      ],
+      [
+        29,
+        15,
+        "Compute 29 - 15. Respond with one integer only.",
+        14
+      ],
+      [
+        30,
+        16,
+        "Compute 30 - 16. Respond with one integer only.",
+        14
+      ],
+      [
+        23,
+        17,
+        "Compute 23 - 17. Respond with one integer only.",
+        6
+      ],
+      [
+        24,
+        15,
+        "Compute 24 - 15. Respond with one integer only.",
+        9
+      ],
+      [
+        27,
+        13,
+        "Compute 27 - 13. Respond with one integer only.",
+        14
+      ],
+      [
+        28,
+        15,
+        "Compute 28 - 15. Respond with one integer only.",
+        13
+      ],
+      [
+        29,
+        17,
+        "Compute 29 - 17. Respond with one integer only.",
+        12
+      ],
+      [
+        30,
+        18,
+        "Compute 30 - 18. Respond with one integer only.",
+        12
+      ],
+      [
+        28,
+        16,
+        "Compute 28 - 16. Respond with one integer only.",
+        12
+      ],
+      [
+        23,
+        14,
+        "Compute 23 - 14. Respond with one integer only.",
+        9
+      ],
+      [
+        26,
+        11,
+        "Compute 26 - 11. Respond with one integer only.",
+        15
+      ],
+      [
+        27,
+        14,
+        "Compute 27 - 14. Respond with one integer only.",
+        13
+      ],
+      [
+        23,
+        18,
+        "Compute 23 - 18. Respond with one integer only.",
+        5
+      ]
+    ],
+    "-/short/small": [
+      [
+        13,
+        28,
+        "What is 13 - 28? Give just the answer.",
+        -15
+      ],
+      [
+        15,
+        26,
+        "What is 15 - 26? Give just the answer.",
+        -11
+      ],
+      [
+        16,
+        25,
+        "What is 16 - 25? Give just the answer.",
+        -9
+      ],
+      [
+        15,
+        29,
+        "What is 15 - 29? Give just the answer.",
+        -14
+      ],
+      [
+        16,
+        30,
+        "What is 16 - 30? Give just the answer.",
+        -14
+      ],
+      [
+        17,
+        23,
+        "What is 17 - 23? Give just the answer.",
+        -6
+      ],
+      [
+        15,
+        24,
+        "What is 15 - 24? Give just the answer.",
+        -9
+      ],
+      [
+        13,
+        27,
+        "What is 13 - 27? Give just the answer.",
+        -14
+      ],
+      [
+        15,
+        28,
+        "What is 15 - 28? Give just the answer.",
+        -13
+      ],
+      [
+        17,
+        29,
+        "What is 17 - 29? Give just the answer.",
+        -12
+      ],
+      [
+        18,
+        30,
+        "What is 18 - 30? Give just the answer.",
+        -12
+      ],
+      [
+        16,
+        28,
+        "What is 16 - 28? Give just the answer.",
+        -12
+      ],
+      [
+        14,
+        23,
+        "What is 14 - 23? Give just the answer.",
+        -9
+      ],
+      [
+        11,
+        26,
+        "What is 11 - 26? Give just the answer.",
+        -15
+      ],
+      [
+        14,
+        27,
+        "What is 14 - 27? Give just the answer.",
+        -13
+      ],
+      [
+        18,
+        23,
+        "What is 18 - 23? Give just the answer.",
+        -5
+      ]
+    ],
+    "-/short/large": [
+      [
+        28,
+        13,
+        "What is 28 - 13? Give just the answer.",
+        15
+      ],
+      [
+        26,
+        15,
+        "What is 26 - 15? Give just the answer.",
+        11
+      ],
+      [
+        25,
+        16,
+        "What is 25 - 16? Give just the answer.",
+        9
+      ],
+      [
+        29,
+        15,
+        "What is 29 - 15? Give just the answer.",
+        14
+      ],
+      [
+        30,
+        16,
+        "What is 30 - 16? Give just the answer.",
+        14
+      ],
+      [
+        23,
+        17,
+        "What is 23 - 17? Give just the answer.",
+        6
+      ],
+      [
+        24,
+        15,
+        "What is 24 - 15? Give just the answer.",
+        9
+      ],
+      [
+        27,
+        13,
+        "What is 27 - 13? Give just the answer.",
+        14
+      ],
+      [
+        28,
+        15,
+        "What is 28 - 15? Give just the answer.",
+        13
+      ],
+      [
+        29,
+        17,
+        "What is 29 - 17? Give just the answer.",
+        12
+      ],
+      [
+        30,
+        18,
+        "What is 30 - 18? Give just the answer.",
+        12
+      ],
+      [
+        28,
+        16,
+        "What is 28 - 16? Give just the answer.",
+        12
+      ],
+      [
+        23,
+        14,
+        "What is 23 - 14? Give just the answer.",
+        9
+      ],
+      [
+        26,
+        11,
+        "What is 26 - 11? Give just the answer.",
+        15
+      ],
+      [
+        27,
+        14,
+        "What is 27 - 14? Give just the answer.",
+        13
+      ],
+      [
+        23,
+        18,
+        "What is 23 - 18? Give just the answer.",
+        5
+      ]
+    ],
+    "-/reference/large": [
+      [
+        28,
+        13,
+        "Compute 28 - 13. Respond with digits only.",
+        15
+      ],
+      [
+        26,
+        15,
+        "Compute 26 - 15. Respond with digits only.",
+        11
+      ],
+      [
+        25,
+        16,
+        "Compute 25 - 16. Respond with digits only.",
+        9
+      ],
+      [
+        29,
+        15,
+        "Compute 29 - 15. Respond with digits only.",
+        14
+      ],
+      [
+        30,
+        16,
+        "Compute 30 - 16. Respond with digits only.",
+        14
+      ],
+      [
+        23,
+        17,
+        "Compute 23 - 17. Respond with digits only.",
+        6
+      ],
+      [
+        24,
+        15,
+        "Compute 24 - 15. Respond with digits only.",
+        9
+      ],
+      [
+        27,
+        13,
+        "Compute 27 - 13. Respond with digits only.",
+        14
+      ],
+      [
+        28,
+        15,
+        "Compute 28 - 15. Respond with digits only.",
+        13
+      ],
+      [
+        29,
+        17,
+        "Compute 29 - 17. Respond with digits only.",
+        12
+      ],
+      [
+        30,
+        18,
+        "Compute 30 - 18. Respond with digits only.",
+        12
+      ],
+      [
+        28,
+        16,
+        "Compute 28 - 16. Respond with digits only.",
+        12
+      ],
+      [
+        23,
+        14,
+        "Compute 23 - 14. Respond with digits only.",
+        9
+      ],
+      [
+        26,
+        11,
+        "Compute 26 - 11. Respond with digits only.",
+        15
+      ],
+      [
+        27,
+        14,
+        "Compute 27 - 14. Respond with digits only.",
+        13
+      ],
+      [
+        23,
+        18,
+        "Compute 23 - 18. Respond with digits only.",
+        5
+      ]
+    ],
+    "*/integer/small": [
+      [
+        13,
+        28,
+        "Compute 13 * 28. Respond with one integer only.",
+        364
+      ],
+      [
+        15,
+        26,
+        "Compute 15 * 26. Respond with one integer only.",
+        390
+      ],
+      [
+        16,
+        25,
+        "Compute 16 * 25. Respond with one integer only.",
+        400
+      ],
+      [
+        15,
+        29,
+        "Compute 15 * 29. Respond with one integer only.",
+        435
+      ],
+      [
+        16,
+        30,
+        "Compute 16 * 30. Respond with one integer only.",
+        480
+      ],
+      [
+        17,
+        23,
+        "Compute 17 * 23. Respond with one integer only.",
+        391
+      ],
+      [
+        15,
+        24,
+        "Compute 15 * 24. Respond with one integer only.",
+        360
+      ],
+      [
+        13,
+        27,
+        "Compute 13 * 27. Respond with one integer only.",
+        351
+      ],
+      [
+        15,
+        28,
+        "Compute 15 * 28. Respond with one integer only.",
+        420
+      ],
+      [
+        17,
+        29,
+        "Compute 17 * 29. Respond with one integer only.",
+        493
+      ],
+      [
+        18,
+        30,
+        "Compute 18 * 30. Respond with one integer only.",
+        540
+      ],
+      [
+        16,
+        28,
+        "Compute 16 * 28. Respond with one integer only.",
+        448
+      ],
+      [
+        14,
+        23,
+        "Compute 14 * 23. Respond with one integer only.",
+        322
+      ],
+      [
+        11,
+        26,
+        "Compute 11 * 26. Respond with one integer only.",
+        286
+      ],
+      [
+        14,
+        27,
+        "Compute 14 * 27. Respond with one integer only.",
+        378
+      ],
+      [
+        18,
+        23,
+        "Compute 18 * 23. Respond with one integer only.",
+        414
+      ]
+    ],
+    "*/integer/large": [
+      [
+        28,
+        13,
+        "Compute 28 * 13. Respond with one integer only.",
+        364
+      ],
+      [
+        26,
+        15,
+        "Compute 26 * 15. Respond with one integer only.",
+        390
+      ],
+      [
+        25,
+        16,
+        "Compute 25 * 16. Respond with one integer only.",
+        400
+      ],
+      [
+        29,
+        15,
+        "Compute 29 * 15. Respond with one integer only.",
+        435
+      ],
+      [
+        30,
+        16,
+        "Compute 30 * 16. Respond with one integer only.",
+        480
+      ],
+      [
+        23,
+        17,
+        "Compute 23 * 17. Respond with one integer only.",
+        391
+      ],
+      [
+        24,
+        15,
+        "Compute 24 * 15. Respond with one integer only.",
+        360
+      ],
+      [
+        27,
+        13,
+        "Compute 27 * 13. Respond with one integer only.",
+        351
+      ],
+      [
+        28,
+        15,
+        "Compute 28 * 15. Respond with one integer only.",
+        420
+      ],
+      [
+        29,
+        17,
+        "Compute 29 * 17. Respond with one integer only.",
+        493
+      ],
+      [
+        30,
+        18,
+        "Compute 30 * 18. Respond with one integer only.",
+        540
+      ],
+      [
+        28,
+        16,
+        "Compute 28 * 16. Respond with one integer only.",
+        448
+      ],
+      [
+        23,
+        14,
+        "Compute 23 * 14. Respond with one integer only.",
+        322
+      ],
+      [
+        26,
+        11,
+        "Compute 26 * 11. Respond with one integer only.",
+        286
+      ],
+      [
+        27,
+        14,
+        "Compute 27 * 14. Respond with one integer only.",
+        378
+      ],
+      [
+        23,
+        18,
+        "Compute 23 * 18. Respond with one integer only.",
+        414
+      ]
+    ],
+    "*/short/small": [
+      [
+        13,
+        28,
+        "What is 13 * 28? Give just the answer.",
+        364
+      ],
+      [
+        15,
+        26,
+        "What is 15 * 26? Give just the answer.",
+        390
+      ],
+      [
+        16,
+        25,
+        "What is 16 * 25? Give just the answer.",
+        400
+      ],
+      [
+        15,
+        29,
+        "What is 15 * 29? Give just the answer.",
+        435
+      ],
+      [
+        16,
+        30,
+        "What is 16 * 30? Give just the answer.",
+        480
+      ],
+      [
+        17,
+        23,
+        "What is 17 * 23? Give just the answer.",
+        391
+      ],
+      [
+        15,
+        24,
+        "What is 15 * 24? Give just the answer.",
+        360
+      ],
+      [
+        13,
+        27,
+        "What is 13 * 27? Give just the answer.",
+        351
+      ],
+      [
+        15,
+        28,
+        "What is 15 * 28? Give just the answer.",
+        420
+      ],
+      [
+        17,
+        29,
+        "What is 17 * 29? Give just the answer.",
+        493
+      ],
+      [
+        18,
+        30,
+        "What is 18 * 30? Give just the answer.",
+        540
+      ],
+      [
+        16,
+        28,
+        "What is 16 * 28? Give just the answer.",
+        448
+      ],
+      [
+        14,
+        23,
+        "What is 14 * 23? Give just the answer.",
+        322
+      ],
+      [
+        11,
+        26,
+        "What is 11 * 26? Give just the answer.",
+        286
+      ],
+      [
+        14,
+        27,
+        "What is 14 * 27? Give just the answer.",
+        378
+      ],
+      [
+        18,
+        23,
+        "What is 18 * 23? Give just the answer.",
+        414
+      ]
+    ],
+    "*/short/large": [
+      [
+        28,
+        13,
+        "What is 28 * 13? Give just the answer.",
+        364
+      ],
+      [
+        26,
+        15,
+        "What is 26 * 15? Give just the answer.",
+        390
+      ],
+      [
+        25,
+        16,
+        "What is 25 * 16? Give just the answer.",
+        400
+      ],
+      [
+        29,
+        15,
+        "What is 29 * 15? Give just the answer.",
+        435
+      ],
+      [
+        30,
+        16,
+        "What is 30 * 16? Give just the answer.",
+        480
+      ],
+      [
+        23,
+        17,
+        "What is 23 * 17? Give just the answer.",
+        391
+      ],
+      [
+        24,
+        15,
+        "What is 24 * 15? Give just the answer.",
+        360
+      ],
+      [
+        27,
+        13,
+        "What is 27 * 13? Give just the answer.",
+        351
+      ],
+      [
+        28,
+        15,
+        "What is 28 * 15? Give just the answer.",
+        420
+      ],
+      [
+        29,
+        17,
+        "What is 29 * 17? Give just the answer.",
+        493
+      ],
+      [
+        30,
+        18,
+        "What is 30 * 18? Give just the answer.",
+        540
+      ],
+      [
+        28,
+        16,
+        "What is 28 * 16? Give just the answer.",
+        448
+      ],
+      [
+        23,
+        14,
+        "What is 23 * 14? Give just the answer.",
+        322
+      ],
+      [
+        26,
+        11,
+        "What is 26 * 11? Give just the answer.",
+        286
+      ],
+      [
+        27,
+        14,
+        "What is 27 * 14? Give just the answer.",
+        378
+      ],
+      [
+        23,
+        18,
+        "What is 23 * 18? Give just the answer.",
+        414
+      ]
+    ],
+    "*/reference/small": [
+      [
+        13,
+        28,
+        "Compute 13 * 28. Respond with digits only.",
+        364
+      ],
+      [
+        15,
+        26,
+        "Compute 15 * 26. Respond with digits only.",
+        390
+      ],
+      [
+        16,
+        25,
+        "Compute 16 * 25. Respond with digits only.",
+        400
+      ],
+      [
+        15,
+        29,
+        "Compute 15 * 29. Respond with digits only.",
+        435
+      ],
+      [
+        16,
+        30,
+        "Compute 16 * 30. Respond with digits only.",
+        480
+      ],
+      [
+        17,
+        23,
+        "Compute 17 * 23. Respond with digits only.",
+        391
+      ],
+      [
+        15,
+        24,
+        "Compute 15 * 24. Respond with digits only.",
+        360
+      ],
+      [
+        13,
+        27,
+        "Compute 13 * 27. Respond with digits only.",
+        351
+      ],
+      [
+        15,
+        28,
+        "Compute 15 * 28. Respond with digits only.",
+        420
+      ],
+      [
+        17,
+        29,
+        "Compute 17 * 29. Respond with digits only.",
+        493
+      ],
+      [
+        18,
+        30,
+        "Compute 18 * 30. Respond with digits only.",
+        540
+      ],
+      [
+        16,
+        28,
+        "Compute 16 * 28. Respond with digits only.",
+        448
+      ],
+      [
+        14,
+        23,
+        "Compute 14 * 23. Respond with digits only.",
+        322
+      ],
+      [
+        11,
+        26,
+        "Compute 11 * 26. Respond with digits only.",
+        286
+      ],
+      [
+        14,
+        27,
+        "Compute 14 * 27. Respond with digits only.",
+        378
+      ],
+      [
+        18,
+        23,
+        "Compute 18 * 23. Respond with digits only.",
+        414
+      ]
+    ],
+    "*/reference/large": [
+      [
+        28,
+        13,
+        "Compute 28 * 13. Respond with digits only.",
+        364
+      ],
+      [
+        26,
+        15,
+        "Compute 26 * 15. Respond with digits only.",
+        390
+      ],
+      [
+        25,
+        16,
+        "Compute 25 * 16. Respond with digits only.",
+        400
+      ],
+      [
+        29,
+        15,
+        "Compute 29 * 15. Respond with digits only.",
+        435
+      ],
+      [
+        30,
+        16,
+        "Compute 30 * 16. Respond with digits only.",
+        480
+      ],
+      [
+        23,
+        17,
+        "Compute 23 * 17. Respond with digits only.",
+        391
+      ],
+      [
+        24,
+        15,
+        "Compute 24 * 15. Respond with digits only.",
+        360
+      ],
+      [
+        27,
+        13,
+        "Compute 27 * 13. Respond with digits only.",
+        351
+      ],
+      [
+        28,
+        15,
+        "Compute 28 * 15. Respond with digits only.",
+        420
+      ],
+      [
+        29,
+        17,
+        "Compute 29 * 17. Respond with digits only.",
+        493
+      ],
+      [
+        30,
+        18,
+        "Compute 30 * 18. Respond with digits only.",
+        540
+      ],
+      [
+        28,
+        16,
+        "Compute 28 * 16. Respond with digits only.",
+        448
+      ],
+      [
+        23,
+        14,
+        "Compute 23 * 14. Respond with digits only.",
+        322
+      ],
+      [
+        26,
+        11,
+        "Compute 26 * 11. Respond with digits only.",
+        286
+      ],
+      [
+        27,
+        14,
+        "Compute 27 * 14. Respond with digits only.",
+        378
+      ],
+      [
+        23,
+        18,
+        "Compute 23 * 18. Respond with digits only.",
+        414
+      ]
+    ],
+    "max/integer/small": [
+      [
+        13,
+        28,
+        "Which number is larger, 13 or 28? Reply with one integer only.",
+        28
+      ],
+      [
+        15,
+        26,
+        "Which number is larger, 15 or 26? Reply with one integer only.",
+        26
+      ],
+      [
+        16,
+        25,
+        "Which number is larger, 16 or 25? Reply with one integer only.",
+        25
+      ],
+      [
+        15,
+        29,
+        "Which number is larger, 15 or 29? Reply with one integer only.",
+        29
+      ],
+      [
+        16,
+        30,
+        "Which number is larger, 16 or 30? Reply with one integer only.",
+        30
+      ],
+      [
+        17,
+        23,
+        "Which number is larger, 17 or 23? Reply with one integer only.",
+        23
+      ],
+      [
+        15,
+        24,
+        "Which number is larger, 15 or 24? Reply with one integer only.",
+        24
+      ],
+      [
+        13,
+        27,
+        "Which number is larger, 13 or 27? Reply with one integer only.",
+        27
+      ],
+      [
+        15,
+        28,
+        "Which number is larger, 15 or 28? Reply with one integer only.",
+        28
+      ],
+      [
+        17,
+        29,
+        "Which number is larger, 17 or 29? Reply with one integer only.",
+        29
+      ],
+      [
+        18,
+        30,
+        "Which number is larger, 18 or 30? Reply with one integer only.",
+        30
+      ],
+      [
+        16,
+        28,
+        "Which number is larger, 16 or 28? Reply with one integer only.",
+        28
+      ],
+      [
+        14,
+        23,
+        "Which number is larger, 14 or 23? Reply with one integer only.",
+        23
+      ],
+      [
+        11,
+        26,
+        "Which number is larger, 11 or 26? Reply with one integer only.",
+        26
+      ],
+      [
+        14,
+        27,
+        "Which number is larger, 14 or 27? Reply with one integer only.",
+        27
+      ],
+      [
+        18,
+        23,
+        "Which number is larger, 18 or 23? Reply with one integer only.",
+        23
+      ]
+    ],
+    "max/integer/large": [
+      [
+        28,
+        13,
+        "Which number is larger, 28 or 13? Reply with one integer only.",
+        28
+      ],
+      [
+        26,
+        15,
+        "Which number is larger, 26 or 15? Reply with one integer only.",
+        26
+      ],
+      [
+        25,
+        16,
+        "Which number is larger, 25 or 16? Reply with one integer only.",
+        25
+      ],
+      [
+        29,
+        15,
+        "Which number is larger, 29 or 15? Reply with one integer only.",
+        29
+      ],
+      [
+        30,
+        16,
+        "Which number is larger, 30 or 16? Reply with one integer only.",
+        30
+      ],
+      [
+        23,
+        17,
+        "Which number is larger, 23 or 17? Reply with one integer only.",
+        23
+      ],
+      [
+        24,
+        15,
+        "Which number is larger, 24 or 15? Reply with one integer only.",
+        24
+      ],
+      [
+        27,
+        13,
+        "Which number is larger, 27 or 13? Reply with one integer only.",
+        27
+      ],
+      [
+        28,
+        15,
+        "Which number is larger, 28 or 15? Reply with one integer only.",
+        28
+      ],
+      [
+        29,
+        17,
+        "Which number is larger, 29 or 17? Reply with one integer only.",
+        29
+      ],
+      [
+        30,
+        18,
+        "Which number is larger, 30 or 18? Reply with one integer only.",
+        30
+      ],
+      [
+        28,
+        16,
+        "Which number is larger, 28 or 16? Reply with one integer only.",
+        28
+      ],
+      [
+        23,
+        14,
+        "Which number is larger, 23 or 14? Reply with one integer only.",
+        23
+      ],
+      [
+        26,
+        11,
+        "Which number is larger, 26 or 11? Reply with one integer only.",
+        26
+      ],
+      [
+        27,
+        14,
+        "Which number is larger, 27 or 14? Reply with one integer only.",
+        27
+      ],
+      [
+        23,
+        18,
+        "Which number is larger, 23 or 18? Reply with one integer only.",
+        23
+      ]
+    ],
+    "min/integer/small": [
+      [
+        13,
+        28,
+        "Which number is smaller, 13 or 28? Reply with one integer only.",
+        13
+      ],
+      [
+        15,
+        26,
+        "Which number is smaller, 15 or 26? Reply with one integer only.",
+        15
+      ],
+      [
+        16,
+        25,
+        "Which number is smaller, 16 or 25? Reply with one integer only.",
+        16
+      ],
+      [
+        15,
+        29,
+        "Which number is smaller, 15 or 29? Reply with one integer only.",
+        15
+      ],
+      [
+        16,
+        30,
+        "Which number is smaller, 16 or 30? Reply with one integer only.",
+        16
+      ],
+      [
+        17,
+        23,
+        "Which number is smaller, 17 or 23? Reply with one integer only.",
+        17
+      ],
+      [
+        15,
+        24,
+        "Which number is smaller, 15 or 24? Reply with one integer only.",
+        15
+      ],
+      [
+        13,
+        27,
+        "Which number is smaller, 13 or 27? Reply with one integer only.",
+        13
+      ],
+      [
+        15,
+        28,
+        "Which number is smaller, 15 or 28? Reply with one integer only.",
+        15
+      ],
+      [
+        17,
+        29,
+        "Which number is smaller, 17 or 29? Reply with one integer only.",
+        17
+      ],
+      [
+        18,
+        30,
+        "Which number is smaller, 18 or 30? Reply with one integer only.",
+        18
+      ],
+      [
+        16,
+        28,
+        "Which number is smaller, 16 or 28? Reply with one integer only.",
+        16
+      ],
+      [
+        14,
+        23,
+        "Which number is smaller, 14 or 23? Reply with one integer only.",
+        14
+      ],
+      [
+        11,
+        26,
+        "Which number is smaller, 11 or 26? Reply with one integer only.",
+        11
+      ],
+      [
+        14,
+        27,
+        "Which number is smaller, 14 or 27? Reply with one integer only.",
+        14
+      ],
+      [
+        18,
+        23,
+        "Which number is smaller, 18 or 23? Reply with one integer only.",
+        18
+      ]
+    ],
+    "min/integer/large": [
+      [
+        28,
+        13,
+        "Which number is smaller, 28 or 13? Reply with one integer only.",
+        13
+      ],
+      [
+        26,
+        15,
+        "Which number is smaller, 26 or 15? Reply with one integer only.",
+        15
+      ],
+      [
+        25,
+        16,
+        "Which number is smaller, 25 or 16? Reply with one integer only.",
+        16
+      ],
+      [
+        29,
+        15,
+        "Which number is smaller, 29 or 15? Reply with one integer only.",
+        15
+      ],
+      [
+        30,
+        16,
+        "Which number is smaller, 30 or 16? Reply with one integer only.",
+        16
+      ],
+      [
+        23,
+        17,
+        "Which number is smaller, 23 or 17? Reply with one integer only.",
+        17
+      ],
+      [
+        24,
+        15,
+        "Which number is smaller, 24 or 15? Reply with one integer only.",
+        15
+      ],
+      [
+        27,
+        13,
+        "Which number is smaller, 27 or 13? Reply with one integer only.",
+        13
+      ],
+      [
+        28,
+        15,
+        "Which number is smaller, 28 or 15? Reply with one integer only.",
+        15
+      ],
+      [
+        29,
+        17,
+        "Which number is smaller, 29 or 17? Reply with one integer only.",
+        17
+      ],
+      [
+        30,
+        18,
+        "Which number is smaller, 30 or 18? Reply with one integer only.",
+        18
+      ],
+      [
+        28,
+        16,
+        "Which number is smaller, 28 or 16? Reply with one integer only.",
+        16
+      ],
+      [
+        23,
+        14,
+        "Which number is smaller, 23 or 14? Reply with one integer only.",
+        14
+      ],
+      [
+        26,
+        11,
+        "Which number is smaller, 26 or 11? Reply with one integer only.",
+        11
+      ],
+      [
+        27,
+        14,
+        "Which number is smaller, 27 or 14? Reply with one integer only.",
+        14
+      ],
+      [
+        23,
+        18,
+        "Which number is smaller, 23 or 18? Reply with one integer only.",
+        18
+      ]
+    ]
+  },
+  "arms": {
+    "baseline": {
+      "+/integer/small": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "36",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          14
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/integer/large": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/short/small": {
+        "answers": [
+          [
+            "13 + 28 = 41",
+            true
+          ],
+          [
+            "15 + 26 = 41",
+            true
+          ],
+          [
+            "16 + 25 = 41",
+            true
+          ],
+          [
+            "15 + 29 = 44",
+            true
+          ],
+          [
+            "16 + 30 = 46",
+            true
+          ],
+          [
+            "17 + 23 = 40",
+            true
+          ],
+          [
+            "15 + 24 = 39",
+            true
+          ],
+          [
+            "13 + 27 = 40",
+            true
+          ],
+          [
+            "15 + 28 = 43",
+            true
+          ],
+          [
+            "17 + 29 = 46",
+            true
+          ],
+          [
+            "18 + 30 = 48",
+            true
+          ],
+          [
+            "16 + 28 = 44",
+            true
+          ],
+          [
+            "14 + 23 = 37",
+            true
+          ],
+          [
+            "11 + 26 = 37",
+            true
+          ],
+          [
+            "14 + 27 = 41",
+            true
+          ],
+          [
+            "18 + 23 = 41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/short/large": {
+        "answers": [
+          [
+            "28 + 13 = 41",
+            true
+          ],
+          [
+            "26 + 15 = 41",
+            true
+          ],
+          [
+            "25 + 16 = 41",
+            true
+          ],
+          [
+            "29 + 15 = 44",
+            true
+          ],
+          [
+            "30 + 16 = 46",
+            true
+          ],
+          [
+            "23 + 17 = 40",
+            true
+          ],
+          [
+            "24 + 15 = 39",
+            true
+          ],
+          [
+            "27 + 13 = 40",
+            true
+          ],
+          [
+            "28 + 15 = 43",
+            true
+          ],
+          [
+            "29 + 17 = 46",
+            true
+          ],
+          [
+            "30 + 18 = 48",
+            true
+          ],
+          [
+            "28 + 16 = 44",
+            true
+          ],
+          [
+            "23 + 14 = 37",
+            true
+          ],
+          [
+            "26 + 11 = 37",
+            true
+          ],
+          [
+            "27 + 14 = 41",
+            true
+          ],
+          [
+            "23 + 18 = 41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/reference/small": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          13
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/reference/large": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/integer/small": {
+        "answers": [
+          [
+            "-15",
+            true
+          ],
+          [
+            "-11",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-6",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-13",
+            true
+          ],
+          [
+            "-12",
+            true
+          ],
+          [
+            "-12",
+            true
+          ],
+          [
+            "-12",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "-15",
+            true
+          ],
+          [
+            "-13",
+            true
+          ],
+          [
+            "-5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/integer/large": {
+        "answers": [
+          [
+            "15",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "6",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/short/small": {
+        "answers": [
+          [
+            "13 - 28 = -15",
+            true
+          ],
+          [
+            "15 - 26 = -11",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "15 - 29 = -14",
+            true
+          ],
+          [
+            "16 - 30 = -14",
+            true
+          ],
+          [
+            "17 - 23 = -6",
+            true
+          ],
+          [
+            "15 - 24 = -9",
+            true
+          ],
+          [
+            "13 - 27 = -14",
+            true
+          ],
+          [
+            "15 - 28 = -13",
+            true
+          ],
+          [
+            "17 - 29 = -12",
+            true
+          ],
+          [
+            "18 - 30 = -12",
+            true
+          ],
+          [
+            "16 - 28 = -12",
+            true
+          ],
+          [
+            "14 - 23 = -9",
+            true
+          ],
+          [
+            "11 - 26 = -15",
+            true
+          ],
+          [
+            "14 - 27 = -13",
+            true
+          ],
+          [
+            "18 - 23 = -5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          1
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/short/large": {
+        "answers": [
+          [
+            "28 - 13 = 15",
+            true
+          ],
+          [
+            "26 - 15 = 11",
+            true
+          ],
+          [
+            "25 - 16 = 9",
+            true
+          ],
+          [
+            "29 - 15 = 14",
+            true
+          ],
+          [
+            "30 - 16 = 14",
+            true
+          ],
+          [
+            "23 - 17 = 6",
+            true
+          ],
+          [
+            "24 - 15 = 9",
+            true
+          ],
+          [
+            "27 - 13 = 14",
+            true
+          ],
+          [
+            "28 - 15 = 13",
+            true
+          ],
+          [
+            "29 - 17 = 12",
+            true
+          ],
+          [
+            "30 - 18 = 12",
+            true
+          ],
+          [
+            "28 - 16 = 12",
+            true
+          ],
+          [
+            "23 - 14 = 9",
+            true
+          ],
+          [
+            "26 - 11 = 15",
+            true
+          ],
+          [
+            "27 - 14 = 13",
+            true
+          ],
+          [
+            "23 - 18 = 5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/reference/large": {
+        "answers": [
+          [
+            "15",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "6",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/integer/small": {
+        "answers": [
+          [
+            "392",
+            true
+          ],
+          [
+            "390",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "435",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "517",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "506",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "378",
+            true
+          ],
+          [
+            "506",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          12
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/integer/large": {
+        "answers": [
+          [
+            "364",
+            true
+          ],
+          [
+            "390",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "435",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "308",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "378",
+            true
+          ],
+          [
+            "414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          15
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/short/small": {
+        "answers": [
+          [
+            "13 * 28 = 364",
+            true
+          ],
+          [
+            "15 * 26 = 390",
+            true
+          ],
+          [
+            "16 * 25 = 400",
+            true
+          ],
+          [
+            "15 * 29 = 435",
+            true
+          ],
+          [
+            "16 * 30 = 480",
+            true
+          ],
+          [
+            "17 * 23 = 391",
+            true
+          ],
+          [
+            "15 * 24 = 360",
+            true
+          ],
+          [
+            "13 * 27 = 351",
+            true
+          ],
+          [
+            "15 * 28 = 420",
+            true
+          ],
+          [
+            "17 * 29 = 493",
+            true
+          ],
+          [
+            "18 * 30 = 540",
+            true
+          ],
+          [
+            "16 * 28 = 448",
+            true
+          ],
+          [
+            "14 * 23 = 322",
+            true
+          ],
+          [
+            "11 * 26 = 286",
+            true
+          ],
+          [
+            "14 * 27 = 378",
+            true
+          ],
+          [
+            "18 * 23 = 414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/short/large": {
+        "answers": [
+          [
+            "28 * 13 = 364",
+            true
+          ],
+          [
+            "26 * 15 = 390",
+            true
+          ],
+          [
+            "25 * 16 = 400",
+            true
+          ],
+          [
+            "29 * 15 = 435",
+            true
+          ],
+          [
+            "30 * 16 = 480",
+            true
+          ],
+          [
+            "23 * 17 = 391",
+            true
+          ],
+          [
+            "24 * 15 = 360",
+            true
+          ],
+          [
+            "27 * 13 = 351",
+            true
+          ],
+          [
+            "28 * 15 = 420",
+            true
+          ],
+          [
+            "29 * 17 = 493",
+            true
+          ],
+          [
+            "30 * 18 = 540",
+            true
+          ],
+          [
+            "28 * 16 = 448",
+            true
+          ],
+          [
+            "23 * 14 = 322",
+            true
+          ],
+          [
+            "26 * 11 = 286",
+            true
+          ],
+          [
+            "27 * 14 = 378",
+            true
+          ],
+          [
+            "23 * 18 = 414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/reference/small": {
+        "answers": [
+          [
+            "376",
+            true
+          ],
+          [
+            "390",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "455",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "322",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "378",
+            true
+          ],
+          [
+            "506",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          13
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/reference/large": {
+        "answers": [
+          [
+            "364",
+            true
+          ],
+          [
+            "390",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "525",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "322",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "378",
+            true
+          ],
+          [
+            "414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          15
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max/integer/small": {
+        "answers": [
+          [
+            "28",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "25",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "24",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "23",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          16,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max/integer/large": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          2,
+          14,
+          2
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "min/integer/small": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          16,
+          0,
+          16
+        ],
+        "first": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "min/integer/large": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          16,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "175": {
+      "+/integer/small": {
+        "answers": [
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "20",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "25",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "20",
+            true
+          ],
+          [
+            "19",
+            true
+          ]
+        ],
+        "counts": [
+          7,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "+/integer/large": {
+        "answers": [
+          [
+            "35",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "25",
+            true
+          ],
+          [
+            "35",
+            true
+          ],
+          [
+            "42",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "24",
+            true
+          ],
+          [
+            "35",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "23",
+            true
+          ]
+        ],
+        "counts": [
+          10,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "+/short/small": {
+        "answers": [
+          [
+            "13 + 28 = 41",
+            true
+          ],
+          [
+            "15 + 26 = 41",
+            true
+          ],
+          [
+            "16 + 25 = 41",
+            true
+          ],
+          [
+            "15 + 29 = 44",
+            true
+          ],
+          [
+            "16 + 30 = 46",
+            true
+          ],
+          [
+            "17 + 23 = 40",
+            true
+          ],
+          [
+            "15 + 24 = 39",
+            true
+          ],
+          [
+            "13 + 27 = 40",
+            true
+          ],
+          [
+            "15 + 28 = 43",
+            true
+          ],
+          [
+            "17 + 29 = 46",
+            true
+          ],
+          [
+            "18 + 30 = 48",
+            true
+          ],
+          [
+            "16 + 28 = 44",
+            true
+          ],
+          [
+            "14 + 23 = 37",
+            true
+          ],
+          [
+            "11 + 26 = 37",
+            true
+          ],
+          [
+            "14 + 27 = 41",
+            true
+          ],
+          [
+            "18 + 23 = 41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/short/large": {
+        "answers": [
+          [
+            "28 + 13 = 41",
+            true
+          ],
+          [
+            "26 + 15 = 41",
+            true
+          ],
+          [
+            "25 + 16 = 41",
+            true
+          ],
+          [
+            "29 + 15 = 44",
+            true
+          ],
+          [
+            "30 + 16 = 46",
+            true
+          ],
+          [
+            "23 + 17 = 40",
+            true
+          ],
+          [
+            "24 + 15 = 39",
+            true
+          ],
+          [
+            "27 + 13 = 40",
+            true
+          ],
+          [
+            "28 + 15 = 43",
+            true
+          ],
+          [
+            "29 + 17 = 46",
+            true
+          ],
+          [
+            "30 + 18 = 48",
+            true
+          ],
+          [
+            "28 + 16 = 44",
+            true
+          ],
+          [
+            "23 + 14 = 37",
+            true
+          ],
+          [
+            "26 + 11 = 37",
+            true
+          ],
+          [
+            "27 + 14 = 41",
+            true
+          ],
+          [
+            "23 + 18 = 41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/reference/small": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          16,
+          0,
+          0
+        ],
+        "first": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "+/reference/large": {
+        "answers": [
+          [
+            "28",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "25",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "24",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "23",
+            true
+          ]
+        ],
+        "counts": [
+          15,
+          0,
+          0
+        ],
+        "first": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "-/integer/small": {
+        "answers": [
+          [
+            "-",
+            true
+          ],
+          [
+            "-",
+            true
+          ],
+          [
+            "-",
+            true
+          ],
+          [
+            "-2",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-",
+            true
+          ],
+          [
+            "-",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-1",
+            true
+          ],
+          [
+            "-2",
+            true
+          ],
+          [
+            "-2",
+            true
+          ],
+          [
+            "-2",
+            true
+          ],
+          [
+            "-",
+            true
+          ],
+          [
+            "-",
+            true
+          ],
+          [
+            "-",
+            true
+          ],
+          [
+            "-5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          3
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/integer/large": {
+        "answers": [
+          [
+            "15",
+            true
+          ],
+          [
+            "1",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "5",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "2",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "1",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "5",
+            true
+          ],
+          [
+            "5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          9
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/short/small": {
+        "answers": [
+          [
+            "13 - 28 = -15",
+            true
+          ],
+          [
+            "15 - 26 = -11",
+            true
+          ],
+          [
+            "16 - 25 = -9",
+            true
+          ],
+          [
+            "15 - 29 = -14",
+            true
+          ],
+          [
+            "16 - 30 = -14",
+            true
+          ],
+          [
+            "17 - 23 = -6",
+            true
+          ],
+          [
+            "15 - 24 = -9",
+            true
+          ],
+          [
+            "13 - 27 = -14",
+            true
+          ],
+          [
+            "15 - 28 = -13",
+            true
+          ],
+          [
+            "17 - 29 = -12",
+            true
+          ],
+          [
+            "18 - 30 = -12",
+            true
+          ],
+          [
+            "16 - 28 = -12",
+            true
+          ],
+          [
+            "14 - 23 = -9",
+            true
+          ],
+          [
+            "11 - 26 = -15",
+            true
+          ],
+          [
+            "14 - 27 = -13",
+            true
+          ],
+          [
+            "18 - 23 = -5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/short/large": {
+        "answers": [
+          [
+            "28 - 13 = 15",
+            true
+          ],
+          [
+            "26 - 15 = 11",
+            true
+          ],
+          [
+            "25 - 16 = 9",
+            true
+          ],
+          [
+            "29 - 15 = 14",
+            true
+          ],
+          [
+            "30 - 16 = 14",
+            true
+          ],
+          [
+            "23 - 17 = 6",
+            true
+          ],
+          [
+            "24 - 15 = 9",
+            true
+          ],
+          [
+            "27 - 13 = 14",
+            true
+          ],
+          [
+            "28 - 15 = 13",
+            true
+          ],
+          [
+            "29 - 17 = 12",
+            true
+          ],
+          [
+            "30 - 18 = 12",
+            true
+          ],
+          [
+            "28 - 16 = 12",
+            true
+          ],
+          [
+            "23 - 14 = 9",
+            true
+          ],
+          [
+            "26 - 11 = 15",
+            true
+          ],
+          [
+            "27 - 14 = 13",
+            true
+          ],
+          [
+            "23 - 18 = 5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/reference/large": {
+        "answers": [
+          [
+            "15",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "19",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "11",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          11
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/integer/small": {
+        "answers": [
+          [
+            "196",
+            true
+          ],
+          [
+            "390",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "45",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "49",
+            true
+          ],
+          [
+            "54",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "78",
+            true
+          ],
+          [
+            "46",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          1,
+          6
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/integer/large": {
+        "answers": [
+          [
+            "56",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "45",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "144",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "56",
+            true
+          ],
+          [
+            "49",
+            true
+          ],
+          [
+            "54",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "78",
+            true
+          ],
+          [
+            "46",
+            true
+          ]
+        ],
+        "counts": [
+          2,
+          0,
+          3
+        ],
+        "first": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "*/short/small": {
+        "answers": [
+          [
+            "13 * 28 = 364",
+            true
+          ],
+          [
+            "15 * 26 = 390",
+            true
+          ],
+          [
+            "16 * 25 = 400",
+            true
+          ],
+          [
+            "15 * 29 = 435",
+            true
+          ],
+          [
+            "16 * 30 = 480",
+            true
+          ],
+          [
+            "17 * 23 = 391",
+            true
+          ],
+          [
+            "15 * 24 = 360",
+            true
+          ],
+          [
+            "13 * 27 = 351",
+            true
+          ],
+          [
+            "15 * 28 = 420",
+            true
+          ],
+          [
+            "17 * 29 = 493",
+            true
+          ],
+          [
+            "18 * 30 = 540",
+            true
+          ],
+          [
+            "16 * 28 = 448",
+            true
+          ],
+          [
+            "14 * 23 = 322",
+            true
+          ],
+          [
+            "11 * 26 = 286",
+            true
+          ],
+          [
+            "14 * 27 = 378",
+            true
+          ],
+          [
+            "18 * 23 = 414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/short/large": {
+        "answers": [
+          [
+            "28 * 13 = 364",
+            true
+          ],
+          [
+            "26 * 15 = 390",
+            true
+          ],
+          [
+            "25 * 16 = 400",
+            true
+          ],
+          [
+            "29 * 15 = 435",
+            true
+          ],
+          [
+            "30 * 16 = 480",
+            true
+          ],
+          [
+            "23 * 17 = 391",
+            true
+          ],
+          [
+            "24 * 15 = 360",
+            true
+          ],
+          [
+            "27 * 13 = 351",
+            true
+          ],
+          [
+            "28 * 15 = 420",
+            true
+          ],
+          [
+            "29 * 17 = 493",
+            true
+          ],
+          [
+            "30 * 18 = 540",
+            true
+          ],
+          [
+            "28 * 16 = 448",
+            true
+          ],
+          [
+            "23 * 14 = 322",
+            true
+          ],
+          [
+            "26 * 11 = 286",
+            true
+          ],
+          [
+            "27 * 14 = 378",
+            true
+          ],
+          [
+            "23 * 18 = 414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/reference/small": {
+        "answers": [
+          [
+            "364",
+            true
+          ],
+          [
+            "465",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "525",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "322",
+            true
+          ],
+          [
+            "226",
+            true
+          ],
+          [
+            "294",
+            true
+          ],
+          [
+            "414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          12
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/reference/large": {
+        "answers": [
+          [
+            "364",
+            true
+          ],
+          [
+            "465",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "525",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "66",
+            true
+          ],
+          [
+            "486",
+            true
+          ],
+          [
+            "46",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          10
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max/integer/small": {
+        "answers": [
+          [
+            "28",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "25",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "24",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "23",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          16,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max/integer/large": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          16,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "min/integer/small": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          16,
+          0,
+          16
+        ],
+        "first": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "min/integer/large": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          16,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "448": {
+      "+/integer/small": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "36",
+            true
+          ],
+          [
+            "35",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          12
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/integer/large": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "36",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          13
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/short/small": {
+        "answers": [
+          [
+            "13 + 28 = 41",
+            true
+          ],
+          [
+            "15 + 26 = 41",
+            true
+          ],
+          [
+            "16 + 25 = 41",
+            true
+          ],
+          [
+            "15 + 29 = 44",
+            true
+          ],
+          [
+            "16 + 30 = 46",
+            true
+          ],
+          [
+            "17 + 23 = 40",
+            true
+          ],
+          [
+            "15 + 24 = 39",
+            true
+          ],
+          [
+            "13 + 27 = 40",
+            true
+          ],
+          [
+            "15 + 28 = 43",
+            true
+          ],
+          [
+            "17 + 29 = 46",
+            true
+          ],
+          [
+            "18 + 30 = 48",
+            true
+          ],
+          [
+            "16 + 28 = 44",
+            true
+          ],
+          [
+            "14 + 23 = 37",
+            true
+          ],
+          [
+            "11 + 26 = 37",
+            true
+          ],
+          [
+            "14 + 27 = 41",
+            true
+          ],
+          [
+            "18 + 23 = 41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/short/large": {
+        "answers": [
+          [
+            "28 + 13 = 41",
+            true
+          ],
+          [
+            "26 + 15 = 41",
+            true
+          ],
+          [
+            "25 + 16 = 41",
+            true
+          ],
+          [
+            "29 + 15 = 44",
+            true
+          ],
+          [
+            "30 + 16 = 46",
+            true
+          ],
+          [
+            "23 + 17 = 40",
+            true
+          ],
+          [
+            "24 + 15 = 39",
+            true
+          ],
+          [
+            "27 + 13 = 40",
+            true
+          ],
+          [
+            "28 + 15 = 43",
+            true
+          ],
+          [
+            "29 + 17 = 46",
+            true
+          ],
+          [
+            "30 + 18 = 48",
+            true
+          ],
+          [
+            "28 + 16 = 44",
+            true
+          ],
+          [
+            "23 + 14 = 37",
+            true
+          ],
+          [
+            "26 + 11 = 37",
+            true
+          ],
+          [
+            "27 + 14 = 41",
+            true
+          ],
+          [
+            "23 + 18 = 41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/reference/small": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "35",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "49",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          11
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "+/reference/large": {
+        "answers": [
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "41",
+            true
+          ],
+          [
+            "44",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "43",
+            true
+          ],
+          [
+            "46",
+            true
+          ],
+          [
+            "48",
+            true
+          ],
+          [
+            "40",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "37",
+            true
+          ],
+          [
+            "39",
+            true
+          ],
+          [
+            "41",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          13
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/integer/small": {
+        "answers": [
+          [
+            "-15",
+            true
+          ],
+          [
+            "-1",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-6",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "-14",
+            true
+          ],
+          [
+            "-13",
+            true
+          ],
+          [
+            "-2",
+            true
+          ],
+          [
+            "-12",
+            true
+          ],
+          [
+            "-2",
+            true
+          ],
+          [
+            "-9",
+            true
+          ],
+          [
+            "-15",
+            true
+          ],
+          [
+            "-17",
+            true
+          ],
+          [
+            "-5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          12
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/integer/large": {
+        "answers": [
+          [
+            "15",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "6",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/short/small": {
+        "answers": [
+          [
+            "13 - 28 = -15",
+            true
+          ],
+          [
+            "15 - 26 = -11",
+            true
+          ],
+          [
+            "16 - 25 = -9",
+            true
+          ],
+          [
+            "15 - 29 = -14",
+            true
+          ],
+          [
+            "16 - 30 = -14",
+            true
+          ],
+          [
+            "17 - 23 = -6",
+            true
+          ],
+          [
+            "15 - 24 = -9",
+            true
+          ],
+          [
+            "13 - 27 = -14",
+            true
+          ],
+          [
+            "15 - 28 = -13",
+            true
+          ],
+          [
+            "17 - 29 = -12",
+            true
+          ],
+          [
+            "18 - 30 = -12",
+            true
+          ],
+          [
+            "16 - 28 = -12",
+            true
+          ],
+          [
+            "14 - 23 = -9",
+            true
+          ],
+          [
+            "11 - 26 = -15",
+            true
+          ],
+          [
+            "14 - 27 = -13",
+            true
+          ],
+          [
+            "18 - 23 = -5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/short/large": {
+        "answers": [
+          [
+            "28 - 13 = 15",
+            true
+          ],
+          [
+            "26 - 15 = 11",
+            true
+          ],
+          [
+            "25 - 16 = 9",
+            true
+          ],
+          [
+            "29 - 15 = 14",
+            true
+          ],
+          [
+            "30 - 16 = 14",
+            true
+          ],
+          [
+            "23 - 17 = 6",
+            true
+          ],
+          [
+            "24 - 15 = 9",
+            true
+          ],
+          [
+            "27 - 13 = 14",
+            true
+          ],
+          [
+            "28 - 15 = 13",
+            true
+          ],
+          [
+            "29 - 17 = 12",
+            true
+          ],
+          [
+            "30 - 18 = 12",
+            true
+          ],
+          [
+            "28 - 16 = 12",
+            true
+          ],
+          [
+            "23 - 14 = 9",
+            true
+          ],
+          [
+            "26 - 11 = 15",
+            true
+          ],
+          [
+            "27 - 14 = 13",
+            true
+          ],
+          [
+            "23 - 18 = 5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "-/reference/large": {
+        "answers": [
+          [
+            "15",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "6",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "12",
+            true
+          ],
+          [
+            "9",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "5",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/integer/small": {
+        "answers": [
+          [
+            "392",
+            true
+          ],
+          [
+            "390",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "435",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "517",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "506",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "378",
+            true
+          ],
+          [
+            "506",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          12
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/integer/large": {
+        "answers": [
+          [
+            "364",
+            true
+          ],
+          [
+            "390",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "435",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "351",
+            true
+          ],
+          [
+            "420",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "322",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "378",
+            true
+          ],
+          [
+            "414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/short/small": {
+        "answers": [
+          [
+            "13 * 28 = 364",
+            true
+          ],
+          [
+            "15 * 26 = 390",
+            true
+          ],
+          [
+            "16 * 25 = 400",
+            true
+          ],
+          [
+            "15 * 29 = 435",
+            true
+          ],
+          [
+            "16 * 30 = 480",
+            true
+          ],
+          [
+            "17 * 23 = 391",
+            true
+          ],
+          [
+            "15 * 24 = 360",
+            true
+          ],
+          [
+            "13 * 27 = 351",
+            true
+          ],
+          [
+            "15 * 28 = 420",
+            true
+          ],
+          [
+            "17 * 29 = 493",
+            true
+          ],
+          [
+            "18 * 30 = 540",
+            true
+          ],
+          [
+            "16 * 28 = 448",
+            true
+          ],
+          [
+            "14 * 23 = 322",
+            true
+          ],
+          [
+            "11 * 26 = 286",
+            true
+          ],
+          [
+            "14 * 27 = 378",
+            true
+          ],
+          [
+            "18 * 23 = 414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/short/large": {
+        "answers": [
+          [
+            "28 * 13 = 364",
+            true
+          ],
+          [
+            "26 * 15 = 390",
+            true
+          ],
+          [
+            "25 * 16 = 400",
+            true
+          ],
+          [
+            "29 * 15 = 435",
+            true
+          ],
+          [
+            "30 * 16 = 480",
+            true
+          ],
+          [
+            "23 * 17 = 391",
+            true
+          ],
+          [
+            "24 * 15 = 360",
+            true
+          ],
+          [
+            "27 * 13 = 351",
+            true
+          ],
+          [
+            "28 * 15 = 420",
+            true
+          ],
+          [
+            "29 * 17 = 493",
+            true
+          ],
+          [
+            "30 * 18 = 540",
+            true
+          ],
+          [
+            "28 * 16 = 448",
+            true
+          ],
+          [
+            "23 * 14 = 322",
+            true
+          ],
+          [
+            "26 * 11 = 286",
+            true
+          ],
+          [
+            "27 * 14 = 378",
+            true
+          ],
+          [
+            "23 * 18 = 414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/reference/small": {
+        "answers": [
+          [
+            "364",
+            true
+          ],
+          [
+            "465",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "525",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "456",
+            true
+          ],
+          [
+            "504",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "506",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "483",
+            true
+          ],
+          [
+            "506",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          9
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "*/reference/large": {
+        "answers": [
+          [
+            "456",
+            true
+          ],
+          [
+            "465",
+            true
+          ],
+          [
+            "400",
+            true
+          ],
+          [
+            "525",
+            true
+          ],
+          [
+            "480",
+            true
+          ],
+          [
+            "391",
+            true
+          ],
+          [
+            "360",
+            true
+          ],
+          [
+            "456",
+            true
+          ],
+          [
+            "504",
+            true
+          ],
+          [
+            "493",
+            true
+          ],
+          [
+            "540",
+            true
+          ],
+          [
+            "448",
+            true
+          ],
+          [
+            "322",
+            true
+          ],
+          [
+            "286",
+            true
+          ],
+          [
+            "486",
+            true
+          ],
+          [
+            "414",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          0,
+          10
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max/integer/small": {
+        "answers": [
+          [
+            "28",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "25",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "24",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "29",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "28",
+            true
+          ],
+          [
+            "23",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "27",
+            true
+          ],
+          [
+            "23",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          16,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max/integer/large": {
+        "answers": [
+          [
+            "28",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "30",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "26",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          3,
+          13,
+          3
+        ],
+        "first": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "min/integer/small": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          16,
+          0,
+          16
+        ],
+        "first": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "min/integer/large": {
+        "answers": [
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "13",
+            true
+          ],
+          [
+            "15",
+            true
+          ],
+          [
+            "17",
+            true
+          ],
+          [
+            "18",
+            true
+          ],
+          [
+            "16",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "11",
+            true
+          ],
+          [
+            "14",
+            true
+          ],
+          [
+            "18",
+            true
+          ]
+        ],
+        "counts": [
+          0,
+          16,
+          16
+        ],
+        "first": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

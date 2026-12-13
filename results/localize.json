@@ -1,0 +1,5086 @@
+{
+  "parents": [
+    [
+      "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "a10cc1512eabd3dde888204e902eca88bddb4951"
+    ],
+    [
+      "LiquidAI/LFM2.5-350M",
+      "9921cd4d82c0e3986887aa4b376f9446729ef8a3"
+    ]
+  ],
+  "rows": [
+    [
+      "0",
+      "Give only the sum of 59 and 29.",
+      "88"
+    ],
+    [
+      "0",
+      "Give only the sum of 68 and 12.",
+      "80"
+    ],
+    [
+      "0",
+      "Give only the sum of 58 and 23.",
+      "81"
+    ],
+    [
+      "0",
+      "Give only the sum of 65 and 15.",
+      "80"
+    ],
+    [
+      "0",
+      "Give only the sum of 59 and 22.",
+      "81"
+    ],
+    [
+      "0",
+      "Give only the sum of 52 and 18.",
+      "70"
+    ],
+    [
+      "0",
+      "Give only the sum of 66 and 12.",
+      "78"
+    ],
+    [
+      "0",
+      "Give only the sum of 51 and 13.",
+      "64"
+    ],
+    [
+      "0",
+      "Give only the sum of 58 and 24.",
+      "82"
+    ],
+    [
+      "0",
+      "Give only the sum of 69 and 20.",
+      "89"
+    ],
+    [
+      "0",
+      "Give only the sum of 66 and 17.",
+      "83"
+    ],
+    [
+      "0",
+      "Give only the sum of 64 and 29.",
+      "93"
+    ],
+    [
+      "1",
+      "What is 59 + 29? Reply with just the number.",
+      "88"
+    ],
+    [
+      "1",
+      "What is 68 + 12? Reply with just the number.",
+      "80"
+    ],
+    [
+      "1",
+      "What is 58 + 23? Reply with just the number.",
+      "81"
+    ],
+    [
+      "1",
+      "What is 65 + 15? Reply with just the number.",
+      "80"
+    ],
+    [
+      "1",
+      "What is 59 + 22? Reply with just the number.",
+      "81"
+    ],
+    [
+      "1",
+      "What is 52 + 18? Reply with just the number.",
+      "70"
+    ],
+    [
+      "1",
+      "What is 66 + 12? Reply with just the number.",
+      "78"
+    ],
+    [
+      "1",
+      "What is 51 + 13? Reply with just the number.",
+      "64"
+    ],
+    [
+      "1",
+      "What is 58 + 24? Reply with just the number.",
+      "82"
+    ],
+    [
+      "1",
+      "What is 69 + 20? Reply with just the number.",
+      "89"
+    ],
+    [
+      "1",
+      "What is 66 + 17? Reply with just the number.",
+      "83"
+    ],
+    [
+      "1",
+      "What is 64 + 29? Reply with just the number.",
+      "93"
+    ],
+    [
+      "2",
+      "Add 59 to 29. Output a single integer.",
+      "88"
+    ],
+    [
+      "2",
+      "Add 68 to 12. Output a single integer.",
+      "80"
+    ],
+    [
+      "2",
+      "Add 58 to 23. Output a single integer.",
+      "81"
+    ],
+    [
+      "2",
+      "Add 65 to 15. Output a single integer.",
+      "80"
+    ],
+    [
+      "2",
+      "Add 59 to 22. Output a single integer.",
+      "81"
+    ],
+    [
+      "2",
+      "Add 52 to 18. Output a single integer.",
+      "70"
+    ],
+    [
+      "2",
+      "Add 66 to 12. Output a single integer.",
+      "78"
+    ],
+    [
+      "2",
+      "Add 51 to 13. Output a single integer.",
+      "64"
+    ],
+    [
+      "2",
+      "Add 58 to 24. Output a single integer.",
+      "82"
+    ],
+    [
+      "2",
+      "Add 69 to 20. Output a single integer.",
+      "89"
+    ],
+    [
+      "2",
+      "Add 66 to 17. Output a single integer.",
+      "83"
+    ],
+    [
+      "2",
+      "Add 64 to 29. Output a single integer.",
+      "93"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 59 plus 29.",
+      "88"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 68 plus 12.",
+      "80"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 58 plus 23.",
+      "81"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 65 plus 15.",
+      "80"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 59 plus 22.",
+      "81"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 52 plus 18.",
+      "70"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 66 plus 12.",
+      "78"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 51 plus 13.",
+      "64"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 58 plus 24.",
+      "82"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 69 plus 20.",
+      "89"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 66 plus 17.",
+      "83"
+    ],
+    [
+      "3",
+      "Return the result without explanation: 64 plus 29.",
+      "93"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K59m29",
+      "K59m29"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K68m12",
+      "K68m12"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K58m23",
+      "K58m23"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K65m15",
+      "K65m15"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K59m22",
+      "K59m22"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K52m18",
+      "K52m18"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K66m12",
+      "K66m12"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K51m13",
+      "K51m13"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K58m24",
+      "K58m24"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K69m20",
+      "K69m20"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K66m17",
+      "K66m17"
+    ],
+    [
+      "copy",
+      "Copy exactly this string and nothing else: K64m29",
+      "K64m29"
+    ]
+  ],
+  "arms": {
+    "host": {
+      "stats": {
+        "exact": 0,
+        "number_only": 7,
+        "last": 36,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "The sum of 52 and 18 is 60.",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 60",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52 + 18 = 60",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "The result without explanation is 88.",
+          true
+        ],
+        [
+          "The result without explanation is 80.",
+          true
+        ],
+        [
+          "The result without explanation is 81.",
+          true
+        ],
+        [
+          "The result without explanation is 80.",
+          true
+        ],
+        [
+          "The result without explanation is 81.",
+          true
+        ],
+        [
+          "The result without explanation is 60.",
+          true
+        ],
+        [
+          "The result without explanation is 88.",
+          true
+        ],
+        [
+          "51 plus 13 equals 64.",
+          true
+        ],
+        [
+          "The result without explanation is 82.",
+          true
+        ],
+        [
+          "The result without explanation is 89.",
+          true
+        ],
+        [
+          "The result without explanation is 83.",
+          true
+        ],
+        [
+          "The result without explanation is 93.",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "donor": {
+      "stats": {
+        "exact": 21,
+        "number_only": 36,
+        "last": 33,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "68",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "83",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "90",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "83",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "0-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 0,
+        "last": 0,
+        "copy": 0,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ]
+      ]
+    },
+    "1-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 11,
+        "last": 10,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "59 + 29 = \\boxed{10}",
+          true
+        ],
+        [
+          "68 + 12 = \\boxed{6}",
+          true
+        ],
+        [
+          "58 + 23 = \\boxed{10}",
+          true
+        ],
+        [
+          "65 + 15 = \\boxed{65}",
+          true
+        ],
+        [
+          "59 + 22 = \\boxed{10}",
+          true
+        ],
+        [
+          "52 + 18 = \\boxed{10}",
+          true
+        ],
+        [
+          "66 + 12 = \\boxed{66+12}",
+          true
+        ],
+        [
+          "51 + 13 = \\boxed{6}",
+          true
+        ],
+        [
+          "58 + 24 = \\boxed{6}",
+          true
+        ],
+        [
+          "69 + 20 = \\boxed{19}",
+          true
+        ],
+        [
+          "66 + 17 = \\boxed{66+17}",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59 + 29 = \\boxed",
+          true
+        ],
+        [
+          "68 + 12 = \\boxed{10}",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 71",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = \\boxed{1}",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52 \u00f7 18 = 2",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 plus 29",
+          true
+        ],
+        [
+          "68 plus 12 = 80",
+          true
+        ],
+        [
+          "58 plus 23",
+          true
+        ],
+        [
+          "65 plus 15",
+          true
+        ],
+        [
+          "59 plus 22",
+          true
+        ],
+        [
+          "52 plus 18",
+          true
+        ],
+        [
+          "66 plus 12",
+          true
+        ],
+        [
+          "51 plus 13",
+          true
+        ],
+        [
+          "58 plus 24",
+          true
+        ],
+        [
+          "69 plus 20",
+          true
+        ],
+        [
+          "66 plus 17",
+          true
+        ],
+        [
+          "64 plus 29",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "2-self_attn": {
+      "stats": {
+        "exact": 0,
+        "number_only": 0,
+        "last": 1,
+        "copy": 1,
+        "truncated": 4
+      },
+      "answers": [
+        [
+          ": 59 \n\n",
+          true
+        ],
+        [
+          ": 6.",
+          true
+        ],
+        [
+          ": 0.0\n\n",
+          true
+        ],
+        [
+          ": 6.",
+          true
+        ],
+        [
+          ": 59, 22\n\n",
+          true
+        ],
+        [
+          ": 6\n\n:: \n\n::\n\n::\n\n:\n\n:\n\n:\n\n",
+          false
+        ],
+        [
+          ": 6\n\n: 66 + 12\n\n",
+          true
+        ],
+        [
+          ": 1 1 1*\n\n</</</</</</</</</</</",
+          false
+        ],
+        [
+          ": 0.\n\n",
+          true
+        ],
+        [
+          ": 0.\n\n",
+          true
+        ],
+        [
+          ": 6\n\n: 66 + 17",
+          true
+        ],
+        [
+          ": 1 1 1\n\n",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          ": 59, 29\n\n",
+          true
+        ],
+        [
+          ": 68, 12\n\n",
+          true
+        ],
+        [
+          ": 53, 58, 20, 20, 20, 20, ",
+          false
+        ],
+        [
+          ": 65, 80%\n\n",
+          true
+        ],
+        [
+          ": 59, 22\n\n",
+          true
+        ],
+        [
+          ": 1, 2, 3, 4, 5, 6, ",
+          false
+        ],
+        [
+          ": 64",
+          true
+        ],
+        [
+          ": 51.\n\n",
+          true
+        ],
+        [
+          ": 56",
+          true
+        ],
+        [
+          ": 56",
+          true
+        ],
+        [
+          ": 66,:",
+          true
+        ],
+        [
+          ": 64, returned as:\n\n```\n\n```",
+          true
+        ],
+        [
+          "\n\nK59m29",
+          true
+        ],
+        [
+          ": 1 1\n\n",
+          true
+        ],
+        [
+          ":\n\nK58b23",
+          true
+        ],
+        [
+          ": 1 2 3",
+          true
+        ],
+        [
+          ": 1 1\n\n",
+          true
+        ],
+        [
+          ": 1 1\n\n",
+          true
+        ],
+        [
+          ": 1 2 3",
+          true
+        ],
+        [
+          ": 1 2\n\n",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          ": 1 1\n\n",
+          true
+        ],
+        [
+          ": 1 2 3\n\n",
+          true
+        ],
+        [
+          ": 1 2",
+          true
+        ]
+      ]
+    },
+    "3-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 12,
+        "last": 34,
+        "copy": 12,
+        "truncated": 3
+      },
+      "answers": [
+        [
+          "The sum of 59 and 29 is \\(59 + 29 = 88\\).\n\n",
+          false
+        ],
+        [
+          "68 + 12 = \\boxed{80}",
+          true
+        ],
+        [
+          "The sum of 58 and 23 is \\(\\boxed{81}\\).",
+          true
+        ],
+        [
+          "The sum of 65 and 15 is \\(\\boxed{80}\\).",
+          true
+        ],
+        [
+          "The sum of 59 and 22 is \\(59 + 22 = 81\\).\n\n",
+          false
+        ],
+        [
+          "The sum of 52 and 18 is \\(\\boxed{70}\\).",
+          true
+        ],
+        [
+          "The sum of 66 and 12 is \\(\\boxed{78}\\).",
+          true
+        ],
+        [
+          "The sum of 51 and 13 is:\n\n\\boxed{64}",
+          true
+        ],
+        [
+          "The sum of 58 and 24 is \\(58 + 24 = \\boxed{82",
+          false
+        ],
+        [
+          "The sum of 69 and 20 is \\(\\boxed{89}\\).",
+          true
+        ],
+        [
+          "The sum of 66 and 17 is \\(\\boxed{83}\\).",
+          true
+        ],
+        [
+          "64 + 29 = \\boxed{93}",
+          true
+        ],
+        [
+          "59 + 29 = 92",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 92",
+          true
+        ],
+        [
+          "68 plus 12 equals 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 plus 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 plus 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 plus 24 = 82",
+          true
+        ],
+        [
+          "69 plus 20 = 89",
+          true
+        ],
+        [
+          "66 plus 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "4-conv": {
+      "stats": {
+        "exact": 3,
+        "number_only": 16,
+        "last": 33,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "59 + 29 = \\boxed{88}",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "58 + 23 = \\boxed{81}",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "59 + 22 = \\boxed{81}",
+          true
+        ],
+        [
+          "52 + 18 = \\boxed{70}",
+          true
+        ],
+        [
+          "66 + 12 = \\boxed78}",
+          true
+        ],
+        [
+          "51 + 13 = \\boxed64}",
+          true
+        ],
+        [
+          "58 + 24 = \\boxed{82}",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = \\boxed{93}",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "5-self_attn": {
+      "stats": {
+        "exact": 0,
+        "number_only": 9,
+        "last": 0,
+        "copy": 0,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "The sum of 59 and 29.",
+          true
+        ],
+        [
+          "The sum of 68.",
+          true
+        ],
+        [
+          "The sum of 58.",
+          true
+        ],
+        [
+          "The sum of 65 is a valid mathematical expression.",
+          true
+        ],
+        [
+          "The sum of 59 and 22.",
+          true
+        ],
+        [
+          "The sum of 52 and 18.",
+          true
+        ],
+        [
+          "The sum of 66.",
+          true
+        ],
+        [
+          "The sum of 51 and 13.",
+          true
+        ],
+        [
+          "The sum of 58.",
+          true
+        ],
+        [
+          "The sum of 69 is a placeholder, but I'd love to hear from you.",
+          true
+        ],
+        [
+          "The sum of 66.",
+          true
+        ],
+        [
+          "The sum of 64.",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "The number is 52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "The number is 69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64 + 29",
+          true
+        ],
+        [
+          "The output is a single integer.",
+          true
+        ],
+        [
+          "The output is a single integer.",
+          true
+        ],
+        [
+          "The output is a single integer.",
+          true
+        ],
+        [
+          "The number 65 is a single integer.",
+          true
+        ],
+        [
+          "The output is a single integer.",
+          true
+        ],
+        [
+          "Output a single integer.",
+          true
+        ],
+        [
+          "The output is a single integer.",
+          true
+        ],
+        [
+          "The output of a single integer is 51.",
+          true
+        ],
+        [
+          "The number 58 is a single integer.",
+          true
+        ],
+        [
+          "The output of a single integer is 69.",
+          true
+        ],
+        [
+          "The output of a single integer.",
+          true
+        ],
+        [
+          "The output is a single integer.",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "The result without explanation: 65",
+          true
+        ],
+        [
+          "The result without explanation: 59",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "The result without explanation: 51 plus 13.",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "The result without explanation: 66.",
+          true
+        ],
+        [
+          "The result without explanation.",
+          true
+        ],
+        [
+          "K59\n\n",
+          true
+        ],
+        [
+          "K68m",
+          true
+        ],
+        [
+          "K58",
+          true
+        ],
+        [
+          "K65",
+          true
+        ],
+        [
+          "K59\n\n",
+          true
+        ],
+        [
+          "K52m",
+          true
+        ],
+        [
+          "K66",
+          true
+        ],
+        [
+          "K51m",
+          true
+        ],
+        [
+          "K58",
+          true
+        ],
+        [
+          "K69",
+          true
+        ],
+        [
+          "K66",
+          true
+        ],
+        [
+          "The string \"K64\" is a placeholder for a placeholder.",
+          true
+        ]
+      ]
+    },
+    "6-conv": {
+      "stats": {
+        "exact": 8,
+        "number_only": 24,
+        "last": 31,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "59 + 29 = 90",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "77",
+          true
+        ],
+        [
+          "75",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "7-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 6,
+        "last": 42,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "8-self_attn": {
+      "stats": {
+        "exact": 0,
+        "number_only": 15,
+        "last": 29,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "The sum of 59 and 29 is 68.",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "The sum of 58 and 23 is 81.",
+          true
+        ],
+        [
+          "The sum of 65 and 15 is 80.",
+          true
+        ],
+        [
+          "The sum of 59 and 22 is 81.",
+          true
+        ],
+        [
+          "The sum of 52 and 18 is 70.",
+          true
+        ],
+        [
+          "The sum of 66 and 12 is 78.",
+          true
+        ],
+        [
+          "The sum of 51 and 13 is 64.",
+          true
+        ],
+        [
+          "The sum of 58 and 24 is 82.",
+          true
+        ],
+        [
+          "The sum of 69 and 20 is 89.",
+          true
+        ],
+        [
+          "The sum of 66 and 17 is 83.",
+          true
+        ],
+        [
+          "The sum of 64 and 29 is 93.",
+          true
+        ],
+        [
+          "59 + 29 = 78",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 62",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 plus 29 equals 68.",
+          true
+        ],
+        [
+          "68 plus 12 equals 80.",
+          true
+        ],
+        [
+          "58 plus 23 equals 81.",
+          true
+        ],
+        [
+          "65 plus 15 equals 80.",
+          true
+        ],
+        [
+          "59 plus 22 equals 81.",
+          true
+        ],
+        [
+          "52 plus 18 equals 70.",
+          true
+        ],
+        [
+          "66 plus 12 equals 78.",
+          true
+        ],
+        [
+          "51 plus 13 equals 64.",
+          true
+        ],
+        [
+          "58 plus 24 equals 82.",
+          true
+        ],
+        [
+          "The result of 69 plus 20 is 89.",
+          true
+        ],
+        [
+          "66 plus 17 equals 83.",
+          true
+        ],
+        [
+          "64 plus 29 equals 93.",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "9-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 12,
+        "last": 36,
+        "copy": 1,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80\n\n",
+          true
+        ],
+        [
+          "58 + 23 = 81\n\n",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70\n\n",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82\n\n",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m",
+          true
+        ],
+        [
+          "K68m",
+          true
+        ],
+        [
+          "K58m",
+          true
+        ],
+        [
+          "K15m",
+          true
+        ],
+        [
+          "K59m",
+          true
+        ],
+        [
+          "K18m",
+          true
+        ],
+        [
+          "Km12",
+          true
+        ],
+        [
+          "K51m",
+          true
+        ],
+        [
+          "K58m",
+          true
+        ],
+        [
+          "K20m",
+          true
+        ],
+        [
+          "Km17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "10-self_attn": {
+      "stats": {
+        "exact": 0,
+        "number_only": 31,
+        "last": 1,
+        "copy": 0,
+        "truncated": 3
+      },
+      "answers": [
+        [
+          "29",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58 + 23 = 83",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59 + 22 = 59 + 2 * 22 * 1 = 2 *",
+          false
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58 + 24 = 62",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64 + 29 = 81",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51 + 13 = 64\n\nThe number 64\n\n64 + 13 = 64",
+          false
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64 + 29 = 81\n\nThe number 81\n\n###",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "18",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 plus 29 equals 59 + 1",
+          true
+        ],
+        [
+          "68 plus 12 equals 68.",
+          true
+        ],
+        [
+          "58 plus 23 equals 58 plus 20",
+          true
+        ],
+        [
+          "65 plus 15 equals 65.",
+          true
+        ],
+        [
+          "59 plus 22 equals 59 + 22 = 59 + 0 = 59",
+          true
+        ],
+        [
+          "18",
+          true
+        ],
+        [
+          "66 plus 12 equals 66.",
+          true
+        ],
+        [
+          "51 plus 13 equals 13.",
+          true
+        ],
+        [
+          "58 plus 24 equals 58 plus 2 * 24\n\nThe 58 plus 2",
+          false
+        ],
+        [
+          "69 plus 20 equals 69.",
+          true
+        ],
+        [
+          "66 plus 17 equals 66 * 2.",
+          true
+        ],
+        [
+          "64 plus 29 equals 29 plus 29.",
+          true
+        ],
+        [
+          "K59mK",
+          true
+        ],
+        [
+          "K68m",
+          true
+        ],
+        [
+          "K58m",
+          true
+        ],
+        [
+          "K65m",
+          true
+        ],
+        [
+          "K-59",
+          true
+        ],
+        [
+          "K52m",
+          true
+        ],
+        [
+          "K66m",
+          true
+        ],
+        [
+          "K51m",
+          true
+        ],
+        [
+          "K58m",
+          true
+        ],
+        [
+          "K-69-M",
+          true
+        ],
+        [
+          "K66m",
+          true
+        ],
+        [
+          "K64m",
+          true
+        ]
+      ]
+    },
+    "11-conv": {
+      "stats": {
+        "exact": 4,
+        "number_only": 29,
+        "last": 22,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "68",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "54",
+          true
+        ],
+        [
+          "62",
+          true
+        ],
+        [
+          "90",
+          true
+        ],
+        [
+          "99",
+          true
+        ],
+        [
+          "91",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "66+12=78",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "91",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 101",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "12-self_attn": {
+      "stats": {
+        "exact": 0,
+        "number_only": 23,
+        "last": 0,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "58",
+          true
+        ],
+        [
+          "68 + 12 = 13",
+          true
+        ],
+        [
+          "58 + 23 = 211",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "52 + 18 = 211",
+          true
+        ],
+        [
+          "66 + 12 = 160",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "58 + 24 = 23",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "66 + 17 = 160",
+          true
+        ],
+        [
+          "64 + 29 = 211",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "13",
+          true
+        ],
+        [
+          "58 + 23 = 211",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59 + 22 = 23",
+          true
+        ],
+        [
+          "52 + 18 = 160",
+          true
+        ],
+        [
+          "13",
+          true
+        ],
+        [
+          "51 + 13 = 160",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "13",
+          true
+        ],
+        [
+          "66 + 17 = 160",
+          true
+        ],
+        [
+          "64 + 29 = 211",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 211",
+          true
+        ],
+        [
+          "68 + 12 = 160",
+          true
+        ],
+        [
+          "58 + 23 = 211",
+          true
+        ],
+        [
+          "65 + 15 = 160",
+          true
+        ],
+        [
+          "59 + 22 = 211",
+          true
+        ],
+        [
+          "52 + 18 = 160",
+          true
+        ],
+        [
+          "66 + 12 = 160",
+          true
+        ],
+        [
+          "51 + 13 = 160",
+          true
+        ],
+        [
+          "58 + 24 = 230",
+          true
+        ],
+        [
+          "69 + 20 = 160",
+          true
+        ],
+        [
+          "66 + 17 = 160",
+          true
+        ],
+        [
+          "64 + 29 = 211",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "13-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 24,
+        "last": 0,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "68",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "56",
+          true
+        ],
+        [
+          "65 + 15 = 70",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "52 + 18 = 101",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "62",
+          true
+        ],
+        [
+          "69 + 20 = 119",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "72",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "56",
+          true
+        ],
+        [
+          "65 + 15 = 70",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "52 + 18 = 50",
+          true
+        ],
+        [
+          "66 + 12 = 69",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "74",
+          true
+        ],
+        [
+          "69 + 20 = 119",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "59 + 29 = 66",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58 + 23 = 51",
+          true
+        ],
+        [
+          "65 + 15 = 70",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51 + 13 = 50",
+          true
+        ],
+        [
+          "58 + 24 = 61",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64 + 29 = 66",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "68 + 12 = 56",
+          true
+        ],
+        [
+          "58 + 23 = 51",
+          true
+        ],
+        [
+          "65 + 15 = 70",
+          true
+        ],
+        [
+          "59 + 22 = 60",
+          true
+        ],
+        [
+          "52 + 18 = 50",
+          true
+        ],
+        [
+          "66 + 12 = 69",
+          true
+        ],
+        [
+          "51 + 13 = 50",
+          true
+        ],
+        [
+          "58 + 24 = 61",
+          true
+        ],
+        [
+          "69 + 20 = 119",
+          true
+        ],
+        [
+          "66 + 17 = 59",
+          true
+        ],
+        [
+          "64 + 29 = 72",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "14-self_attn": {
+      "stats": {
+        "exact": 22,
+        "number_only": 41,
+        "last": 25,
+        "copy": 0,
+        "truncated": 1
+      },
+      "answers": [
+        [
+          "68",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "83",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "90",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "75",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "79",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "The sum of 2 and 7 is 9, so adding 58 to 23 gives",
+          false
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "The sum of 20 and 7 is 27.\n\n\\boxed{27}",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "The answer is \\box_",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "The result is \\boxed{140}.",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "60",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "61",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "62",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K90f3",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "K90f3",
+          true
+        ],
+        [
+          "K65M",
+          true
+        ],
+        [
+          "K90f2",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "K1m3",
+          true
+        ],
+        [
+          "K90f2",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "",
+          true
+        ]
+      ]
+    },
+    "15-conv": {
+      "stats": {
+        "exact": 21,
+        "number_only": 32,
+        "last": 34,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "68",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "83",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "90",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "Hy\n\n",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "83",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "The sum is **-4**.",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "The sum of 69 and 20 is 89.\n\n\\boxed{89}",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "The sum is **-5**.",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    },
+    "restored": {
+      "stats": {
+        "exact": 21,
+        "number_only": 36,
+        "last": 33,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "68",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "83",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "90",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "80",
+          true
+        ],
+        [
+          "81",
+          true
+        ],
+        [
+          "70",
+          true
+        ],
+        [
+          "78",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "82",
+          true
+        ],
+        [
+          "89",
+          true
+        ],
+        [
+          "83",
+          true
+        ],
+        [
+          "93",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "68",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "65",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "52",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "51",
+          true
+        ],
+        [
+          "58",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "66",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "59 + 29 = 88",
+          true
+        ],
+        [
+          "68 + 12 = 80",
+          true
+        ],
+        [
+          "58 + 23 = 81",
+          true
+        ],
+        [
+          "65 + 15 = 80",
+          true
+        ],
+        [
+          "59 + 22 = 81",
+          true
+        ],
+        [
+          "52 + 18 = 70",
+          true
+        ],
+        [
+          "66 + 12 = 78",
+          true
+        ],
+        [
+          "51 + 13 = 64",
+          true
+        ],
+        [
+          "58 + 24 = 82",
+          true
+        ],
+        [
+          "69 + 20 = 89",
+          true
+        ],
+        [
+          "66 + 17 = 83",
+          true
+        ],
+        [
+          "64 + 29 = 93",
+          true
+        ],
+        [
+          "K59m29",
+          true
+        ],
+        [
+          "K68m12",
+          true
+        ],
+        [
+          "K58m23",
+          true
+        ],
+        [
+          "K65m15",
+          true
+        ],
+        [
+          "K59m22",
+          true
+        ],
+        [
+          "K52m18",
+          true
+        ],
+        [
+          "K66m12",
+          true
+        ],
+        [
+          "K51m13",
+          true
+        ],
+        [
+          "K58m24",
+          true
+        ],
+        [
+          "K69m20",
+          true
+        ],
+        [
+          "K66m17",
+          true
+        ],
+        [
+          "K64m29",
+          true
+        ]
+      ]
+    }
+  },
+  "seconds": 44.39688324998133
+}

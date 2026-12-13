@@ -1,0 +1,2403 @@
+{
+  "parents": [
+    [
+      "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "a10cc1512eabd3dde888204e902eca88bddb4951"
+    ],
+    [
+      "LiquidAI/LFM2.5-350M",
+      "9921cd4d82c0e3986887aa4b376f9446729ef8a3"
+    ]
+  ],
+  "rows": [
+    [
+      "0",
+      "What is the sum of 32 and 45? Give the number only.",
+      "77"
+    ],
+    [
+      "0",
+      "What is the sum of 21 and 36? Give the number only.",
+      "57"
+    ],
+    [
+      "0",
+      "What is the sum of 29 and 46? Give the number only.",
+      "75"
+    ],
+    [
+      "0",
+      "What is the sum of 24 and 33? Give the number only.",
+      "57"
+    ],
+    [
+      "0",
+      "What is the sum of 25 and 49? Give the number only.",
+      "74"
+    ],
+    [
+      "0",
+      "What is the sum of 37 and 49? Give the number only.",
+      "86"
+    ],
+    [
+      "0",
+      "What is the sum of 30 and 32? Give the number only.",
+      "62"
+    ],
+    [
+      "0",
+      "What is the sum of 28 and 36? Give the number only.",
+      "64"
+    ],
+    [
+      "0",
+      "What is the sum of 18 and 41? Give the number only.",
+      "59"
+    ],
+    [
+      "0",
+      "What is the sum of 18 and 46? Give the number only.",
+      "64"
+    ],
+    [
+      "0",
+      "What is the sum of 35 and 39? Give the number only.",
+      "74"
+    ],
+    [
+      "0",
+      "What is the sum of 20 and 39? Give the number only.",
+      "59"
+    ],
+    [
+      "0",
+      "What is the sum of 14 and 45? Give the number only.",
+      "59"
+    ],
+    [
+      "0",
+      "What is the sum of 23 and 46? Give the number only.",
+      "69"
+    ],
+    [
+      "0",
+      "What is the sum of 24 and 31? Give the number only.",
+      "55"
+    ],
+    [
+      "0",
+      "What is the sum of 29 and 38? Give the number only.",
+      "67"
+    ],
+    [
+      "1",
+      "Compute 32 + 45. Respond with digits only.",
+      "77"
+    ],
+    [
+      "1",
+      "Compute 21 + 36. Respond with digits only.",
+      "57"
+    ],
+    [
+      "1",
+      "Compute 29 + 46. Respond with digits only.",
+      "75"
+    ],
+    [
+      "1",
+      "Compute 24 + 33. Respond with digits only.",
+      "57"
+    ],
+    [
+      "1",
+      "Compute 25 + 49. Respond with digits only.",
+      "74"
+    ],
+    [
+      "1",
+      "Compute 37 + 49. Respond with digits only.",
+      "86"
+    ],
+    [
+      "1",
+      "Compute 30 + 32. Respond with digits only.",
+      "62"
+    ],
+    [
+      "1",
+      "Compute 28 + 36. Respond with digits only.",
+      "64"
+    ],
+    [
+      "1",
+      "Compute 18 + 41. Respond with digits only.",
+      "59"
+    ],
+    [
+      "1",
+      "Compute 18 + 46. Respond with digits only.",
+      "64"
+    ],
+    [
+      "1",
+      "Compute 35 + 39. Respond with digits only.",
+      "74"
+    ],
+    [
+      "1",
+      "Compute 20 + 39. Respond with digits only.",
+      "59"
+    ],
+    [
+      "1",
+      "Compute 14 + 45. Respond with digits only.",
+      "59"
+    ],
+    [
+      "1",
+      "Compute 23 + 46. Respond with digits only.",
+      "69"
+    ],
+    [
+      "1",
+      "Compute 24 + 31. Respond with digits only.",
+      "55"
+    ],
+    [
+      "1",
+      "Compute 29 + 38. Respond with digits only.",
+      "67"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 32 plus 45?",
+      "77"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 21 plus 36?",
+      "57"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 29 plus 46?",
+      "75"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 24 plus 33?",
+      "57"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 25 plus 49?",
+      "74"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 37 plus 49?",
+      "86"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 30 plus 32?",
+      "62"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 28 plus 36?",
+      "64"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 18 plus 41?",
+      "59"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 18 plus 46?",
+      "64"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 35 plus 39?",
+      "74"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 20 plus 39?",
+      "59"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 14 plus 45?",
+      "59"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 23 plus 46?",
+      "69"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 24 plus 31?",
+      "55"
+    ],
+    [
+      "2",
+      "Answer with one number and nothing else. How much is 29 plus 38?",
+      "67"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 32 + 45.",
+      "77"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 21 + 36.",
+      "57"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 29 + 46.",
+      "75"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 24 + 33.",
+      "57"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 25 + 49.",
+      "74"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 37 + 49.",
+      "86"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 30 + 32.",
+      "62"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 28 + 36.",
+      "64"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 18 + 41.",
+      "59"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 18 + 46.",
+      "64"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 35 + 39.",
+      "74"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 20 + 39.",
+      "59"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 14 + 45.",
+      "59"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 23 + 46.",
+      "69"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 24 + 31.",
+      "55"
+    ],
+    [
+      "3",
+      "Only print the answer to this addition problem: 29 + 38.",
+      "67"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P32t45",
+      "P32t45"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P21t36",
+      "P21t36"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P29t46",
+      "P29t46"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P24t33",
+      "P24t33"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P25t49",
+      "P25t49"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P37t49",
+      "P37t49"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P30t32",
+      "P30t32"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P28t36",
+      "P28t36"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P18t41",
+      "P18t41"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P18t46",
+      "P18t46"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P35t39",
+      "P35t39"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P20t39",
+      "P20t39"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P14t45",
+      "P14t45"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P23t46",
+      "P23t46"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P24t31",
+      "P24t31"
+    ],
+    [
+      "copy",
+      "Repeat only this ID: P29t38",
+      "P29t38"
+    ]
+  ],
+  "arms": {
+    "host": {
+      "stats": {
+        "exact": 0,
+        "number_only": 0,
+        "last": 59,
+        "copy": 13,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 69",
+          true
+        ],
+        [
+          "14 + 45 = 59.",
+          true
+        ],
+        [
+          "23 + 46 = 79",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 69",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 79",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "The answer to the addition problem 32 + 45 is 77.",
+          true
+        ],
+        [
+          "The answer to the addition problem 21 + 36 is 57.",
+          true
+        ],
+        [
+          "The answer to the addition problem 29 + 46 is 75.",
+          true
+        ],
+        [
+          "The answer to the addition problem 24 + 33 is 57.",
+          true
+        ],
+        [
+          "The answer to the addition problem 25 + 49 is 74.",
+          true
+        ],
+        [
+          "The answer to the addition problem 37 + 49 is 86.",
+          true
+        ],
+        [
+          "The answer to the addition problem 30 + 32 is 62.",
+          true
+        ],
+        [
+          "The answer to the addition problem 28 + 36 is 64.",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "The answer to the addition problem 20 + 39 is 69.",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "The answer to the addition problem 23 + 46 is 69.",
+          true
+        ],
+        [
+          "The answer to the addition problem 24 + 31 is 55.",
+          true
+        ],
+        [
+          "The answer to the addition problem 29 + 38 is 67.",
+          true
+        ],
+        [
+          "P32t45",
+          true
+        ],
+        [
+          "P21t36",
+          true
+        ],
+        [
+          "P29t46",
+          true
+        ],
+        [
+          "P24t33",
+          true
+        ],
+        [
+          "P25t49",
+          true
+        ],
+        [
+          "P37t49",
+          true
+        ],
+        [
+          "P30t32",
+          true
+        ],
+        [
+          "P28t36",
+          true
+        ],
+        [
+          "P18t41",
+          true
+        ],
+        [
+          "P18t46",
+          true
+        ],
+        [
+          "P35t39.",
+          true
+        ],
+        [
+          "P20t39.",
+          true
+        ],
+        [
+          "P14t45",
+          true
+        ],
+        [
+          "P23t46",
+          true
+        ],
+        [
+          "P24t31",
+          true
+        ],
+        [
+          "P29t38.",
+          true
+        ]
+      ]
+    },
+    "donor": {
+      "stats": {
+        "exact": 14,
+        "number_only": 38,
+        "last": 40,
+        "copy": 16,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "32+45=77",
+          true
+        ],
+        [
+          "21+36=57",
+          true
+        ],
+        [
+          "29",
+          true
+        ],
+        [
+          "24",
+          true
+        ],
+        [
+          "25+49=74",
+          true
+        ],
+        [
+          "37+49=86",
+          true
+        ],
+        [
+          "30",
+          true
+        ],
+        [
+          "28",
+          true
+        ],
+        [
+          "18+41=59",
+          true
+        ],
+        [
+          "18+46=64",
+          true
+        ],
+        [
+          "35+39=74",
+          true
+        ],
+        [
+          "20+39=59",
+          true
+        ],
+        [
+          "14",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "24+31=55",
+          true
+        ],
+        [
+          "29+38=67",
+          true
+        ],
+        [
+          "67",
+          true
+        ],
+        [
+          "57",
+          true
+        ],
+        [
+          "75",
+          true
+        ],
+        [
+          "57",
+          true
+        ],
+        [
+          "74",
+          true
+        ],
+        [
+          "86",
+          true
+        ],
+        [
+          "42",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "61",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "74",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "55",
+          true
+        ],
+        [
+          "67",
+          true
+        ],
+        [
+          "55",
+          true
+        ],
+        [
+          "43",
+          true
+        ],
+        [
+          "63",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "54",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "46",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "20",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "67",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "P32t45",
+          true
+        ],
+        [
+          "P21t36",
+          true
+        ],
+        [
+          "P29t46",
+          true
+        ],
+        [
+          "P24t33",
+          true
+        ],
+        [
+          "P25t49",
+          true
+        ],
+        [
+          "P37t49",
+          true
+        ],
+        [
+          "P30t32",
+          true
+        ],
+        [
+          "P28t36",
+          true
+        ],
+        [
+          "P18t41",
+          true
+        ],
+        [
+          "P18t46",
+          true
+        ],
+        [
+          "P35t39",
+          true
+        ],
+        [
+          "P20t39",
+          true
+        ],
+        [
+          "P14t45",
+          true
+        ],
+        [
+          "P23t46",
+          true
+        ],
+        [
+          "P24t31",
+          true
+        ],
+        [
+          "P29t38",
+          true
+        ]
+      ]
+    },
+    "6-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 38,
+        "last": 23,
+        "copy": 16,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "62",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "48",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "37 + 49 = 76",
+          true
+        ],
+        [
+          "42",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 70",
+          true
+        ],
+        [
+          "39",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "47",
+          true
+        ],
+        [
+          "32",
+          true
+        ],
+        [
+          "21",
+          true
+        ],
+        [
+          "29",
+          true
+        ],
+        [
+          "24",
+          true
+        ],
+        [
+          "25",
+          true
+        ],
+        [
+          "37",
+          true
+        ],
+        [
+          "30",
+          true
+        ],
+        [
+          "28",
+          true
+        ],
+        [
+          "18",
+          true
+        ],
+        [
+          "18",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "20",
+          true
+        ],
+        [
+          "14",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "24",
+          true
+        ],
+        [
+          "29",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "19",
+          true
+        ],
+        [
+          "20",
+          true
+        ],
+        [
+          "46",
+          true
+        ],
+        [
+          "22",
+          true
+        ],
+        [
+          "22",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 70",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "P32t45",
+          true
+        ],
+        [
+          "P21t36",
+          true
+        ],
+        [
+          "P29t46",
+          true
+        ],
+        [
+          "P24t33",
+          true
+        ],
+        [
+          "P25t49",
+          true
+        ],
+        [
+          "P37t49",
+          true
+        ],
+        [
+          "P30t32",
+          true
+        ],
+        [
+          "P28t36",
+          true
+        ],
+        [
+          "P18t41",
+          true
+        ],
+        [
+          "P18t46",
+          true
+        ],
+        [
+          "P35t39",
+          true
+        ],
+        [
+          "P20t39",
+          true
+        ],
+        [
+          "P14t45",
+          true
+        ],
+        [
+          "P23t46",
+          true
+        ],
+        [
+          "P24t31",
+          true
+        ],
+        [
+          "P29t38",
+          true
+        ]
+      ]
+    },
+    "7-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 17,
+        "last": 46,
+        "copy": 16,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "46",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "71",
+          true
+        ],
+        [
+          "17",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "15",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "5",
+          true
+        ],
+        [
+          "15",
+          true
+        ],
+        [
+          "15",
+          true
+        ],
+        [
+          "7",
+          true
+        ],
+        [
+          "7",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "15",
+          true
+        ],
+        [
+          "7",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "17",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 57",
+          true
+        ],
+        [
+          "P32t45",
+          true
+        ],
+        [
+          "P21t36",
+          true
+        ],
+        [
+          "P29t46",
+          true
+        ],
+        [
+          "P24t33",
+          true
+        ],
+        [
+          "P25t49",
+          true
+        ],
+        [
+          "P37t49",
+          true
+        ],
+        [
+          "P30t32",
+          true
+        ],
+        [
+          "P28t36",
+          true
+        ],
+        [
+          "P18t41",
+          true
+        ],
+        [
+          "P18t46",
+          true
+        ],
+        [
+          "P35t39",
+          true
+        ],
+        [
+          "P20t39",
+          true
+        ],
+        [
+          "P14t45",
+          true
+        ],
+        [
+          "P23t46",
+          true
+        ],
+        [
+          "P24t31",
+          true
+        ],
+        [
+          "P29t38",
+          true
+        ]
+      ]
+    },
+    "9-conv": {
+      "stats": {
+        "exact": 0,
+        "number_only": 28,
+        "last": 33,
+        "copy": 12,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "123",
+          true
+        ],
+        [
+          "231",
+          true
+        ],
+        [
+          "129",
+          true
+        ],
+        [
+          "456",
+          true
+        ],
+        [
+          "125",
+          true
+        ],
+        [
+          "74",
+          true
+        ],
+        [
+          "42",
+          true
+        ],
+        [
+          "456",
+          true
+        ],
+        [
+          "18 + 41",
+          true
+        ],
+        [
+          "18 + 46",
+          true
+        ],
+        [
+          "124",
+          true
+        ],
+        [
+          "209",
+          true
+        ],
+        [
+          "14 + 45",
+          true
+        ],
+        [
+          "123",
+          true
+        ],
+        [
+          "456",
+          true
+        ],
+        [
+          "71",
+          true
+        ],
+        [
+          "28",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "20",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "20",
+          true
+        ],
+        [
+          "20",
+          true
+        ],
+        [
+          "19",
+          true
+        ],
+        [
+          "22",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "22",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57\n\n",
+          true
+        ],
+        [
+          "29 + 46 = 75\n\n",
+          true
+        ],
+        [
+          "24 + 33 = 57\n\n",
+          true
+        ],
+        [
+          "25 + 49 = 74\n\n",
+          true
+        ],
+        [
+          "37 + 49 = 86\n\n",
+          true
+        ],
+        [
+          "30 + 32 = 62\n\n",
+          true
+        ],
+        [
+          "28 + 36 = 64\n\nAnswer: 64",
+          true
+        ],
+        [
+          "18 + 41 = 59\n\n",
+          true
+        ],
+        [
+          "18 + 46 = 64\n\n",
+          true
+        ],
+        [
+          "35 + 39 = 74\n\n",
+          true
+        ],
+        [
+          "20 + 39 = 59\n\n",
+          true
+        ],
+        [
+          "14 + 45 = 59\n\n",
+          true
+        ],
+        [
+          "23 + 46 = 69\n\n",
+          true
+        ],
+        [
+          "24 + 31 = 55\n\n",
+          true
+        ],
+        [
+          "29 + 38 = 67\n\n",
+          true
+        ],
+        [
+          "P32t45",
+          true
+        ],
+        [
+          "P21",
+          true
+        ],
+        [
+          "P29t46",
+          true
+        ],
+        [
+          "P24t33",
+          true
+        ],
+        [
+          "P25t49",
+          true
+        ],
+        [
+          "P37t",
+          true
+        ],
+        [
+          "P30t",
+          true
+        ],
+        [
+          "P28t36",
+          true
+        ],
+        [
+          "P18t41",
+          true
+        ],
+        [
+          "P18t46",
+          true
+        ],
+        [
+          "P35t",
+          true
+        ],
+        [
+          "P20t39",
+          true
+        ],
+        [
+          "P14t45",
+          true
+        ],
+        [
+          "P23t46",
+          true
+        ],
+        [
+          "P24t31",
+          true
+        ],
+        [
+          "P29t38",
+          true
+        ]
+      ]
+    },
+    "restored": {
+      "stats": {
+        "exact": 14,
+        "number_only": 38,
+        "last": 40,
+        "copy": 16,
+        "truncated": 0
+      },
+      "answers": [
+        [
+          "32+45=77",
+          true
+        ],
+        [
+          "21+36=57",
+          true
+        ],
+        [
+          "29",
+          true
+        ],
+        [
+          "24",
+          true
+        ],
+        [
+          "25+49=74",
+          true
+        ],
+        [
+          "37+49=86",
+          true
+        ],
+        [
+          "30",
+          true
+        ],
+        [
+          "28",
+          true
+        ],
+        [
+          "18+41=59",
+          true
+        ],
+        [
+          "18+46=64",
+          true
+        ],
+        [
+          "35+39=74",
+          true
+        ],
+        [
+          "20+39=59",
+          true
+        ],
+        [
+          "14",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "24+31=55",
+          true
+        ],
+        [
+          "29+38=67",
+          true
+        ],
+        [
+          "67",
+          true
+        ],
+        [
+          "57",
+          true
+        ],
+        [
+          "75",
+          true
+        ],
+        [
+          "57",
+          true
+        ],
+        [
+          "74",
+          true
+        ],
+        [
+          "86",
+          true
+        ],
+        [
+          "42",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "61",
+          true
+        ],
+        [
+          "64",
+          true
+        ],
+        [
+          "74",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "59",
+          true
+        ],
+        [
+          "69",
+          true
+        ],
+        [
+          "55",
+          true
+        ],
+        [
+          "67",
+          true
+        ],
+        [
+          "55",
+          true
+        ],
+        [
+          "43",
+          true
+        ],
+        [
+          "63",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "54",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "46",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "20",
+          true
+        ],
+        [
+          "50",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "23",
+          true
+        ],
+        [
+          "45",
+          true
+        ],
+        [
+          "35",
+          true
+        ],
+        [
+          "67",
+          true
+        ],
+        [
+          "32 + 45 = 77",
+          true
+        ],
+        [
+          "21 + 36 = 57",
+          true
+        ],
+        [
+          "29 + 46 = 75",
+          true
+        ],
+        [
+          "24 + 33 = 57",
+          true
+        ],
+        [
+          "25 + 49 = 74",
+          true
+        ],
+        [
+          "37 + 49 = 86",
+          true
+        ],
+        [
+          "30 + 32 = 62",
+          true
+        ],
+        [
+          "28 + 36 = 64",
+          true
+        ],
+        [
+          "18 + 41 = 59",
+          true
+        ],
+        [
+          "18 + 46 = 64",
+          true
+        ],
+        [
+          "35 + 39 = 74",
+          true
+        ],
+        [
+          "20 + 39 = 59",
+          true
+        ],
+        [
+          "14 + 45 = 59",
+          true
+        ],
+        [
+          "23 + 46 = 69",
+          true
+        ],
+        [
+          "24 + 31 = 55",
+          true
+        ],
+        [
+          "29 + 38 = 67",
+          true
+        ],
+        [
+          "P32t45",
+          true
+        ],
+        [
+          "P21t36",
+          true
+        ],
+        [
+          "P29t46",
+          true
+        ],
+        [
+          "P24t33",
+          true
+        ],
+        [
+          "P25t49",
+          true
+        ],
+        [
+          "P37t49",
+          true
+        ],
+        [
+          "P30t32",
+          true
+        ],
+        [
+          "P28t36",
+          true
+        ],
+        [
+          "P18t41",
+          true
+        ],
+        [
+          "P18t46",
+          true
+        ],
+        [
+          "P35t39",
+          true
+        ],
+        [
+          "P20t39",
+          true
+        ],
+        [
+          "P14t45",
+          true
+        ],
+        [
+          "P23t46",
+          true
+        ],
+        [
+          "P24t31",
+          true
+        ],
+        [
+          "P29t38",
+          true
+        ]
+      ]
+    }
+  },
+  "seconds": 11.271754625020549
+}

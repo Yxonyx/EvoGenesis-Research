@@ -1,0 +1,722 @@
+{
+  "original": {
+    "base": {
+      "exact": 22,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true": {
+      "exact": 46,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_0": {
+      "exact": 9,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_1": {
+      "exact": 0,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_2": {
+      "exact": 1,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_3": {
+      "exact": 13,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_4": {
+      "exact": 8,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text": {
+      "exact": 42,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_0": {
+      "exact": 14,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_1": {
+      "exact": 0,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_2": {
+      "exact": 3,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_3": {
+      "exact": 15,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_4": {
+      "exact": 11,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    }
+  },
+  "answer": {
+    "base": {
+      "exact": 36,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true": {
+      "exact": 44,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_0": {
+      "exact": 17,
+      "equations": 6,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_1": {
+      "exact": 4,
+      "equations": 28,
+      "unfinished": 2,
+      "n": 60
+    },
+    "true_2": {
+      "exact": 8,
+      "equations": 6,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_3": {
+      "exact": 16,
+      "equations": 18,
+      "unfinished": 5,
+      "n": 60
+    },
+    "true_4": {
+      "exact": 10,
+      "equations": 12,
+      "unfinished": 1,
+      "n": 60
+    },
+    "text": {
+      "exact": 42,
+      "equations": 1,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_0": {
+      "exact": 23,
+      "equations": 3,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_1": {
+      "exact": 4,
+      "equations": 24,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_2": {
+      "exact": 14,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_3": {
+      "exact": 21,
+      "equations": 13,
+      "unfinished": 3,
+      "n": 60
+    },
+    "text_4": {
+      "exact": 20,
+      "equations": 5,
+      "unfinished": 0,
+      "n": 60
+    }
+  },
+  "digits": {
+    "base": {
+      "exact": 1,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true": {
+      "exact": 3,
+      "equations": 22,
+      "unfinished": 4,
+      "n": 60
+    },
+    "true_0": {
+      "exact": 1,
+      "equations": 0,
+      "unfinished": 1,
+      "n": 60
+    },
+    "true_1": {
+      "exact": 0,
+      "equations": 2,
+      "unfinished": 1,
+      "n": 60
+    },
+    "true_2": {
+      "exact": 0,
+      "equations": 2,
+      "unfinished": 9,
+      "n": 60
+    },
+    "true_3": {
+      "exact": 1,
+      "equations": 12,
+      "unfinished": 6,
+      "n": 60
+    },
+    "true_4": {
+      "exact": 0,
+      "equations": 1,
+      "unfinished": 8,
+      "n": 60
+    },
+    "text": {
+      "exact": 6,
+      "equations": 12,
+      "unfinished": 7,
+      "n": 60
+    },
+    "text_0": {
+      "exact": 1,
+      "equations": 0,
+      "unfinished": 1,
+      "n": 60
+    },
+    "text_1": {
+      "exact": 0,
+      "equations": 1,
+      "unfinished": 0,
+      "n": 60
+    },
+    "text_2": {
+      "exact": 0,
+      "equations": 1,
+      "unfinished": 7,
+      "n": 60
+    },
+    "text_3": {
+      "exact": 2,
+      "equations": 8,
+      "unfinished": 2,
+      "n": 60
+    },
+    "text_4": {
+      "exact": 0,
+      "equations": 0,
+      "unfinished": 4,
+      "n": 60
+    }
+  },
+  "concise": {
+    "base": {
+      "exact": 22,
+      "equations": 0,
+      "unfinished": 1,
+      "n": 60
+    },
+    "true": {
+      "exact": 38,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 60
+    },
+    "true_0": {
+      "exact": 3,
+      "equations": 7,
+      "unfinished": 9,
+      "n": 60
+    },
+    "true_1": {
+      "exact": 1,
+      "equations": 23,
+      "unfinished": 13,
+      "n": 60
+    },
+    "true_2": {
+      "exact": 4,
+      "equations": 14,
+      "unfinished": 11,
+      "n": 60
+    },
+    "true_3": {
+      "exact": 16,
+      "equations": 12,
+      "unfinished": 18,
+      "n": 60
+    },
+    "true_4": {
+      "exact": 7,
+      "equations": 17,
+      "unfinished": 17,
+      "n": 60
+    },
+    "text": {
+      "exact": 29,
+      "equations": 5,
+      "unfinished": 4,
+      "n": 60
+    },
+    "text_0": {
+      "exact": 4,
+      "equations": 4,
+      "unfinished": 9,
+      "n": 60
+    },
+    "text_1": {
+      "exact": 0,
+      "equations": 23,
+      "unfinished": 10,
+      "n": 60
+    },
+    "text_2": {
+      "exact": 8,
+      "equations": 9,
+      "unfinished": 9,
+      "n": 60
+    },
+    "text_3": {
+      "exact": 21,
+      "equations": 7,
+      "unfinished": 18,
+      "n": 60
+    },
+    "text_4": {
+      "exact": 9,
+      "equations": 14,
+      "unfinished": 14,
+      "n": 60
+    }
+  },
+  "new": {
+    "base": {
+      "exact": 59,
+      "equations": 0,
+      "unfinished": 1,
+      "n": 180
+    },
+    "true": {
+      "exact": 85,
+      "equations": 22,
+      "unfinished": 4,
+      "n": 180
+    },
+    "true_0": {
+      "exact": 21,
+      "equations": 13,
+      "unfinished": 10,
+      "n": 180
+    },
+    "true_1": {
+      "exact": 5,
+      "equations": 53,
+      "unfinished": 16,
+      "n": 180
+    },
+    "true_2": {
+      "exact": 12,
+      "equations": 22,
+      "unfinished": 20,
+      "n": 180
+    },
+    "true_3": {
+      "exact": 33,
+      "equations": 42,
+      "unfinished": 29,
+      "n": 180
+    },
+    "true_4": {
+      "exact": 17,
+      "equations": 30,
+      "unfinished": 26,
+      "n": 180
+    },
+    "text": {
+      "exact": 77,
+      "equations": 18,
+      "unfinished": 11,
+      "n": 180
+    },
+    "text_0": {
+      "exact": 28,
+      "equations": 7,
+      "unfinished": 10,
+      "n": 180
+    },
+    "text_1": {
+      "exact": 4,
+      "equations": 48,
+      "unfinished": 10,
+      "n": 180
+    },
+    "text_2": {
+      "exact": 22,
+      "equations": 10,
+      "unfinished": 16,
+      "n": 180
+    },
+    "text_3": {
+      "exact": 44,
+      "equations": 28,
+      "unfinished": 23,
+      "n": 180
+    },
+    "text_4": {
+      "exact": 29,
+      "equations": 19,
+      "unfinished": 18,
+      "n": 180
+    }
+  },
+  "max": {
+    "base": {
+      "exact": 15,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_0": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_1": {
+      "exact": 9,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_2": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_3": {
+      "exact": 19,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_4": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_0": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_1": {
+      "exact": 9,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_2": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_3": {
+      "exact": 19,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_4": {
+      "exact": 11,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    }
+  },
+  "parity": {
+    "base": {
+      "exact": 13,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_0": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_1": {
+      "exact": 0,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_2": {
+      "exact": 14,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_3": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_4": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_0": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_1": {
+      "exact": 0,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_2": {
+      "exact": 12,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_3": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_4": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    }
+  },
+  "copy": {
+    "base": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_0": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_1": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_2": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_3": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_4": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_0": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_1": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_2": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_3": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_4": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    }
+  },
+  "extract": {
+    "base": {
+      "exact": 19,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_0": {
+      "exact": 19,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_1": {
+      "exact": 17,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_2": {
+      "exact": 17,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_3": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "true_4": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_0": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_1": {
+      "exact": 14,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_2": {
+      "exact": 19,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_3": {
+      "exact": 20,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    },
+    "text_4": {
+      "exact": 10,
+      "equations": 0,
+      "unfinished": 0,
+      "n": 20
+    }
+  }
+}

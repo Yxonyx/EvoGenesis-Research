@@ -1,0 +1,25 @@
+host 1.3592498665354409 24
+donor 1.4864579545000816 46
+skip 1.3232259071389716 15
+transplant 1.3203634846996204 15
+shuffled-41 1.319889658296091 20
+shuffled-42 1.322125394889568 15
+shuffled-43 1.3253209524571077 15
+       77.41 real        29.10 user        10.09 sys
+          1722679296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              113993  page reclaims
+                 153  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  23  voluntary context switches
+              256326  involuntary context switches
+        175952067406  instructions retired
+        103294472417  cycles elapsed
+          2846017648  peak memory footprint

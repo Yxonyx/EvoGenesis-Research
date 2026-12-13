@@ -1,0 +1,483 @@
+{
+  "parents": [
+    [
+      "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "a10cc1512eabd3dde888204e902eca88bddb4951"
+    ],
+    [
+      "LiquidAI/LFM2.5-350M",
+      "9921cd4d82c0e3986887aa4b376f9446729ef8a3"
+    ]
+  ],
+  "macos": "27.2.1",
+  "versions": {
+    "numpy": "2.5.5",
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.3.dev26+g0c4c99192",
+    "huggingface-hub": "2.4.0",
+    "transformers": "5.22.2"
+  },
+  "arms": {
+    "host": {
+      "bpb": 1.3592498665354409,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "What is 14 plus 9? Reply with just the number.",
+          "expected": "23",
+          "answer": "14 + 9 = 23",
+          "correct": false,
+          "steps": 10,
+          "first_s": 0.015351084060966969,
+          "subsequent_s": 0.13264508405700326
+        },
+        {
+          "prompt": "What is 6 times 7? Reply with just the number.",
+          "expected": "42",
+          "answer": "6 * 7 = 42",
+          "correct": false,
+          "steps": 9,
+          "first_s": 0.01531937497202307,
+          "subsequent_s": 0.1375225839437917
+        },
+        {
+          "prompt": "Write the word river in uppercase. Output only the word.",
+          "expected": "RIVER",
+          "answer": "RIVER",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.018203292042016983,
+          "subsequent_s": 0.04883620806504041
+        },
+        {
+          "prompt": "Copy exactly this string and nothing else: K7mQ",
+          "expected": "K7mQ",
+          "answer": "K7mQ",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014848958002403378,
+          "subsequent_s": 0.062021332792937756
+        },
+        {
+          "prompt": "Mira put a pear in a blue box. What color was the box? Answer with one lowercase word.",
+          "expected": "blue",
+          "answer": "blue",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.017835666076280177,
+          "subsequent_s": 0.014519833028316498
+        },
+        {
+          "prompt": "A ticket says the train leaves at noon. When does it leave? Answer with one lowercase word.",
+          "expected": "noon",
+          "answer": "The train leaves at noon.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.014912416925653815,
+          "subsequent_s": 0.09109158278442919
+        }
+      ],
+      "correct": 3,
+      "elapsed_s": 1.316437958041206,
+      "params": 361821120
+    },
+    "donor": {
+      "bpb": 1.4864579545000816,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "What is 14 plus 9? Reply with just the number.",
+          "expected": "23",
+          "answer": "23",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.008683250052854419,
+          "subsequent_s": 0.008868625038303435
+        },
+        {
+          "prompt": "What is 6 times 7? Reply with just the number.",
+          "expected": "42",
+          "answer": "42",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.009970916085876524,
+          "subsequent_s": 0.010175958974286914
+        },
+        {
+          "prompt": "Write the word river in uppercase. Output only the word.",
+          "expected": "RIVER",
+          "answer": "R",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.009272542083635926,
+          "subsequent_s": 0.011992875020951033
+        },
+        {
+          "prompt": "Copy exactly this string and nothing else: K7mQ",
+          "expected": "K7mQ",
+          "answer": "K7mQ",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.009292708011344075,
+          "subsequent_s": 0.03508974995929748
+        },
+        {
+          "prompt": "Mira put a pear in a blue box. What color was the box? Answer with one lowercase word.",
+          "expected": "blue",
+          "answer": "blue",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.08420062495861202,
+          "subsequent_s": 0.011726375087164342
+        },
+        {
+          "prompt": "A ticket says the train leaves at noon. When does it leave? Answer with one lowercase word.",
+          "expected": "noon",
+          "answer": "monday",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.009186499984934926,
+          "subsequent_s": 0.017854042001999915
+        }
+      ],
+      "correct": 4,
+      "elapsed_s": 0.30739654193166643,
+      "params": 354483968
+    },
+    "skip": {
+      "bpb": 1.3232259071389716,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "What is 14 plus 9? Reply with just the number.",
+          "expected": "23",
+          "answer": "14",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.01724508299957961,
+          "subsequent_s": 0.031872041057795286
+        },
+        {
+          "prompt": "What is 6 times 7? Reply with just the number.",
+          "expected": "42",
+          "answer": "6",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.016251916997134686,
+          "subsequent_s": 0.015510791912674904
+        },
+        {
+          "prompt": "Write the word river in uppercase. Output only the word.",
+          "expected": "RIVER",
+          "answer": "RIVER",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.01551866705995053,
+          "subsequent_s": 0.04882745794020593
+        },
+        {
+          "prompt": "Copy exactly this string and nothing else: K7mQ",
+          "expected": "K7mQ",
+          "answer": "K7mQ",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.016471083974465728,
+          "subsequent_s": 0.06316300004255027
+        },
+        {
+          "prompt": "Mira put a pear in a blue box. What color was the box? Answer with one lowercase word.",
+          "expected": "blue",
+          "answer": "blue",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.015606833039782941,
+          "subsequent_s": 0.01433887507300824
+        },
+        {
+          "prompt": "A ticket says the train leaves at noon. When does it leave? Answer with one lowercase word.",
+          "expected": "noon",
+          "answer": "The train leaves at noon.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.014351750025525689,
+          "subsequent_s": 0.09320533194113523
+        }
+      ],
+      "correct": 3,
+      "elapsed_s": 0.4161558330524713,
+      "params": 359364480
+    },
+    "transplant": {
+      "bpb": 1.3203634846996204,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "What is 14 plus 9? Reply with just the number.",
+          "expected": "23",
+          "answer": "14",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.016473624971695244,
+          "subsequent_s": 0.03180295799393207
+        },
+        {
+          "prompt": "What is 6 times 7? Reply with just the number.",
+          "expected": "42",
+          "answer": "6",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.01779475004877895,
+          "subsequent_s": 0.017087707994505763
+        },
+        {
+          "prompt": "Write the word river in uppercase. Output only the word.",
+          "expected": "RIVER",
+          "answer": "RIVER",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.01441133301705122,
+          "subsequent_s": 0.04978454194497317
+        },
+        {
+          "prompt": "Copy exactly this string and nothing else: K7mQ",
+          "expected": "K7mQ",
+          "answer": "K7mQ",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014437624951824546,
+          "subsequent_s": 0.06320870784111321
+        },
+        {
+          "prompt": "Mira put a pear in a blue box. What color was the box? Answer with one lowercase word.",
+          "expected": "blue",
+          "answer": "blue",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.014106707996688783,
+          "subsequent_s": 0.014908250072039664
+        },
+        {
+          "prompt": "A ticket says the train leaves at noon. When does it leave? Answer with one lowercase word.",
+          "expected": "noon",
+          "answer": "The train leaves at noon.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.014436208992265165,
+          "subsequent_s": 0.09474991797469556
+        }
+      ],
+      "correct": 3,
+      "elapsed_s": 0.4264291248982772,
+      "params": 363561856
+    },
+    "shuffled-41": {
+      "bpb": 1.319889658296091,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "What is 14 plus 9? Reply with just the number.",
+          "expected": "23",
+          "answer": "14",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.015589833026751876,
+          "subsequent_s": 0.031562999822199345
+        },
+        {
+          "prompt": "What is 6 times 7? Reply with just the number.",
+          "expected": "42",
+          "answer": "6",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.014264333993196487,
+          "subsequent_s": 0.01516837498638779
+        },
+        {
+          "prompt": "Write the word river in uppercase. Output only the word.",
+          "expected": "RIVER",
+          "answer": "RIVER",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.01406441698782146,
+          "subsequent_s": 0.044684667023830116
+        },
+        {
+          "prompt": "Copy exactly this string and nothing else: K7mQ",
+          "expected": "K7mQ",
+          "answer": "K7mQ",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.016801416990347207,
+          "subsequent_s": 0.06894266791641712
+        },
+        {
+          "prompt": "Mira put a pear in a blue box. What color was the box? Answer with one lowercase word.",
+          "expected": "blue",
+          "answer": "Blue",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.013995916000567377,
+          "subsequent_s": 0.014331832993775606
+        },
+        {
+          "prompt": "A ticket says the train leaves at noon. When does it leave? Answer with one lowercase word.",
+          "expected": "noon",
+          "answer": "The train leaves at noon.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.014920916990377009,
+          "subsequent_s": 0.09618887479882687
+        }
+      ],
+      "correct": 2,
+      "elapsed_s": 0.4151473749661818,
+      "params": 363561856
+    },
+    "shuffled-42": {
+      "bpb": 1.322125394889568,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "What is 14 plus 9? Reply with just the number.",
+          "expected": "23",
+          "answer": "14",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.016041875001974404,
+          "subsequent_s": 0.032655208138749
+        },
+        {
+          "prompt": "What is 6 times 7? Reply with just the number.",
+          "expected": "42",
+          "answer": "6",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.016554374946281314,
+          "subsequent_s": 0.017452166066505015
+        },
+        {
+          "prompt": "Write the word river in uppercase. Output only the word.",
+          "expected": "RIVER",
+          "answer": "River",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.017459249938838184,
+          "subsequent_s": 0.018029000028036535
+        },
+        {
+          "prompt": "Copy exactly this string and nothing else: K7mQ",
+          "expected": "K7mQ",
+          "answer": "K7mQ",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.01737045799382031,
+          "subsequent_s": 0.06539387500379235
+        },
+        {
+          "prompt": "Mira put a pear in a blue box. What color was the box? Answer with one lowercase word.",
+          "expected": "blue",
+          "answer": "blue",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.014480083948001266,
+          "subsequent_s": 0.014864875003695488
+        },
+        {
+          "prompt": "A ticket says the train leaves at noon. When does it leave? Answer with one lowercase word.",
+          "expected": "noon",
+          "answer": "The train leaves at noon.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.020498249912634492,
+          "subsequent_s": 0.09685849992092699
+        }
+      ],
+      "correct": 2,
+      "elapsed_s": 0.39727533399127424,
+      "params": 363561856
+    },
+    "shuffled-43": {
+      "bpb": 1.3253209524571077,
+      "bytes": 218,
+      "rows": [
+        {
+          "prompt": "What is 14 plus 9? Reply with just the number.",
+          "expected": "23",
+          "answer": "14",
+          "correct": false,
+          "steps": 3,
+          "first_s": 0.016088834032416344,
+          "subsequent_s": 0.03158758394420147
+        },
+        {
+          "prompt": "What is 6 times 7? Reply with just the number.",
+          "expected": "42",
+          "answer": "6",
+          "correct": false,
+          "steps": 2,
+          "first_s": 0.01733808300923556,
+          "subsequent_s": 0.016508542001247406
+        },
+        {
+          "prompt": "Write the word river in uppercase. Output only the word.",
+          "expected": "RIVER",
+          "answer": "RIVER",
+          "correct": true,
+          "steps": 4,
+          "first_s": 0.014746583998203278,
+          "subsequent_s": 0.05251816811505705
+        },
+        {
+          "prompt": "Copy exactly this string and nothing else: K7mQ",
+          "expected": "K7mQ",
+          "answer": "K7mQ",
+          "correct": true,
+          "steps": 5,
+          "first_s": 0.014367832918651402,
+          "subsequent_s": 0.06389512494206429
+        },
+        {
+          "prompt": "Mira put a pear in a blue box. What color was the box? Answer with one lowercase word.",
+          "expected": "blue",
+          "answer": "blue",
+          "correct": true,
+          "steps": 2,
+          "first_s": 0.016058375011198223,
+          "subsequent_s": 0.017753374995663762
+        },
+        {
+          "prompt": "A ticket says the train leaves at noon. When does it leave? Answer with one lowercase word.",
+          "expected": "noon",
+          "answer": "The train leaves at noon.",
+          "correct": false,
+          "steps": 7,
+          "first_s": 0.016359624918550253,
+          "subsequent_s": 0.09124358289409429
+        }
+      ],
+      "correct": 3,
+      "elapsed_s": 0.42521704197861254,
+      "params": 363561856
+    }
+  },
+  "fit": {
+    "transplant": {
+      "tokens": 90,
+      "seconds": 0.1328557499218732
+    },
+    "shuffled-41": {
+      "tokens": 90,
+      "seconds": 1.4970686250599101
+    },
+    "shuffled-42": {
+      "tokens": 90,
+      "seconds": 0.08945633401162922
+    },
+    "shuffled-43": {
+      "tokens": 90,
+      "seconds": 0.0899856670293957
+    }
+  },
+  "total_s": 6.394920291029848,
+  "mlx_peak_bytes": 1541938644
+}

@@ -1,0 +1,54 @@
+# Reproduction guide
+
+Run commands from the repository root in an activated Python 3.12 environment. Each script writes to results/ and can overwrite the corresponding recorded output. Use a fresh clone for comparisons.
+
+## Linear studies · CPU
+
+```sh
+python -m pip install numpy==2.5.5
+python -m unittest discover -s tests -v
+python experiments/ambiguity.py
+python experiments/learned_transfer.py
+python experiments/restarts.py
+python experiments/one_point.py
+```
+
+The first study uses constructed matrices. The others fit fresh linear networks locally. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
+
+## Language-model studies · Apple Silicon
+
+The original runs used an Apple M2 Max with 64 GiB and MLX. No third-party model weights are distributed. Review the [parent model terms](references.md) before downloading. The first step needs network access.
+
+```sh
+python -m pip install -r requirements.txt
+PYTHONPATH=experiments python - <<'PY'
+from pilot import PARENTS, snapshot_download
+for name, revision in PARENTS:
+    snapshot_download(name, revision=revision, allow_patterns=[
+        '*.safetensors', '*.json', '*.jinja', 'merges.txt', 'vocab.json', 'README.md', 'LICENSE*'
+    ])
+PY
+export HF_HUB_OFFLINE=1
+python experiments/pilot.py
+python experiments/holdout.py
+python experiments/localize.py
+python experiments/replicate.py
+python experiments/analyze_localize.py
+python experiments/format_probe.py
+python experiments/channel_scan.py
+python experiments/channel_test.py
+python experiments/order_probe.py
+python experiments/operations.py
+python experiments/order_summary.py
+python experiments/prefix_probe.py
+python experiments/activation_probe.py
+python experiments/space_probe.py
+python experiments/transfer_check.py
+python experiments/generalization.py
+python experiments/generalization_summary.py
+python experiments/evolve.py
+python experiments/evolve_summary.py
+python experiments/evolve_long.py
+```
+
+The summaries read earlier JSON files. The holdout name reflects the original pilot. After inspection those examples were treated as development evidence. Timing logs record local measurements with both models in one process. Do not interpret them as single-model memory requirements.

@@ -1,0 +1,230 @@
+{
+  "host": {
+    "0": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 16,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "1": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 14,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 11,
+      "gained_format": 0
+    },
+    "2": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 14,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 1,
+      "gained_format": 0
+    },
+    "3": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 15,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    }
+  },
+  "donor": {
+    "0": {
+      "exact": 0,
+      "number_only": 6,
+      "last": 10,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "1": {
+      "exact": 13,
+      "number_only": 16,
+      "last": 13,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "2": {
+      "exact": 1,
+      "number_only": 16,
+      "last": 1,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "3": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 16,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    }
+  },
+  "6-conv": {
+    "0": {
+      "exact": 0,
+      "number_only": 6,
+      "last": 8,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "1": {
+      "exact": 0,
+      "number_only": 16,
+      "last": 0,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "2": {
+      "exact": 0,
+      "number_only": 16,
+      "last": 0,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "3": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 15,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    }
+  },
+  "7-conv": {
+    "0": {
+      "exact": 0,
+      "number_only": 1,
+      "last": 15,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "1": {
+      "exact": 0,
+      "number_only": 1,
+      "last": 15,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 12,
+      "gained_format": 0
+    },
+    "2": {
+      "exact": 0,
+      "number_only": 15,
+      "last": 1,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "3": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 15,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    }
+  },
+  "9-conv": {
+    "0": {
+      "exact": 0,
+      "number_only": 3,
+      "last": 13,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "1": {
+      "exact": 0,
+      "number_only": 13,
+      "last": 0,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "2": {
+      "exact": 0,
+      "number_only": 12,
+      "last": 4,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "3": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 16,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    }
+  },
+  "restored": {
+    "0": {
+      "exact": 0,
+      "number_only": 6,
+      "last": 10,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "1": {
+      "exact": 13,
+      "number_only": 16,
+      "last": 13,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "2": {
+      "exact": 1,
+      "number_only": 16,
+      "last": 1,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    },
+    "3": {
+      "exact": 0,
+      "number_only": 0,
+      "last": 16,
+      "copy": 0,
+      "truncated": 0,
+      "lost_format": 0,
+      "gained_format": 0
+    }
+  }
+}

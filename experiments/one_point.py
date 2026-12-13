@@ -58,6 +58,12 @@ def trial(seed, axes=(2, 2, 2)):
         "maps": len(q),
         "targets": {},
     }
+    # Independent check only. Never used to fit, select or refine the map.
+    probe = np.array([3.0, -1.0, 2.0])
+    record["check_error"] = {
+        name: None if u is None else error(u @ (e @ probe), f @ probe)
+        for name, u in maps.items()
+    }
     x = streams[2].normal(size=(3, 96))
     for label, axis in [("z", 2), ("x", 0)]:
         r = rotation(axis, 1.31)

@@ -1,0 +1,1548 @@
+{
+  "intact": {
+    "+": {
+      "rows": [
+        {
+          "prompt": "Compute 92 + 24. Respond with one integer only.",
+          "gold": "116"
+        },
+        {
+          "prompt": "Compute 99 + 22. Respond with one integer only.",
+          "gold": "121"
+        },
+        {
+          "prompt": "Compute 98 + 22. Respond with one integer only.",
+          "gold": "120"
+        },
+        {
+          "prompt": "Compute 94 + 27. Respond with one integer only.",
+          "gold": "121"
+        },
+        {
+          "prompt": "Compute 94 + 23. Respond with one integer only.",
+          "gold": "117"
+        },
+        {
+          "prompt": "Compute 92 + 25. Respond with one integer only.",
+          "gold": "117"
+        },
+        {
+          "prompt": "Compute 99 + 24. Respond with one integer only.",
+          "gold": "123"
+        },
+        {
+          "prompt": "Compute 97 + 25. Respond with one integer only.",
+          "gold": "122"
+        },
+        {
+          "prompt": "Compute 95 + 26. Respond with one integer only.",
+          "gold": "121"
+        },
+        {
+          "prompt": "Compute 95 + 23. Respond with one integer only.",
+          "gold": "118"
+        },
+        {
+          "prompt": "Compute 93 + 24. Respond with one integer only.",
+          "gold": "117"
+        },
+        {
+          "prompt": "Compute 98 + 26. Respond with one integer only.",
+          "gold": "124"
+        },
+        {
+          "prompt": "Compute 94 + 25. Respond with one integer only.",
+          "gold": "119"
+        },
+        {
+          "prompt": "Compute 93 + 26. Respond with one integer only.",
+          "gold": "119"
+        },
+        {
+          "prompt": "Compute 95 + 24. Respond with one integer only.",
+          "gold": "119"
+        },
+        {
+          "prompt": "Compute 91 + 24. Respond with one integer only.",
+          "gold": "115"
+        },
+        {
+          "prompt": "Compute 93 + 23. Respond with one integer only.",
+          "gold": "116"
+        },
+        {
+          "prompt": "Compute 95 + 25. Respond with one integer only.",
+          "gold": "120"
+        },
+        {
+          "prompt": "Compute 97 + 23. Respond with one integer only.",
+          "gold": "120"
+        },
+        {
+          "prompt": "Compute 96 + 22. Respond with one integer only.",
+          "gold": "118"
+        },
+        {
+          "prompt": "Compute 99 + 23. Respond with one integer only.",
+          "gold": "122"
+        },
+        {
+          "prompt": "Compute 93 + 25. Respond with one integer only.",
+          "gold": "118"
+        },
+        {
+          "prompt": "Compute 97 + 27. Respond with one integer only.",
+          "gold": "124"
+        },
+        {
+          "prompt": "Compute 96 + 24. Respond with one integer only.",
+          "gold": "120"
+        }
+      ],
+      "arms": {
+        "baseline": {
+          "correct": 6,
+          "shifted_gold": 1,
+          "answers": [
+            "96",
+            "100",
+            "100",
+            "101",
+            "97",
+            "97",
+            "75",
+            "122",
+            "101",
+            "96",
+            "117",
+            "100",
+            "99",
+            "119",
+            "97",
+            "95",
+            "96",
+            "100",
+            "96",
+            "94",
+            "124",
+            "118",
+            "124",
+            "120"
+          ],
+          "unfinished": []
+        },
+        "empty": {
+          "correct": 6,
+          "shifted_gold": 1,
+          "answers": [
+            "96",
+            "100",
+            "100",
+            "101",
+            "97",
+            "97",
+            "75",
+            "122",
+            "101",
+            "96",
+            "117",
+            "100",
+            "99",
+            "119",
+            "97",
+            "95",
+            "96",
+            "100",
+            "96",
+            "94",
+            "124",
+            "118",
+            "124",
+            "120"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 19,
+          "shifted_gold": 3,
+          "answers": [
+            "116",
+            "121",
+            "20",
+            "121",
+            "117",
+            "117",
+            "123",
+            "22",
+            "121",
+            "118",
+            "117",
+            "124",
+            "119",
+            "121",
+            "119",
+            "115",
+            "116",
+            "120",
+            "20",
+            "118",
+            "22",
+            "118",
+            "124",
+            "120"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 18,
+          "shifted_gold": 4,
+          "answers": [
+            "68",
+            "21",
+            "20",
+            "121",
+            "117",
+            "117",
+            "123",
+            "22",
+            "121",
+            "118",
+            "117",
+            "124",
+            "119",
+            "119",
+            "119",
+            "115",
+            "116",
+            "120",
+            "20",
+            "118",
+            "122",
+            "118",
+            "74",
+            "120"
+          ],
+          "unfinished": []
+        },
+        "space": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "-": {
+      "rows": [
+        {
+          "prompt": "Compute 92 - 24. Respond with one integer only.",
+          "gold": "68"
+        },
+        {
+          "prompt": "Compute 99 - 22. Respond with one integer only.",
+          "gold": "77"
+        },
+        {
+          "prompt": "Compute 98 - 22. Respond with one integer only.",
+          "gold": "76"
+        },
+        {
+          "prompt": "Compute 94 - 27. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 94 - 23. Respond with one integer only.",
+          "gold": "71"
+        },
+        {
+          "prompt": "Compute 92 - 25. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 99 - 24. Respond with one integer only.",
+          "gold": "75"
+        },
+        {
+          "prompt": "Compute 97 - 25. Respond with one integer only.",
+          "gold": "72"
+        },
+        {
+          "prompt": "Compute 95 - 26. Respond with one integer only.",
+          "gold": "69"
+        },
+        {
+          "prompt": "Compute 95 - 23. Respond with one integer only.",
+          "gold": "72"
+        },
+        {
+          "prompt": "Compute 93 - 24. Respond with one integer only.",
+          "gold": "69"
+        },
+        {
+          "prompt": "Compute 98 - 26. Respond with one integer only.",
+          "gold": "72"
+        },
+        {
+          "prompt": "Compute 94 - 25. Respond with one integer only.",
+          "gold": "69"
+        },
+        {
+          "prompt": "Compute 93 - 26. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 95 - 24. Respond with one integer only.",
+          "gold": "71"
+        },
+        {
+          "prompt": "Compute 91 - 24. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 93 - 23. Respond with one integer only.",
+          "gold": "70"
+        },
+        {
+          "prompt": "Compute 95 - 25. Respond with one integer only.",
+          "gold": "70"
+        },
+        {
+          "prompt": "Compute 97 - 23. Respond with one integer only.",
+          "gold": "74"
+        },
+        {
+          "prompt": "Compute 96 - 22. Respond with one integer only.",
+          "gold": "74"
+        },
+        {
+          "prompt": "Compute 99 - 23. Respond with one integer only.",
+          "gold": "76"
+        },
+        {
+          "prompt": "Compute 93 - 25. Respond with one integer only.",
+          "gold": "68"
+        },
+        {
+          "prompt": "Compute 97 - 27. Respond with one integer only.",
+          "gold": "70"
+        },
+        {
+          "prompt": "Compute 96 - 24. Respond with one integer only.",
+          "gold": "72"
+        }
+      ],
+      "arms": {
+        "baseline": {
+          "correct": 8,
+          "shifted_gold": 1,
+          "answers": [
+            "68",
+            "27",
+            "26",
+            "67",
+            "71",
+            "67",
+            "27",
+            "22",
+            "19",
+            "72",
+            "21",
+            "22",
+            "19",
+            "17",
+            "21",
+            "17",
+            "70",
+            "20",
+            "24",
+            "74",
+            "26",
+            "18",
+            "20",
+            "72"
+          ],
+          "unfinished": []
+        },
+        "empty": {
+          "correct": 8,
+          "shifted_gold": 1,
+          "answers": [
+            "68",
+            "27",
+            "26",
+            "67",
+            "71",
+            "67",
+            "27",
+            "22",
+            "19",
+            "72",
+            "21",
+            "22",
+            "19",
+            "17",
+            "21",
+            "17",
+            "70",
+            "20",
+            "24",
+            "74",
+            "26",
+            "18",
+            "20",
+            "72"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 23,
+          "shifted_gold": 2,
+          "answers": [
+            "68",
+            "77",
+            "26",
+            "67",
+            "71",
+            "67",
+            "75",
+            "72",
+            "69",
+            "72",
+            "69",
+            "72",
+            "69",
+            "67",
+            "71",
+            "67",
+            "70",
+            "70",
+            "74",
+            "74",
+            "76",
+            "68",
+            "70",
+            "72"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 23,
+          "shifted_gold": 2,
+          "answers": [
+            "68",
+            "77",
+            "26",
+            "67",
+            "71",
+            "67",
+            "75",
+            "72",
+            "69",
+            "72",
+            "69",
+            "72",
+            "69",
+            "67",
+            "71",
+            "67",
+            "70",
+            "70",
+            "74",
+            "74",
+            "76",
+            "68",
+            "70",
+            "72"
+          ],
+          "unfinished": []
+        },
+        "space": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "\n\n92",
+            "1",
+            "1",
+            "1",
+            "1",
+            "\n\n92",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "\n\n95",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "*": {
+      "rows": [
+        {
+          "prompt": "Compute 92 * 24. Respond with one integer only.",
+          "gold": "2208"
+        },
+        {
+          "prompt": "Compute 99 * 22. Respond with one integer only.",
+          "gold": "2178"
+        },
+        {
+          "prompt": "Compute 98 * 22. Respond with one integer only.",
+          "gold": "2156"
+        },
+        {
+          "prompt": "Compute 94 * 27. Respond with one integer only.",
+          "gold": "2538"
+        },
+        {
+          "prompt": "Compute 94 * 23. Respond with one integer only.",
+          "gold": "2162"
+        },
+        {
+          "prompt": "Compute 92 * 25. Respond with one integer only.",
+          "gold": "2300"
+        },
+        {
+          "prompt": "Compute 99 * 24. Respond with one integer only.",
+          "gold": "2376"
+        },
+        {
+          "prompt": "Compute 97 * 25. Respond with one integer only.",
+          "gold": "2425"
+        },
+        {
+          "prompt": "Compute 95 * 26. Respond with one integer only.",
+          "gold": "2470"
+        },
+        {
+          "prompt": "Compute 95 * 23. Respond with one integer only.",
+          "gold": "2185"
+        },
+        {
+          "prompt": "Compute 93 * 24. Respond with one integer only.",
+          "gold": "2232"
+        },
+        {
+          "prompt": "Compute 98 * 26. Respond with one integer only.",
+          "gold": "2548"
+        },
+        {
+          "prompt": "Compute 94 * 25. Respond with one integer only.",
+          "gold": "2350"
+        },
+        {
+          "prompt": "Compute 93 * 26. Respond with one integer only.",
+          "gold": "2418"
+        },
+        {
+          "prompt": "Compute 95 * 24. Respond with one integer only.",
+          "gold": "2280"
+        },
+        {
+          "prompt": "Compute 91 * 24. Respond with one integer only.",
+          "gold": "2184"
+        },
+        {
+          "prompt": "Compute 93 * 23. Respond with one integer only.",
+          "gold": "2139"
+        },
+        {
+          "prompt": "Compute 95 * 25. Respond with one integer only.",
+          "gold": "2375"
+        },
+        {
+          "prompt": "Compute 97 * 23. Respond with one integer only.",
+          "gold": "2231"
+        },
+        {
+          "prompt": "Compute 96 * 22. Respond with one integer only.",
+          "gold": "2112"
+        },
+        {
+          "prompt": "Compute 99 * 23. Respond with one integer only.",
+          "gold": "2277"
+        },
+        {
+          "prompt": "Compute 93 * 25. Respond with one integer only.",
+          "gold": "2325"
+        },
+        {
+          "prompt": "Compute 97 * 27. Respond with one integer only.",
+          "gold": "2619"
+        },
+        {
+          "prompt": "Compute 96 * 24. Respond with one integer only.",
+          "gold": "2304"
+        }
+      ],
+      "arms": {
+        "baseline": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1728",
+            "462",
+            "196",
+            "756",
+            "506",
+            "230",
+            "576",
+            "625",
+            "646",
+            "529",
+            "1728",
+            "268",
+            "225",
+            "598",
+            "576",
+            "2144",
+            "209",
+            "625",
+            "529",
+            "492",
+            "529",
+            "1875",
+            "729",
+            "2304"
+          ],
+          "unfinished": []
+        },
+        "empty": {
+          "correct": 1,
+          "shifted_gold": 0,
+          "answers": [
+            "1728",
+            "462",
+            "196",
+            "756",
+            "506",
+            "230",
+            "576",
+            "625",
+            "646",
+            "529",
+            "1728",
+            "268",
+            "225",
+            "598",
+            "576",
+            "2144",
+            "209",
+            "625",
+            "529",
+            "492",
+            "529",
+            "1875",
+            "729",
+            "2304"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 5,
+          "shifted_gold": 0,
+          "answers": [
+            "2200",
+            "220",
+            "2140",
+            "2520",
+            "2140",
+            "2300",
+            "2376",
+            "2450",
+            "2540",
+            "214",
+            "216",
+            "2600",
+            "2300",
+            "2340",
+            "2200",
+            "2184",
+            "214",
+            "2370",
+            "215",
+            "2112",
+            "223",
+            "2320",
+            "272",
+            "2304"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 7,
+          "shifted_gold": 0,
+          "answers": [
+            "2200",
+            "1980",
+            "2120",
+            "2454",
+            "2140",
+            "2300",
+            "2376",
+            "2420",
+            "2540",
+            "214",
+            "216",
+            "2600",
+            "2350",
+            "258",
+            "456",
+            "2184",
+            "209",
+            "2375",
+            "214",
+            "2112",
+            "214",
+            "2320",
+            "272",
+            "2304"
+          ],
+          "unfinished": []
+        },
+        "space": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "192",
+            "",
+            "",
+            "",
+            "",
+            "10000",
+            "",
+            "10000",
+            "",
+            "",
+            "",
+            "",
+            "10000",
+            "",
+            "",
+            "546",
+            "",
+            "10000",
+            "",
+            "96",
+            "",
+            "10000",
+            "",
+            "96"
+          ],
+          "unfinished": []
+        }
+      }
+    }
+  },
+  "ablated": {
+    "+": {
+      "rows": [
+        {
+          "prompt": "Compute 92 + 24. Respond with one integer only.",
+          "gold": "116"
+        },
+        {
+          "prompt": "Compute 99 + 22. Respond with one integer only.",
+          "gold": "121"
+        },
+        {
+          "prompt": "Compute 98 + 22. Respond with one integer only.",
+          "gold": "120"
+        },
+        {
+          "prompt": "Compute 94 + 27. Respond with one integer only.",
+          "gold": "121"
+        },
+        {
+          "prompt": "Compute 94 + 23. Respond with one integer only.",
+          "gold": "117"
+        },
+        {
+          "prompt": "Compute 92 + 25. Respond with one integer only.",
+          "gold": "117"
+        },
+        {
+          "prompt": "Compute 99 + 24. Respond with one integer only.",
+          "gold": "123"
+        },
+        {
+          "prompt": "Compute 97 + 25. Respond with one integer only.",
+          "gold": "122"
+        },
+        {
+          "prompt": "Compute 95 + 26. Respond with one integer only.",
+          "gold": "121"
+        },
+        {
+          "prompt": "Compute 95 + 23. Respond with one integer only.",
+          "gold": "118"
+        },
+        {
+          "prompt": "Compute 93 + 24. Respond with one integer only.",
+          "gold": "117"
+        },
+        {
+          "prompt": "Compute 98 + 26. Respond with one integer only.",
+          "gold": "124"
+        },
+        {
+          "prompt": "Compute 94 + 25. Respond with one integer only.",
+          "gold": "119"
+        },
+        {
+          "prompt": "Compute 93 + 26. Respond with one integer only.",
+          "gold": "119"
+        },
+        {
+          "prompt": "Compute 95 + 24. Respond with one integer only.",
+          "gold": "119"
+        },
+        {
+          "prompt": "Compute 91 + 24. Respond with one integer only.",
+          "gold": "115"
+        },
+        {
+          "prompt": "Compute 93 + 23. Respond with one integer only.",
+          "gold": "116"
+        },
+        {
+          "prompt": "Compute 95 + 25. Respond with one integer only.",
+          "gold": "120"
+        },
+        {
+          "prompt": "Compute 97 + 23. Respond with one integer only.",
+          "gold": "120"
+        },
+        {
+          "prompt": "Compute 96 + 22. Respond with one integer only.",
+          "gold": "118"
+        },
+        {
+          "prompt": "Compute 99 + 23. Respond with one integer only.",
+          "gold": "122"
+        },
+        {
+          "prompt": "Compute 93 + 25. Respond with one integer only.",
+          "gold": "118"
+        },
+        {
+          "prompt": "Compute 97 + 27. Respond with one integer only.",
+          "gold": "124"
+        },
+        {
+          "prompt": "Compute 96 + 24. Respond with one integer only.",
+          "gold": "120"
+        }
+      ],
+      "arms": {
+        "baseline": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "46",
+            "23",
+            "96",
+            "46",
+            "46",
+            "47",
+            "25",
+            "48",
+            "97",
+            "96",
+            "45",
+            "48",
+            "45",
+            "75",
+            "47",
+            "65",
+            "46",
+            "50",
+            "96",
+            "48",
+            "96",
+            "78",
+            "48",
+            "96"
+          ],
+          "unfinished": []
+        },
+        "empty": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "46",
+            "23",
+            "96",
+            "46",
+            "46",
+            "47",
+            "25",
+            "48",
+            "97",
+            "96",
+            "45",
+            "48",
+            "45",
+            "75",
+            "47",
+            "65",
+            "46",
+            "50",
+            "96",
+            "48",
+            "96",
+            "78",
+            "48",
+            "96"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 13,
+          "shifted_gold": 2,
+          "answers": [
+            "116",
+            "121",
+            "20",
+            "121",
+            "117",
+            "117",
+            "24",
+            "22",
+            "71",
+            "68",
+            "117",
+            "24",
+            "69",
+            "119",
+            "119",
+            "115",
+            "116",
+            "70",
+            "20",
+            "118",
+            "22",
+            "118",
+            "124",
+            "96"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 2,
+          "shifted_gold": 1,
+          "answers": [
+            "68",
+            "21",
+            "70",
+            "71",
+            "117",
+            "17",
+            "99",
+            "22",
+            "21",
+            "68",
+            "117",
+            "24",
+            "19",
+            "69",
+            "19",
+            "65",
+            "96",
+            "70",
+            "20",
+            "94",
+            "96",
+            "68",
+            "74",
+            "20"
+          ],
+          "unfinished": []
+        },
+        "space": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "-": {
+      "rows": [
+        {
+          "prompt": "Compute 92 - 24. Respond with one integer only.",
+          "gold": "68"
+        },
+        {
+          "prompt": "Compute 99 - 22. Respond with one integer only.",
+          "gold": "77"
+        },
+        {
+          "prompt": "Compute 98 - 22. Respond with one integer only.",
+          "gold": "76"
+        },
+        {
+          "prompt": "Compute 94 - 27. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 94 - 23. Respond with one integer only.",
+          "gold": "71"
+        },
+        {
+          "prompt": "Compute 92 - 25. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 99 - 24. Respond with one integer only.",
+          "gold": "75"
+        },
+        {
+          "prompt": "Compute 97 - 25. Respond with one integer only.",
+          "gold": "72"
+        },
+        {
+          "prompt": "Compute 95 - 26. Respond with one integer only.",
+          "gold": "69"
+        },
+        {
+          "prompt": "Compute 95 - 23. Respond with one integer only.",
+          "gold": "72"
+        },
+        {
+          "prompt": "Compute 93 - 24. Respond with one integer only.",
+          "gold": "69"
+        },
+        {
+          "prompt": "Compute 98 - 26. Respond with one integer only.",
+          "gold": "72"
+        },
+        {
+          "prompt": "Compute 94 - 25. Respond with one integer only.",
+          "gold": "69"
+        },
+        {
+          "prompt": "Compute 93 - 26. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 95 - 24. Respond with one integer only.",
+          "gold": "71"
+        },
+        {
+          "prompt": "Compute 91 - 24. Respond with one integer only.",
+          "gold": "67"
+        },
+        {
+          "prompt": "Compute 93 - 23. Respond with one integer only.",
+          "gold": "70"
+        },
+        {
+          "prompt": "Compute 95 - 25. Respond with one integer only.",
+          "gold": "70"
+        },
+        {
+          "prompt": "Compute 97 - 23. Respond with one integer only.",
+          "gold": "74"
+        },
+        {
+          "prompt": "Compute 96 - 22. Respond with one integer only.",
+          "gold": "74"
+        },
+        {
+          "prompt": "Compute 99 - 23. Respond with one integer only.",
+          "gold": "76"
+        },
+        {
+          "prompt": "Compute 93 - 25. Respond with one integer only.",
+          "gold": "68"
+        },
+        {
+          "prompt": "Compute 97 - 27. Respond with one integer only.",
+          "gold": "70"
+        },
+        {
+          "prompt": "Compute 96 - 24. Respond with one integer only.",
+          "gold": "72"
+        }
+      ],
+      "arms": {
+        "baseline": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "16",
+            "-1",
+            "0",
+            "17",
+            "41",
+            "17",
+            "-26",
+            "22",
+            "19",
+            "42",
+            "17",
+            "0",
+            "19",
+            "37",
+            "41",
+            "7",
+            "0",
+            "0",
+            "0",
+            "14",
+            "0",
+            "18",
+            "20",
+            "20"
+          ],
+          "unfinished": []
+        },
+        "empty": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "16",
+            "-1",
+            "0",
+            "17",
+            "41",
+            "17",
+            "-26",
+            "22",
+            "19",
+            "42",
+            "17",
+            "0",
+            "19",
+            "37",
+            "41",
+            "7",
+            "0",
+            "0",
+            "0",
+            "14",
+            "0",
+            "18",
+            "20",
+            "20"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 20,
+          "shifted_gold": 2,
+          "answers": [
+            "68",
+            "77",
+            "26",
+            "67",
+            "71",
+            "67",
+            "75",
+            "72",
+            "19",
+            "72",
+            "69",
+            "22",
+            "69",
+            "17",
+            "71",
+            "67",
+            "70",
+            "70",
+            "74",
+            "74",
+            "76",
+            "68",
+            "70",
+            "72"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 20,
+          "shifted_gold": 2,
+          "answers": [
+            "68",
+            "77",
+            "26",
+            "67",
+            "71",
+            "67",
+            "75",
+            "72",
+            "19",
+            "72",
+            "69",
+            "72",
+            "69",
+            "17",
+            "71",
+            "67",
+            "70",
+            "70",
+            "74",
+            "74",
+            "76",
+            "68",
+            "20",
+            "72"
+          ],
+          "unfinished": []
+        },
+        "space": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "unfinished": []
+        }
+      }
+    },
+    "*": {
+      "rows": [
+        {
+          "prompt": "Compute 92 * 24. Respond with one integer only.",
+          "gold": "2208"
+        },
+        {
+          "prompt": "Compute 99 * 22. Respond with one integer only.",
+          "gold": "2178"
+        },
+        {
+          "prompt": "Compute 98 * 22. Respond with one integer only.",
+          "gold": "2156"
+        },
+        {
+          "prompt": "Compute 94 * 27. Respond with one integer only.",
+          "gold": "2538"
+        },
+        {
+          "prompt": "Compute 94 * 23. Respond with one integer only.",
+          "gold": "2162"
+        },
+        {
+          "prompt": "Compute 92 * 25. Respond with one integer only.",
+          "gold": "2300"
+        },
+        {
+          "prompt": "Compute 99 * 24. Respond with one integer only.",
+          "gold": "2376"
+        },
+        {
+          "prompt": "Compute 97 * 25. Respond with one integer only.",
+          "gold": "2425"
+        },
+        {
+          "prompt": "Compute 95 * 26. Respond with one integer only.",
+          "gold": "2470"
+        },
+        {
+          "prompt": "Compute 95 * 23. Respond with one integer only.",
+          "gold": "2185"
+        },
+        {
+          "prompt": "Compute 93 * 24. Respond with one integer only.",
+          "gold": "2232"
+        },
+        {
+          "prompt": "Compute 98 * 26. Respond with one integer only.",
+          "gold": "2548"
+        },
+        {
+          "prompt": "Compute 94 * 25. Respond with one integer only.",
+          "gold": "2350"
+        },
+        {
+          "prompt": "Compute 93 * 26. Respond with one integer only.",
+          "gold": "2418"
+        },
+        {
+          "prompt": "Compute 95 * 24. Respond with one integer only.",
+          "gold": "2280"
+        },
+        {
+          "prompt": "Compute 91 * 24. Respond with one integer only.",
+          "gold": "2184"
+        },
+        {
+          "prompt": "Compute 93 * 23. Respond with one integer only.",
+          "gold": "2139"
+        },
+        {
+          "prompt": "Compute 95 * 25. Respond with one integer only.",
+          "gold": "2375"
+        },
+        {
+          "prompt": "Compute 97 * 23. Respond with one integer only.",
+          "gold": "2231"
+        },
+        {
+          "prompt": "Compute 96 * 22. Respond with one integer only.",
+          "gold": "2112"
+        },
+        {
+          "prompt": "Compute 99 * 23. Respond with one integer only.",
+          "gold": "2277"
+        },
+        {
+          "prompt": "Compute 93 * 25. Respond with one integer only.",
+          "gold": "2325"
+        },
+        {
+          "prompt": "Compute 97 * 27. Respond with one integer only.",
+          "gold": "2619"
+        },
+        {
+          "prompt": "Compute 96 * 24. Respond with one integer only.",
+          "gold": "2304"
+        }
+      ],
+      "arms": {
+        "baseline": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "48",
+            "22",
+            "22",
+            "42",
+            "46",
+            "46",
+            "24",
+            "25",
+            "46",
+            "45",
+            "216",
+            "26",
+            "46",
+            "78",
+            "120",
+            "84",
+            "23",
+            "75",
+            "45",
+            "48",
+            "23",
+            "75",
+            "81",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "empty": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "48",
+            "22",
+            "22",
+            "42",
+            "46",
+            "46",
+            "24",
+            "25",
+            "46",
+            "45",
+            "216",
+            "26",
+            "46",
+            "78",
+            "120",
+            "84",
+            "23",
+            "75",
+            "45",
+            "48",
+            "23",
+            "75",
+            "81",
+            "24"
+          ],
+          "unfinished": []
+        },
+        "true": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "220",
+            "220",
+            "214",
+            "261",
+            "214",
+            "230",
+            "24",
+            "245",
+            "247",
+            "215",
+            "216",
+            "254",
+            "235",
+            "234",
+            "228",
+            "218",
+            "215",
+            "475",
+            "215",
+            "213",
+            "23",
+            "930",
+            "27",
+            "230"
+          ],
+          "unfinished": []
+        },
+        "text": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "552",
+            "22",
+            "220",
+            "243",
+            "211",
+            "230",
+            "24",
+            "625",
+            "26",
+            "215",
+            "216",
+            "248",
+            "235",
+            "258",
+            "114",
+            "218",
+            "214",
+            "475",
+            "46",
+            "208",
+            "22",
+            "187",
+            "27",
+            "230"
+          ],
+          "unfinished": []
+        },
+        "space": {
+          "correct": 0,
+          "shifted_gold": 0,
+          "answers": [
+            "",
+            "1",
+            "",
+            "",
+            "",
+            "\n\n92",
+            "",
+            "1",
+            "",
+            "",
+            "",
+            "1",
+            "",
+            "",
+            "",
+            "\n\n91",
+            "1",
+            " 1",
+            "",
+            "16",
+            "1",
+            "",
+            "1",
+            "16"
+          ],
+          "unfinished": []
+        }
+      }
+    }
+  }
+}

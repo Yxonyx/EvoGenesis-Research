@@ -39,6 +39,12 @@
           },
           "unanchored_residual": 0.7171445061558271
         }
+      },
+      "check_error": {
+        "anchor": 2.405918600153767e-09,
+        "axis": null,
+        "mismatch": 1.3085984977726075,
+        "no_references": null
       }
     },
     {
@@ -80,6 +86,12 @@
           },
           "unanchored_residual": 0.8533422767965126
         }
+      },
+      "check_error": {
+        "anchor": 1.3113637595991722e-09,
+        "axis": null,
+        "mismatch": 1.2614261871006733,
+        "no_references": null
       }
     },
     {
@@ -121,6 +133,12 @@
           },
           "unanchored_residual": 0.8549676394114323
         }
+      },
+      "check_error": {
+        "anchor": 1.4942816064146949e-09,
+        "axis": null,
+        "mismatch": 1.0286370862615501,
+        "no_references": null
       }
     },
     {
@@ -162,6 +180,12 @@
           },
           "unanchored_residual": 0.8273583079195408
         }
+      },
+      "check_error": {
+        "anchor": 8.856403415597606e-10,
+        "axis": null,
+        "mismatch": 1.242931159045199,
+        "no_references": null
       }
     },
     {
@@ -203,6 +227,12 @@
           },
           "unanchored_residual": 0.8474592757921434
         }
+      },
+      "check_error": {
+        "anchor": 1.1328438030625475e-09,
+        "axis": null,
+        "mismatch": 1.1713559791522645,
+        "no_references": null
       }
     },
     {
@@ -244,6 +274,12 @@
           },
           "unanchored_residual": 0.8132849511354426
         }
+      },
+      "check_error": {
+        "anchor": 1.9304195518129937e-09,
+        "axis": null,
+        "mismatch": 1.0907880749871148,
+        "no_references": null
       }
     },
     {
@@ -285,6 +321,12 @@
           },
           "unanchored_residual": 0.8837571006848889
         }
+      },
+      "check_error": {
+        "anchor": 1.6532435038244624e-09,
+        "axis": null,
+        "mismatch": 0.8251307156070494,
+        "no_references": null
       }
     },
     {
@@ -326,6 +368,12 @@
           },
           "unanchored_residual": 0.7771688336486936
         }
+      },
+      "check_error": {
+        "anchor": 4.216159908986932e-09,
+        "axis": null,
+        "mismatch": 1.4447842042009642,
+        "no_references": null
       }
     },
     {
@@ -367,6 +415,12 @@
           },
           "unanchored_residual": 0.9674026760128445
         }
+      },
+      "check_error": {
+        "anchor": 2.0552800105807286e-09,
+        "axis": null,
+        "mismatch": 1.2187943310677165,
+        "no_references": null
       }
     },
     {
@@ -408,6 +462,12 @@
           },
           "unanchored_residual": 0.886016855852105
         }
+      },
+      "check_error": {
+        "anchor": 2.2166573710640977e-09,
+        "axis": null,
+        "mismatch": 1.2645420119833732,
+        "no_references": null
       }
     },
     {
@@ -449,6 +509,12 @@
           },
           "unanchored_residual": 0.7853754898721851
         }
+      },
+      "check_error": {
+        "anchor": 1.8106430197306182e-09,
+        "axis": null,
+        "mismatch": 1.080187923698911,
+        "no_references": null
       }
     },
     {
@@ -490,6 +556,12 @@
           },
           "unanchored_residual": 0.811353506251626
         }
+      },
+      "check_error": {
+        "anchor": 2.2662205705672403e-09,
+        "axis": null,
+        "mismatch": 1.2638006082293094,
+        "no_references": null
       }
     },
     {
@@ -531,6 +603,12 @@
           },
           "unanchored_residual": 0.8807523496374002
         }
+      },
+      "check_error": {
+        "anchor": 1.5132689453356782e-09,
+        "axis": null,
+        "mismatch": 1.0412071006709847,
+        "no_references": null
       }
     },
     {
@@ -572,6 +650,12 @@
           },
           "unanchored_residual": 0.9292361505806868
         }
+      },
+      "check_error": {
+        "anchor": 4.322010923293487e-09,
+        "axis": null,
+        "mismatch": 1.5129345351630592,
+        "no_references": null
       }
     },
     {
@@ -613,6 +697,12 @@
           },
           "unanchored_residual": 0.8404909165372243
         }
+      },
+      "check_error": {
+        "anchor": 1.180838447536541e-09,
+        "axis": null,
+        "mismatch": 0.9103480108072883,
+        "no_references": null
       }
     },
     {
@@ -654,6 +744,12 @@
           },
           "unanchored_residual": 0.8636837219213129
         }
+      },
+      "check_error": {
+        "anchor": 3.0266166247960927e-09,
+        "axis": null,
+        "mismatch": 1.6146485798045782,
+        "no_references": null
       }
     },
     {
@@ -695,6 +791,12 @@
           },
           "unanchored_residual": 0.8686537147892556
         }
+      },
+      "check_error": {
+        "anchor": 3.2716674091603794e-09,
+        "axis": null,
+        "mismatch": 1.057662365419252,
+        "no_references": null
       }
     },
     {
@@ -736,6 +838,12 @@
           },
           "unanchored_residual": 0.7934085218157323
         }
+      },
+      "check_error": {
+        "anchor": 2.748333916475014e-09,
+        "axis": null,
+        "mismatch": 0.779923613274599,
+        "no_references": null
       }
     },
     {
@@ -777,6 +885,12 @@
           },
           "unanchored_residual": 0.8123261816412758
         }
+      },
+      "check_error": {
+        "anchor": 1.2240651581027097e-09,
+        "axis": null,
+        "mismatch": 1.326303097406997,
+        "no_references": null
       }
     },
     {
@@ -818,6 +932,12 @@
           },
           "unanchored_residual": 0.7866104824238018
         }
+      },
+      "check_error": {
+        "anchor": 1.8596926747607432e-09,
+        "axis": null,
+        "mismatch": 1.2454506489812658,
+        "no_references": null
       }
     }
   ],
@@ -861,6 +981,12 @@
           },
           "unanchored_residual": 0.9003396036491216
         }
+      },
+      "check_error": {
+        "anchor": 2.14611446937395e-09,
+        "axis": null,
+        "mismatch": 1.086472720210658,
+        "no_references": null
       }
     },
     {
@@ -902,6 +1028,12 @@
           },
           "unanchored_residual": 0.8425610493763458
         }
+      },
+      "check_error": {
+        "anchor": 2.0150102639107366e-09,
+        "axis": null,
+        "mismatch": 0.8842231699988564,
+        "no_references": null
       }
     },
     {
@@ -943,6 +1075,12 @@
           },
           "unanchored_residual": 0.8370960503367506
         }
+      },
+      "check_error": {
+        "anchor": 2.5966670248672617e-09,
+        "axis": null,
+        "mismatch": 1.289250920779623,
+        "no_references": null
       }
     },
     {
@@ -984,6 +1122,12 @@
           },
           "unanchored_residual": 0.8432317579663589
         }
+      },
+      "check_error": {
+        "anchor": 3.738475992701727e-09,
+        "axis": null,
+        "mismatch": 1.1951446271505408,
+        "no_references": null
       }
     },
     {
@@ -1025,6 +1169,12 @@
           },
           "unanchored_residual": 0.7973345968259451
         }
+      },
+      "check_error": {
+        "anchor": 2.8289609213943346e-09,
+        "axis": null,
+        "mismatch": 1.1839989647646643,
+        "no_references": null
       }
     },
     {
@@ -1066,6 +1216,12 @@
           },
           "unanchored_residual": 0.5971317216366148
         }
+      },
+      "check_error": {
+        "anchor": 2.6522813804671467e-09,
+        "axis": null,
+        "mismatch": 1.2663555610434603,
+        "no_references": null
       }
     },
     {
@@ -1107,6 +1263,12 @@
           },
           "unanchored_residual": 0.8159957192456397
         }
+      },
+      "check_error": {
+        "anchor": 2.025148179036291e-09,
+        "axis": null,
+        "mismatch": 1.0363441947160268,
+        "no_references": null
       }
     },
     {
@@ -1148,6 +1310,12 @@
           },
           "unanchored_residual": 0.7542751492433433
         }
+      },
+      "check_error": {
+        "anchor": 3.980899429835209e-09,
+        "axis": null,
+        "mismatch": 1.2855948221273885,
+        "no_references": null
       }
     },
     {
@@ -1189,6 +1357,12 @@
           },
           "unanchored_residual": 0.8646956565037159
         }
+      },
+      "check_error": {
+        "anchor": 1.0974745854273724e-09,
+        "axis": null,
+        "mismatch": 0.8918853881386836,
+        "no_references": null
       }
     },
     {
@@ -1230,6 +1404,12 @@
           },
           "unanchored_residual": 0.803088419003266
         }
+      },
+      "check_error": {
+        "anchor": 3.145010250534278e-09,
+        "axis": null,
+        "mismatch": 1.238275811417786,
+        "no_references": null
       }
     },
     {
@@ -1271,6 +1451,12 @@
           },
           "unanchored_residual": 0.8383522408275763
         }
+      },
+      "check_error": {
+        "anchor": 4.510244641629345e-09,
+        "axis": null,
+        "mismatch": 1.4129401725731001,
+        "no_references": null
       }
     },
     {
@@ -1312,6 +1498,12 @@
           },
           "unanchored_residual": 0.8425211241251497
         }
+      },
+      "check_error": {
+        "anchor": 2.430320451343695e-09,
+        "axis": null,
+        "mismatch": 1.1232082606628526,
+        "no_references": null
       }
     },
     {
@@ -1353,6 +1545,12 @@
           },
           "unanchored_residual": 0.8486289590866594
         }
+      },
+      "check_error": {
+        "anchor": 1.3014056954709405e-09,
+        "axis": null,
+        "mismatch": 1.2286849100910588,
+        "no_references": null
       }
     },
     {
@@ -1394,6 +1592,12 @@
           },
           "unanchored_residual": 0.8863103921611618
         }
+      },
+      "check_error": {
+        "anchor": 4.435317803862276e-09,
+        "axis": null,
+        "mismatch": 1.059590739848211,
+        "no_references": null
       }
     },
     {
@@ -1435,6 +1639,12 @@
           },
           "unanchored_residual": 0.8228662433813366
         }
+      },
+      "check_error": {
+        "anchor": 2.5568393886061585e-09,
+        "axis": null,
+        "mismatch": 1.3546014835668896,
+        "no_references": null
       }
     },
     {
@@ -1476,6 +1686,12 @@
           },
           "unanchored_residual": 0.5283554180816802
         }
+      },
+      "check_error": {
+        "anchor": 2.0598743949452697e-09,
+        "axis": null,
+        "mismatch": 0.9827727964732379,
+        "no_references": null
       }
     },
     {
@@ -1517,6 +1733,12 @@
           },
           "unanchored_residual": 0.8224419178328786
         }
+      },
+      "check_error": {
+        "anchor": 1.8305586072406505e-09,
+        "axis": null,
+        "mismatch": 1.2954659354776752,
+        "no_references": null
       }
     },
     {
@@ -1558,6 +1780,12 @@
           },
           "unanchored_residual": 0.8743598685612547
         }
+      },
+      "check_error": {
+        "anchor": 6.824507521931052e-11,
+        "axis": null,
+        "mismatch": 1.130368854050189,
+        "no_references": null
       }
     },
     {
@@ -1599,6 +1827,12 @@
           },
           "unanchored_residual": 0.7567149859888884
         }
+      },
+      "check_error": {
+        "anchor": 2.650190588644072e-08,
+        "axis": null,
+        "mismatch": 1.1685672232217617,
+        "no_references": null
       }
     },
     {
@@ -1640,6 +1874,12 @@
           },
           "unanchored_residual": 0.862875091550451
         }
+      },
+      "check_error": {
+        "anchor": 1.8481887742979263e-09,
+        "axis": null,
+        "mismatch": 0.991427684909347,
+        "no_references": null
       }
     },
     {
@@ -1681,6 +1921,12 @@
           },
           "unanchored_residual": 0.8494854975660528
         }
+      },
+      "check_error": {
+        "anchor": 2.3053707296556046e-09,
+        "axis": null,
+        "mismatch": 1.4999569682683787,
+        "no_references": null
       }
     },
     {
@@ -1722,6 +1968,12 @@
           },
           "unanchored_residual": 0.8296914568884837
         }
+      },
+      "check_error": {
+        "anchor": 5.09083296750494e-10,
+        "axis": null,
+        "mismatch": 1.2106663356555503,
+        "no_references": null
       }
     },
     {
@@ -1763,6 +2015,12 @@
           },
           "unanchored_residual": 0.8313607386532282
         }
+      },
+      "check_error": {
+        "anchor": 3.468186622651865e-09,
+        "axis": null,
+        "mismatch": 1.4360936106106859,
+        "no_references": null
       }
     },
     {
@@ -1804,6 +2062,12 @@
           },
           "unanchored_residual": 0.8508157589780506
         }
+      },
+      "check_error": {
+        "anchor": 3.4278506163104214e-09,
+        "axis": null,
+        "mismatch": 0.9828537159618624,
+        "no_references": null
       }
     },
     {
@@ -1845,6 +2109,12 @@
           },
           "unanchored_residual": 0.8765001060776073
         }
+      },
+      "check_error": {
+        "anchor": 1.0644071858891952e-09,
+        "axis": null,
+        "mismatch": 1.3213281456102877,
+        "no_references": null
       }
     },
     {
@@ -1886,6 +2156,12 @@
           },
           "unanchored_residual": 0.8502736779551961
         }
+      },
+      "check_error": {
+        "anchor": 5.753285393531543e-10,
+        "axis": null,
+        "mismatch": 1.2931191483386735,
+        "no_references": null
       }
     },
     {
@@ -1927,6 +2203,12 @@
           },
           "unanchored_residual": 0.8563089719080406
         }
+      },
+      "check_error": {
+        "anchor": 5.583837484848132e-10,
+        "axis": null,
+        "mismatch": 1.1747726980265234,
+        "no_references": null
       }
     },
     {
@@ -1968,6 +2250,12 @@
           },
           "unanchored_residual": 0.858311194292079
         }
+      },
+      "check_error": {
+        "anchor": 1.7313242651364154e-09,
+        "axis": null,
+        "mismatch": 1.1393430624919745,
+        "no_references": null
       }
     },
     {
@@ -2009,6 +2297,12 @@
           },
           "unanchored_residual": 0.8005504408448004
         }
+      },
+      "check_error": {
+        "anchor": 4.6591617993289225e-09,
+        "axis": null,
+        "mismatch": 1.435445065032371,
+        "no_references": null
       }
     },
     {
@@ -2050,6 +2344,12 @@
           },
           "unanchored_residual": 0.8826867214281311
         }
+      },
+      "check_error": {
+        "anchor": 1.4376211288229796e-09,
+        "axis": null,
+        "mismatch": 1.0289538057526775,
+        "no_references": null
       }
     },
     {
@@ -2091,6 +2391,12 @@
           },
           "unanchored_residual": 0.850199576149773
         }
+      },
+      "check_error": {
+        "anchor": 5.212295934891674e-09,
+        "axis": null,
+        "mismatch": 1.3663765945650437,
+        "no_references": null
       }
     },
     {
@@ -2132,6 +2438,12 @@
           },
           "unanchored_residual": 0.8175582952754991
         }
+      },
+      "check_error": {
+        "anchor": 1.3114891353339675e-09,
+        "axis": null,
+        "mismatch": 1.4226900104458389,
+        "no_references": null
       }
     },
     {
@@ -2173,6 +2485,12 @@
           },
           "unanchored_residual": 0.838856768430344
         }
+      },
+      "check_error": {
+        "anchor": 2.396495966895295e-09,
+        "axis": null,
+        "mismatch": 1.2122279056445164,
+        "no_references": null
       }
     },
     {
@@ -2214,6 +2532,12 @@
           },
           "unanchored_residual": 0.7703507086157658
         }
+      },
+      "check_error": {
+        "anchor": 2.075176671676818e-09,
+        "axis": null,
+        "mismatch": 1.1372142361668842,
+        "no_references": null
       }
     },
     {
@@ -2255,6 +2579,12 @@
           },
           "unanchored_residual": 0.577082064576328
         }
+      },
+      "check_error": {
+        "anchor": 7.154100689912547e-10,
+        "axis": null,
+        "mismatch": 1.2992819874840278,
+        "no_references": null
       }
     },
     {
@@ -2296,6 +2626,12 @@
           },
           "unanchored_residual": 0.8614276263662709
         }
+      },
+      "check_error": {
+        "anchor": 3.8074732205809825e-09,
+        "axis": null,
+        "mismatch": 0.8634296694758271,
+        "no_references": null
       }
     },
     {
@@ -2337,6 +2673,12 @@
           },
           "unanchored_residual": 0.865783697531044
         }
+      },
+      "check_error": {
+        "anchor": 3.5338240896797685e-09,
+        "axis": null,
+        "mismatch": 1.3310108570457428,
+        "no_references": null
       }
     },
     {
@@ -2378,6 +2720,12 @@
           },
           "unanchored_residual": 0.8966007320428105
         }
+      },
+      "check_error": {
+        "anchor": 1.0465000270178067e-08,
+        "axis": null,
+        "mismatch": 2.2398055961645946,
+        "no_references": null
       }
     },
     {
@@ -2419,6 +2767,12 @@
           },
           "unanchored_residual": 0.7072819839118178
         }
+      },
+      "check_error": {
+        "anchor": 5.312531197010508e-09,
+        "axis": null,
+        "mismatch": 1.5724087085081178,
+        "no_references": null
       }
     },
     {
@@ -2460,6 +2814,12 @@
           },
           "unanchored_residual": 0.7427449838632851
         }
+      },
+      "check_error": {
+        "anchor": 1.7125293055929818e-09,
+        "axis": null,
+        "mismatch": 1.2407861904447248,
+        "no_references": null
       }
     }
   ],
@@ -2503,6 +2863,12 @@
           },
           "unanchored_residual": 4.407571348350292e-16
         }
+      },
+      "check_error": {
+        "anchor": 1.0256931908996345e-09,
+        "axis": 9.119878746023445e-10,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2544,6 +2910,12 @@
           },
           "unanchored_residual": 3.7887978532799386e-16
         }
+      },
+      "check_error": {
+        "anchor": 2.0416395838733594e-09,
+        "axis": 1.9331180771230933e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2585,6 +2957,12 @@
           },
           "unanchored_residual": 5.622766053428602e-16
         }
+      },
+      "check_error": {
+        "anchor": 2.5608463846867316e-09,
+        "axis": 2.74319083201436e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2626,6 +3004,12 @@
           },
           "unanchored_residual": 4.704595002919433e-16
         }
+      },
+      "check_error": {
+        "anchor": 4.67676876328465e-09,
+        "axis": 6.299026701070844e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2667,6 +3051,12 @@
           },
           "unanchored_residual": 5.030193886064105e-16
         }
+      },
+      "check_error": {
+        "anchor": 3.6145545261683644e-09,
+        "axis": 3.639498753004715e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2708,6 +3098,12 @@
           },
           "unanchored_residual": 3.2031274648295666e-16
         }
+      },
+      "check_error": {
+        "anchor": 8.097942100230892e-10,
+        "axis": 5.56373057347948e-10,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2749,6 +3145,12 @@
           },
           "unanchored_residual": 4.1899390622925707e-16
         }
+      },
+      "check_error": {
+        "anchor": 3.1373424395571572e-09,
+        "axis": 3.534510184355664e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2790,6 +3192,12 @@
           },
           "unanchored_residual": 3.617737966904463e-16
         }
+      },
+      "check_error": {
+        "anchor": 9.686903725617453e-09,
+        "axis": 9.707374307550775e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2831,6 +3239,12 @@
           },
           "unanchored_residual": 5.736498269267285e-16
         }
+      },
+      "check_error": {
+        "anchor": 2.5334963383324157e-09,
+        "axis": 1.583516093231076e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2872,6 +3286,12 @@
           },
           "unanchored_residual": 6.892705074665541e-16
         }
+      },
+      "check_error": {
+        "anchor": 1.1667812982327385e-09,
+        "axis": 1.0809264993634676e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2913,6 +3333,12 @@
           },
           "unanchored_residual": 5.229016238173389e-16
         }
+      },
+      "check_error": {
+        "anchor": 1.7594385058707475e-09,
+        "axis": 1.9131906384236473e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2954,6 +3380,12 @@
           },
           "unanchored_residual": 4.2755415872526616e-16
         }
+      },
+      "check_error": {
+        "anchor": 6.099764675901356e-09,
+        "axis": 6.606595951131698e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -2995,6 +3427,12 @@
           },
           "unanchored_residual": 2.798711025297969e-16
         }
+      },
+      "check_error": {
+        "anchor": 6.985165879083321e-10,
+        "axis": 1.9545804110990902e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -3036,6 +3474,12 @@
           },
           "unanchored_residual": 5.395743316623459e-16
         }
+      },
+      "check_error": {
+        "anchor": 4.116740806763231e-09,
+        "axis": 3.95514167451786e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -3077,6 +3521,12 @@
           },
           "unanchored_residual": 5.345364613789468e-16
         }
+      },
+      "check_error": {
+        "anchor": 2.3037148647355315e-09,
+        "axis": 3.6950777809375795e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -3118,6 +3568,12 @@
           },
           "unanchored_residual": 2.6944494062484917e-16
         }
+      },
+      "check_error": {
+        "anchor": 4.691451464047885e-09,
+        "axis": 5.631056351305636e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -3159,6 +3615,12 @@
           },
           "unanchored_residual": 4.829850407232939e-16
         }
+      },
+      "check_error": {
+        "anchor": 1.783466572214722e-09,
+        "axis": 1.7492385383237739e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -3200,6 +3662,12 @@
           },
           "unanchored_residual": 3.117991187386242e-16
         }
+      },
+      "check_error": {
+        "anchor": 2.4426525438459798e-09,
+        "axis": 2.383621781271849e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -3241,6 +3709,12 @@
           },
           "unanchored_residual": 2.297359658947907e-16
         }
+      },
+      "check_error": {
+        "anchor": 2.3661225462174735e-09,
+        "axis": 2.2450167419315384e-09,
+        "mismatch": null,
+        "no_references": null
       }
     },
     {
@@ -3282,6 +3756,12 @@
           },
           "unanchored_residual": 2.6049514427197376e-16
         }
+      },
+      "check_error": {
+        "anchor": 3.158786119440688e-09,
+        "axis": 2.82087196987926e-09,
+        "mismatch": null,
+        "no_references": null
       }
     }
   ]
