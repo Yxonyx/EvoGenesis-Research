@@ -60,11 +60,21 @@ def error(pred, target):
     return float(np.linalg.norm(pred - target) / np.linalg.norm(target))
 
 
-def trial(seed, axes):
+def fit_parent(stream, refs, attempts):
+    losses = []
+    for _ in range(attempts):
+        fit = train(stream, refs)
+        losses.append(fit[3])
+        if fit[3] < 1e-6:
+            break
+    return fit, losses
+
+
+def trial(seed, axes, attempts=1):
     streams = [np.random.default_rng(s) for s in np.random.SeedSequence(seed).spawn(4)]
     refs = [rotation(i, t) for i, t in zip(axes, [0.51, 1.12, -0.83], strict=True)]
-    e, d, a, ea, sa = train(streams[0], refs)
-    f, g, b, eb, sb = train(streams[1], refs)
+    (e, d, a, ea, sa), donor_history = fit_parent(streams[0], refs, attempts)
+    (f, g, b, eb, sb), host_history = fit_parent(streams[1], refs, attempts)
     q, s = bridges(a, b, 1e-4)
     bad, _ = bridges(a, np.roll(b, 1, axis=0), 1e-4)
     u = one_map(q)
@@ -78,6 +88,8 @@ def trial(seed, axes):
         "spectrum": s.tolist(),
         "targets": {},
     }
+    if attempts > 1:
+        out["training_history"] = [donor_history, host_history]
     x = streams[2].normal(size=(3, 96))
     for label, axis in [("z", 2), ("x", 0)]:
         r = rotation(axis, 1.31)
