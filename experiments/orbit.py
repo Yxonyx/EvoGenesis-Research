@@ -59,16 +59,20 @@ def detrend(refs):
     return [*refs[:3], lambda x: contract(x) - excess @ x]
 
 
-def charts(contract, x):
+def trajectory(contract, x):
     states = [x]
     z = x
     for step in range(1, 7):
         z = contract(z)
         states.append(2**step * z)
-    tangent = 2 * states[-1] - states[-2]
+    return 2 * states[-1] - states[-2], states[1]
+
+
+def charts(contract, x):
+    tangent, short = trajectory(contract, x)
     return {
         key: (fit(x, y, 5), fit(y, x, 5))
-        for key, y in [("orbit", tangent), ("short", states[1])]
+        for key, y in [("orbit", tangent), ("short", short)]
     }
 
 
@@ -92,7 +96,7 @@ class Bridge:
         )
 
 
-def align(left, right, x, y, start, end, bad):
+def align(left, right, x, y, start, end, bad, compare_point=False):
     # This function gets reference callbacks and point states, never the tasks.
     basis, _ = bridges(
         [derivative(r) for r in left[:3]], [derivative(r) for r in right[:3]], np.inf
@@ -107,14 +111,32 @@ def align(left, right, x, y, start, end, bad):
             basis[-3:], chart(a[kind][0], start)[:, 0], chart(b[kind][0], dest)[:, 0]
         )
         out[name] = None if u is None else Bridge(a[kind], b[kind], u)
+    if compare_point:
+        positions = {
+            "fitted": (chart(a["orbit"][0], start), chart(b["orbit"][0], end)),
+            "trajectory": (trajectory(left[3], start)[0], trajectory(right[3], end)[0]),
+        }
+        result = {"fitted": out["orbit"]}
+        for key, dest in [
+            ("trajectory", positions["trajectory"][1]),
+            ("mismatch", trajectory(right[3], bad)[0]),
+        ]:
+            u = anchor(basis[-3:], positions["trajectory"][0][:, 0], dest[:, 0])
+            result[key] = None if u is None else Bridge(a["orbit"], b["orbit"], u)
+        return result, positions
     return out
 
 
-def trial(seed, followup=False):
+def trial(seed, followup=False, compare_point=False):
+    if compare_point:
+        followup = True
+    positions = {}
     streams = np.random.SeedSequence(seed).spawn(8)
     r = [np.random.default_rng(s) for s in streams]
     src, dst = (
-        ("tanh", "sine") if seed < (280 if followup else 240) else ("sine", "tanh")
+        ("tanh", "sine")
+        if seed < (320 if compare_point else 280 if followup else 240)
+        else ("sine", "tanh")
     )
     e, d = coordinates(r[0], src)
     f, g = coordinates(r[1], dst)
@@ -130,6 +152,11 @@ def trial(seed, followup=False):
         right = references(
             (f, g), np.random.default_rng(streams[5]), noise, condition == "nonlinear"
         )
+        if compare_point:
+            fitted[condition], positions[condition] = align(
+                detrend(left), detrend(right), x, y, e(P), f(P), f(BAD), True
+            )
+            continue
         fitted[condition] = align(left, right, x, y, e(P), f(P), f(BAD))
         if followup:
             fitted[condition] = {
@@ -169,6 +196,19 @@ def trial(seed, followup=False):
                         "truth": finite(error(pred, truth)),
                         "donor": finite(error(pred, donor)),
                     }
+    if compare_point:
+        jac_e, jac_f = derivative(e), derivative(f)
+        exact = jac_f @ np.linalg.inv(jac_e)
+        out["diagnostics"] = {}
+        for condition, points in positions.items():
+            out["diagnostics"][condition] = {}
+            for name, (a, b) in points.items():
+                bridge = fitted[condition][name]
+                out["diagnostics"][condition][name] = {
+                    "source": error(a, jac_e @ P),
+                    "destination": error(b, jac_f @ P),
+                    "map": None if bridge is None else error(bridge.matrix, exact),
+                }
     return out
 
 
@@ -180,7 +220,9 @@ def summarize(rows):
         for key in ["donor", "direct"]:
             stats[key] = sum(all(passed(r[key][name]) for name in RULES) for r in group)
         for cond in (
-            k for k in group[0] if k not in ("seed", "donor_family", "donor", "direct")
+            k
+            for k in group[0]
+            if k not in ("seed", "donor_family", "donor", "direct", "diagnostics")
         ):
             stats[cond] = {}
             for method in group[0][cond]:
