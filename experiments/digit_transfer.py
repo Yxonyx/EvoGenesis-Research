@@ -17,12 +17,12 @@ def logits(h, head):
     return h @ head[0] + head[1]
 
 
-def train(x, y, rng):
+def train(x, y, rng, classes=5):
     params = [
         rng.normal(size=(64, 64)) / np.sqrt(32),
         np.zeros(64),
-        rng.normal(size=(64, 5)) / 8,
-        np.zeros(5),
+        rng.normal(size=(64, classes)) / 8,
+        np.zeros(classes),
     ]
     initial = [v.copy() for v in params[:2]]
     m = [np.zeros_like(v) for v in params]
@@ -52,15 +52,20 @@ def train(x, y, rng):
     return params[:2], params[2:], initial
 
 
-def fold(a, b, head):
+def ridge_map(a, b):
     x = a - a.mean(0)
     gram = x.T @ x
     penalty = 0.001 * np.trace(gram) / len(gram)
     transform = np.linalg.solve(
         gram + penalty * np.eye(len(gram)), x.T @ (b - b.mean(0))
     )
+    return transform, b.mean(0) - a.mean(0) @ transform
+
+
+def fold(a, b, head):
+    transform, offset = ridge_map(a, b)
     w, bias = head
-    return transform @ w, (b.mean(0) - a.mean(0) @ transform) @ w + bias
+    return transform @ w, offset @ w + bias
 
 
 def split(y, rng):
