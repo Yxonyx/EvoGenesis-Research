@@ -1,0 +1,7 @@
+# 017b · Vary path coverage at fixed query count
+
+The first study got 22/40 dual passes with one translation and 32/40 with two. Both starting heights were positive. Compare uniform random words against height-balanced words on 40 fresh pairs, seeds 500–539 split evenly by donor family. Retain the same 2,048 paths, 12 actions per path, degree-seven fitter, target training and 256 evaluation inputs. Retain the two anchors and all three rotations.
+
+Test three translation sets: the original single step, both original steps and a rational control that replaces the second vertical component √2/4 by 3/8. For each set use a common pool of 65,536 random words per starting point. Use the first 1,024 as the uniform baseline. For the balanced arm, take the nearest unused endpoint to each of 1,024 equally spaced desired heights from −1.35 through 1.35 in shuffled order. Compute heights from action counts before network queries. This assumes known starting heights and signed vertical displacements. The balanced arm spends more planning work but gets no additional network calls. Do not select by target error.
+
+Compare successes and paired gains/losses. The primary condition is the original pair of translations. Require 16/20 dual passes in each direction and at least four more passing pairs than uniform sampling. Report the other sets separately. Finite tests cannot decide whether a translation ratio is irrational.
