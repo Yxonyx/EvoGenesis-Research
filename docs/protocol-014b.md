@@ -1,0 +1,7 @@
+# 014b · Replace repeated scaling with a quadratic correction
+
+This follow-up was designed after observing 014. Repeated scaling failed on every pair at 0.3% scale noise. Test on 40 fresh seed pairs (170–209), with the two targets, 256 test vectors, perturbations and success threshold from 014. Use the same three-direction prior and compare against depth 10 on these exact pairs. No changes to the target weights or encoders.
+
+For the triangular quadratic encoder in 013, write the physical input in its private orthogonal frame as v. The hidden state is z = v + Q(v), where Q only changes the third coordinate and uses only the first two. Thus Q(z) = Q(v). A learned doubling operation D ideally satisfies D(z) = 2z + 2Q(z). Estimate Q by taking half of the degree-two coefficients of D, without looking at the encoder. Ignore all other coefficients. Subtract the estimate before the linear bridge and add it after the bridge in the destination frame. Use the same correction on the paired anchor. This method assumes the encoder family is known. It does not apply to arbitrary nonlinear encodings.
+
+Compare against a second correction that keeps only the known triangular support, the three input monomials x², xy and y² on the third output. Report this stronger prior separately. For the first correction require both tasks to pass on at least 32/40 pairs at 0.3% noise across all references. Retain the single and eight-point checks as diagnostics, without selecting on them.
