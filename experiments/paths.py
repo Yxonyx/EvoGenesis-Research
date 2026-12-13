@@ -18,9 +18,9 @@ STEPS = (
 DEGREE = 7
 
 
-def physical(n):
+def physical(n, steps=STEPS):
     actions = [rotation(2, t).__matmul__ for t in ANGLES]
-    for step in STEPS[:n]:
+    for step in steps[:n]:
         actions.extend([lambda x, t=step: x + t, lambda x, t=step: x - t])
     return actions
 
@@ -56,9 +56,9 @@ def rollout(start, actions, indices):
     return z
 
 
-def endpoints(pair, indices, n):
+def endpoints(pair, indices, n, steps=STEPS):
     enc, dec = pair
-    ops = [lambda z, fn=fn: enc(fn(dec(z))) for fn in physical(n)]
+    ops = [lambda z, fn=fn: enc(fn(dec(z))) for fn in physical(n, steps)]
     return rollout(enc(np.hstack([P, PROBE])), ops, indices)
 
 
@@ -97,6 +97,10 @@ def trial(seed):
             fits["mismatch"] = fit_pair(
                 left, right[:, rng[5].permutation(right.shape[1])]
             )
+    return score(seed, src, rng, e, d, f, g, fits)
+
+
+def score(seed, src, rng, e, d, f, g, fits):
     weights, test, z, donor = evaluation(rng, e, d, f)
     out = {"seed": seed, "donor_family": src, "donor": donor, "direct": {}}
     for (name, rule), w in zip(RULES.items(), weights, strict=True):
@@ -109,9 +113,9 @@ def trial(seed):
     return out
 
 
-def summarize(rows):
+def summarize(rows, keys=("donor", "direct", "rotations", "one", "two", "mismatch")):
     out = {}
-    for key in ("donor", "direct", "rotations", "one", "two", "mismatch"):
+    for key in keys:
         ok = [all(passed(r[key][t]) for t in RULES) for r in rows]
         out[key] = {
             "both": sum(ok),
