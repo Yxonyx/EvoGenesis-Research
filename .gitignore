@@ -4,3 +4,10 @@ __pycache__/
 .ruff_cache/
 .DS_Store
 *.safetensors
+
+# Local experiments and Python tooling
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+*.npz
+*.npy
