@@ -1,0 +1,5 @@
+# 016b · Can the matcher detect reversed rotations?
+
+After 016, test a harder ambiguity. Use new seeds 380–419, twenty pairs per direction, on clean references. In one recipient menu flip only the smallest rotation angle. In another flip all three. Keep a correctly paired control menu. These changes preserve traces and the three-way commutation test. The negative condition asks whether the oriented reference sets agree in the shared physical frame.
+
+Without refitting the 016 bridge, compare two warnings. Reject if the third-smallest singular value of the reference equations exceeds 0.03. Separately, reject if a second paired state (0.75, −0.25, 0.5) mapped into the recipient has relative error at least 1% in tangent coordinates. Obtain that point's tangent coordinates by the same direct contraction trajectory. It cannot enter the fit. Count missing maps as rejections. Report each warning separately and together. Run both targets even on flagged maps. The second probe costs one extra correspondence. Only 016 tests the original one-point setting.
