@@ -2,7 +2,7 @@
 
 Run commands from the repository root in an activated Python 3.12 environment. Each script writes to results/ and can overwrite the corresponding recorded output. Use a fresh clone for comparisons.
 
-## Linear studies · CPU
+## Transfer studies · CPU
 
 ```sh
 python -m pip install -r requirements.txt
@@ -11,9 +11,10 @@ python experiments/ambiguity.py
 python experiments/learned_transfer.py
 python experiments/restarts.py
 python experiments/one_point.py
+python experiments/nonlinear.py
 ```
 
-The first study uses constructed matrices. The others fit fresh linear networks locally. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
+The first study uses constructed matrices. The others fit fresh linear or polynomial networks locally. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
 
 ## Language-model studies · Apple Silicon
 
