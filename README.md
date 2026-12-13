@@ -4,6 +4,14 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Transfer without contraction · Experiment 017
+
+With one shared translation and three rotations, **78 of 80 fresh synthetic pairs** passed both transfer tasks using planned paths. Uniform random paths passed 39 of 80 at the same query count. Planning used known heights and step sizes. It required extra computation.
+
+The first two primary comparisons missed their thresholds. The single-translation effect emerged in a secondary comparison and then passed a separate replication. A mathematical counterexample shows why even high transfer accuracy can leave the coordinate map ambiguous.
+
+[Results and proof](docs/paths.md) · [Replication data](results/path_replication.json) · [Replication code](experiments/path_replication.py)
+
 ## Finding shared operations · Experiment 016
 
 We hid the labels and shuffled eight operations per network. The matcher identified compatible rotations and contractions in all 40 clean pairs. **39/40 pairs** passed both transfer tasks, matching the count with labels supplied. The networks could use different contraction rates.
@@ -92,7 +100,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python experiments/reorient.py
+python experiments/path_replication.py
 ```
 
 The last command regenerates the JSON file in results/. Small numerical differences can change optimizer convergence across machines.
@@ -101,6 +109,7 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 | Study | Question | Outcome |
 |---|---|---|
+| [017](docs/paths.md) | Can rigid motions replace contraction? | Planned paths passed both tasks on 78/80 fresh synthetic pairs. |
 | [016](docs/discovery.md) | Can the solver identify unlabeled reference operations? | Yes within the supplied menus. Reversed rotations required another point. |
 | [015](docs/orbit.md) | Can reference queries replace encoder inspection? | Yes, for the two synthetic families tested. |
 | [014](docs/robustness.md) | Can the bridge tolerate imperfect references? | Replacing repeated scaling helped in the tested quadratic family. |
@@ -112,4 +121,4 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is what information can replace the contraction operation itself.
+The next question is whether a planner can select useful paths without knowing physical heights or displacement sizes.
