@@ -135,6 +135,20 @@ def make_bridge(ops, choice, states, points):
     return None if u is None else Bridge(ac, bc, u)
 
 
+def evaluation(rng, e, d, f):
+    x = rng[6].uniform(-1, 1, (3, 2048))
+    weights = fit(e(x), np.vstack([e(rule(x)) for rule in RULES.values()]), 6).reshape(
+        2, 3, -1
+    )
+    test = rng[7].uniform(-1, 1, (3, 256))
+    z = f(test)
+    donor = {
+        k: finite(error(d(apply(w, e(test), 6)), rule(test)))
+        for (k, rule), w in zip(RULES.items(), weights, strict=True)
+    }
+    return weights, test, z, donor
+
+
 def trial(seed):
     streams = np.random.SeedSequence(seed).spawn(9)
     rng = [np.random.default_rng(s) for s in streams]
@@ -182,16 +196,7 @@ def trial(seed):
             if bridge is not None:
                 fitted[name, method] = bridge
     # The target operations enter only after every selection and fit.
-    x = rng[6].uniform(-1, 1, (3, 2048))
-    weights = fit(e(x), np.vstack([e(rule(x)) for rule in RULES.values()]), 6).reshape(
-        2, 3, -1
-    )
-    test = rng[7].uniform(-1, 1, (3, 256))
-    z = f(test)
-    record["donor"] = {
-        k: finite(error(d(apply(w, e(test), 6)), rule(test)))
-        for (k, rule), w in zip(RULES.items(), weights, strict=True)
-    }
+    weights, test, z, record["donor"] = evaluation(rng, e, d, f)
     for (name, method), bridge in fitted.items():
         with np.errstate(over="ignore", invalid="ignore"):
             record[name][method]["scores"] = {
