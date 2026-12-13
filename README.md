@@ -4,6 +4,14 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Transfer between trained digit classifiers · Experiment 019
+
+Two networks trained on disjoint sets of handwritten digits acquired a second five-way output head. Calibrating on the recipient’s own classes gave **93.71% mean accuracy** on the other task. The synthetic probes we set out to test scored 88.54% and missed the primary goal.
+
+An independent check reproduced every prediction using only donor scores and recipient features. The original task stays intact through a separate task switch. This leaves open whether internal alignment can outperform score distillation.
+
+[Methods, controls and algebra](docs/trained.md) · [Measurements](results/digit_transfer.json) · [Independent check](results/digit_audit.json)
+
 ## Transfer without contraction · Experiment 017
 
 With one shared translation and three rotations, **78 of 80 fresh synthetic pairs** passed both transfer tasks using planned paths. Uniform random paths passed 39 of 80 at the same query count. Planning used known heights and step sizes. It required extra computation.
@@ -91,7 +99,7 @@ These are controlled linear systems. The rotational symmetry, shared input space
 
 ## Reproduce the current result
 
-Python 3.12 and NumPy are sufficient. No GPU, model weights, API keys or training service are required.
+Use Python 3.12, NumPy and scikit-learn for the digit dataset. No GPU, model weights, API keys or training service are required.
 
 ```sh
 git clone https://github.com/Yxonyx/EvoGenesis-Research.git
@@ -100,15 +108,19 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python experiments/path_replication.py
+python -m pip install scikit-learn==1.10.0
+python experiments/digit_transfer.py
+python experiments/digit_audit.py --export recipient.npz
 ```
 
-The last command regenerates the JSON file in results/. Small numerical differences can change optimizer convergence across machines.
+The scripts regenerate the digit results and export one standalone recipient. Numerical details may vary across machines.
 
 ## Experiment index
 
 | Study | Question | Outcome |
 |---|---|---|
+| [019](docs/trained.md) | Does a learned alignment beat direct score regression? | Both gave identical classifications with ordinary recipient calibration. |
+| [018](docs/trained.md#018--what-motivated-the-probe-comparison) | Can pilot states replace known heights? | 80/80 synthetic pairs passed with matched actions. |
 | [017](docs/paths.md) | Can rigid motions replace contraction? | Planned paths passed both tasks on 78/80 fresh synthetic pairs. |
 | [016](docs/discovery.md) | Can the solver identify unlabeled reference operations? | Yes within the supplied menus. Reversed rotations required another point. |
 | [015](docs/orbit.md) | Can reference queries replace encoder inspection? | Yes, for the two synthetic families tested. |
@@ -121,4 +133,4 @@ The last command regenerates the JSON file in results/. Small numerical differen
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is whether a planner can select useful paths without knowing physical heights or displacement sizes.
+The next question is whether a single alignment can support a new nonlinear donor operation without querying its outputs during calibration.

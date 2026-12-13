@@ -23,9 +23,32 @@ python experiments/reorient.py
 python experiments/paths.py
 python experiments/path_sampling.py
 python experiments/path_replication.py
+python experiments/pilot_paths.py
 ```
 
 The first study uses constructed matrices. Later experiments fit linear or polynomial layers locally. Experiment 015 uses generated nonlinear encoders. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
+
+## Digit experiments
+
+The extra package supplies the dataset. The classifiers and fitting code use NumPy.
+
+```sh
+python -m pip install scikit-learn==1.10.0
+python experiments/digit_transfer.py
+python experiments/digit_audit.py --export recipient.npz
+```
+
+To run the exported model with NumPy alone, supply a batch X of flattened 8×8 images scaled to [0,1]. Select low for digits 0–4 or high for 5–9.
+
+```python
+import numpy as np
+
+def predict(X, task):
+    with np.load("recipient.npz", allow_pickle=False) as m:
+        h = np.maximum(X @ m["encoder"] + m["bias"], 0)
+        scores = h @ m[task] + m[task + "_bias"]
+        return scores.argmax(1) + {"low": 0, "high": 5}[task]
+```
 
 ## Language-model studies · Apple Silicon
 
