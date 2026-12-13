@@ -14,9 +14,12 @@ python experiments/one_point.py
 python experiments/nonlinear.py
 python experiments/robustness.py
 python experiments/correction.py
+python experiments/orbit.py
+python experiments/drift.py
+python experiments/point_check.py
 ```
 
-The first study uses constructed matrices. The others fit fresh linear or polynomial networks locally. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
+The first study uses constructed matrices. Later experiments fit linear or polynomial layers locally. Experiment 015 uses generated nonlinear encoders. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
 
 ## Language-model studies · Apple Silicon
 
