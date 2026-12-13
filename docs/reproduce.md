@@ -17,6 +17,9 @@ python experiments/correction.py
 python experiments/orbit.py
 python experiments/drift.py
 python experiments/point_check.py
+python experiments/discovery.py
+python experiments/orientation.py
+python experiments/reorient.py
 ```
 
 The first study uses constructed matrices. Later experiments fit linear or polynomial layers locally. Experiment 015 uses generated nonlinear encoders. The scripts use deterministic seeds. BLAS and hardware can affect near-threshold behavior.
