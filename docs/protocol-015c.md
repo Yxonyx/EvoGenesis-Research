@@ -1,0 +1,5 @@
+# 015c · Is the shared point limiting accuracy?
+
+In 015b, corrected linear drift still left 9/40 rotation failures. We will compare the fitted position of the anchor to a direct six-step trajectory of that same point, including the same two-step extrapolation. This adds six reference queries per network, with no new paired input. The learned polynomial charts remain the only coordinate converters during target evaluation. The mismatch control receives the same change.
+
+Fix new seeds 300–319 for tanh donors and 320–339 for sine donors. Retain the 015b correction, test sets of 256 vectors, 1% threshold, three perturbation conditions and fitted degrees. Score both methods on the same pairs. Require at least 16/20 pairs in each direction and condition, and report paired wins and losses. Separately report the anchor and fitted map errors against the known simulator Jacobians after the fits are frozen. These diagnostic Jacobians are unavailable to the fitting routine. This is a follow-up to 015b, not a replacement of its results.
