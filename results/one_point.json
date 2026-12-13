@@ -1,0 +1,3288 @@
+{
+  "replay": [
+    {
+      "seed": 20,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.596424385855368e-10,
+        9.80887569312387e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.596424385855368e-10,
+        9.80887569312387e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.9574448267962836e-09,
+            "axis": null,
+            "mismatch": 2.161696566904149e-09,
+            "no_references": null,
+            "unanchored": 1.3042130767529437e-09
+          },
+          "unanchored_residual": 1.1709867624399776e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.1864238062840183e-09,
+            "axis": null,
+            "mismatch": 1.265302248129398,
+            "no_references": null,
+            "unanchored": 0.8514667159061969
+          },
+          "unanchored_residual": 0.7171445061558271
+        }
+      }
+    },
+    {
+      "seed": 21,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.64069045300589e-10,
+        9.606689883764668e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.64069045300589e-10,
+        9.606689883764668e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.214165081702848e-09,
+            "axis": null,
+            "mismatch": 2.3037608477659855e-09,
+            "no_references": null,
+            "unanchored": 2.2360817380483926e-09
+          },
+          "unanchored_residual": 4.306694740100751e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.4502049476190996e-09,
+            "axis": null,
+            "mismatch": 1.3237071579768318,
+            "no_references": null,
+            "unanchored": 0.8640498009882095
+          },
+          "unanchored_residual": 0.8533422767965126
+        }
+      }
+    },
+    {
+      "seed": 22,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.534014461361476e-10,
+        9.901980994972003e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.534014461361476e-10,
+        9.901980994972003e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.3121529128073125e-09,
+            "axis": null,
+            "mismatch": 2.3519521254686803e-09,
+            "no_references": null,
+            "unanchored": 2.239209859191001e-09
+          },
+          "unanchored_residual": 6.752502304463549e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.7311571172772902e-09,
+            "axis": null,
+            "mismatch": 1.2519294703372508,
+            "no_references": null,
+            "unanchored": 0.8406986606763829
+          },
+          "unanchored_residual": 0.8549676394114323
+        }
+      }
+    },
+    {
+      "seed": 23,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.661837955282503e-10,
+        9.978403755348952e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.661837955282503e-10,
+        9.978403755348952e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 9.112999458720557e-10,
+            "axis": null,
+            "mismatch": 1.2469252244721267e-09,
+            "no_references": null,
+            "unanchored": 1.0256937119909118e-09
+          },
+          "unanchored_residual": 7.605498044210732e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.354159583132712e-09,
+            "axis": null,
+            "mismatch": 1.2679624391645508,
+            "no_references": null,
+            "unanchored": 0.903267104081984
+          },
+          "unanchored_residual": 0.8273583079195408
+        }
+      }
+    },
+    {
+      "seed": 24,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        3.21082124734736e-10,
+        9.804373000735878e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        3.21082124734736e-10,
+        9.804373000735878e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.705022349096734e-09,
+            "axis": null,
+            "mismatch": 1.7178480379592952e-09,
+            "no_references": null,
+            "unanchored": 1.3404650640607059e-09
+          },
+          "unanchored_residual": 5.813797389942564e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.352833365080834e-09,
+            "axis": null,
+            "mismatch": 1.2732295546658996,
+            "no_references": null,
+            "unanchored": 0.9098081066809814
+          },
+          "unanchored_residual": 0.8474592757921434
+        }
+      }
+    },
+    {
+      "seed": 25,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.723309652796507e-10,
+        9.798277082071338e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.723309652796507e-10,
+        9.798277082071338e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.3087303527253064e-09,
+            "axis": null,
+            "mismatch": 2.220693161029203e-09,
+            "no_references": null,
+            "unanchored": 1.9293862481273464e-09
+          },
+          "unanchored_residual": 9.590349822974445e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.7215129960435783e-09,
+            "axis": null,
+            "mismatch": 1.2655984266492113,
+            "no_references": null,
+            "unanchored": 0.8944968536970541
+          },
+          "unanchored_residual": 0.8132849511354426
+        }
+      }
+    },
+    {
+      "seed": 26,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.933403808804548e-10,
+        9.88134113560975e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.933403808804548e-10,
+        9.88134113560975e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.4470028536569332e-09,
+            "axis": null,
+            "mismatch": 2.0921533926495853e-09,
+            "no_references": null,
+            "unanchored": 2.109072552936364e-09
+          },
+          "unanchored_residual": 1.0880262716123636e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.1777374988289164e-09,
+            "axis": null,
+            "mismatch": 1.2982955560772067,
+            "no_references": null,
+            "unanchored": 0.8727941161158659
+          },
+          "unanchored_residual": 0.8837571006848889
+        }
+      }
+    },
+    {
+      "seed": 27,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.54401996590966e-10,
+        9.503249977984282e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.54401996590966e-10,
+        9.503249977984282e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.4869753274592735e-09,
+            "axis": null,
+            "mismatch": 2.6831377255274037e-09,
+            "no_references": null,
+            "unanchored": 1.6975902452684752e-09
+          },
+          "unanchored_residual": 1.404737084158724e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.425323884506817e-09,
+            "axis": null,
+            "mismatch": 1.3035169619029416,
+            "no_references": null,
+            "unanchored": 0.8378781696096922
+          },
+          "unanchored_residual": 0.7771688336486936
+        }
+      }
+    },
+    {
+      "seed": 28,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.601673441745845e-10,
+        9.470844155006187e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.601673441745845e-10,
+        9.470844155006187e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.9049041736263673e-09,
+            "axis": null,
+            "mismatch": 2.3249254342733013e-09,
+            "no_references": null,
+            "unanchored": 1.844563110077486e-09
+          },
+          "unanchored_residual": 1.178403356762769e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.4895884841463207e-09,
+            "axis": null,
+            "mismatch": 1.2952428371643896,
+            "no_references": null,
+            "unanchored": 0.9749857015634185
+          },
+          "unanchored_residual": 0.9674026760128445
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.48871066830219e-10,
+        9.221519031224014e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.48871066830219e-10,
+        9.221519031224014e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.0763645893541502e-09,
+            "axis": null,
+            "mismatch": 1.9437854880103018e-09,
+            "no_references": null,
+            "unanchored": 1.5877590259558279e-09
+          },
+          "unanchored_residual": 6.684729812716919e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.707004033265018e-09,
+            "axis": null,
+            "mismatch": 1.2377929088833515,
+            "no_references": null,
+            "unanchored": 0.8719934738729302
+          },
+          "unanchored_residual": 0.886016855852105
+        }
+      }
+    },
+    {
+      "seed": 30,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.265828129868057e-10,
+        9.931565342624852e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.265828129868057e-10,
+        9.931565342624852e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 9.658794676783399e-10,
+            "axis": null,
+            "mismatch": 1.0310297776325644e-09,
+            "no_references": null,
+            "unanchored": 5.964219399693233e-10
+          },
+          "unanchored_residual": 8.496876821740405e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.188370712606676e-09,
+            "axis": null,
+            "mismatch": 1.29822681614205,
+            "no_references": null,
+            "unanchored": 0.8404586544868017
+          },
+          "unanchored_residual": 0.7853754898721851
+        }
+      }
+    },
+    {
+      "seed": 31,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.947546500968572e-10,
+        9.953430049765844e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.947546500968572e-10,
+        9.953430049765844e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.1968458343573262e-09,
+            "axis": null,
+            "mismatch": 1.9487729791932877e-09,
+            "no_references": null,
+            "unanchored": 1.7980880226304042e-09
+          },
+          "unanchored_residual": 1.0616312056859177e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.3370774099553606e-09,
+            "axis": null,
+            "mismatch": 1.2433677213704968,
+            "no_references": null,
+            "unanchored": 0.857789960524903
+          },
+          "unanchored_residual": 0.811353506251626
+        }
+      }
+    },
+    {
+      "seed": 32,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.419237083227988e-10,
+        9.966542640462683e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.419237083227988e-10,
+        9.966542640462683e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.1991990546895974e-09,
+            "axis": null,
+            "mismatch": 9.58505641927819e-10,
+            "no_references": null,
+            "unanchored": 7.212858479918934e-10
+          },
+          "unanchored_residual": 1.0941040571011514e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.728110939066387e-09,
+            "axis": null,
+            "mismatch": 1.3005475895986214,
+            "no_references": null,
+            "unanchored": 0.9310611229642802
+          },
+          "unanchored_residual": 0.8807523496374002
+        }
+      }
+    },
+    {
+      "seed": 33,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.755210038349614e-10,
+        9.053062245833342e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.755210038349614e-10,
+        9.053062245833342e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.9033937049629637e-09,
+            "axis": null,
+            "mismatch": 1.3100735813265769e-09,
+            "no_references": null,
+            "unanchored": 1.153065333131211e-09
+          },
+          "unanchored_residual": 1.6670096067779476e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.901228942448334e-09,
+            "axis": null,
+            "mismatch": 1.2569343788901015,
+            "no_references": null,
+            "unanchored": 0.8939638663698469
+          },
+          "unanchored_residual": 0.9292361505806868
+        }
+      }
+    },
+    {
+      "seed": 34,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.341576209695578e-10,
+        9.090326387725232e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.341576209695578e-10,
+        9.090326387725232e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 8.932121596278902e-10,
+            "axis": null,
+            "mismatch": 5.154632673502894e-10,
+            "no_references": null,
+            "unanchored": 5.903247714722701e-10
+          },
+          "unanchored_residual": 5.293240416368247e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.514765408879428e-09,
+            "axis": null,
+            "mismatch": 1.287055581713266,
+            "no_references": null,
+            "unanchored": 0.8668959694882891
+          },
+          "unanchored_residual": 0.8404909165372243
+        }
+      }
+    },
+    {
+      "seed": 35,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.357174738461025e-10,
+        9.77362973342565e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.357174738461025e-10,
+        9.77362973342565e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.4397233249296548e-09,
+            "axis": null,
+            "mismatch": 1.5450403123121903e-09,
+            "no_references": null,
+            "unanchored": 1.174587245331433e-09
+          },
+          "unanchored_residual": 8.277025232361439e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.174630992476273e-09,
+            "axis": null,
+            "mismatch": 1.3176989395625318,
+            "no_references": null,
+            "unanchored": 0.8597310050524426
+          },
+          "unanchored_residual": 0.8636837219213129
+        }
+      }
+    },
+    {
+      "seed": 36,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        8.991776027816612e-10,
+        9.641211505424823e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        8.991776027816612e-10,
+        9.641211505424823e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.5477247062415322e-09,
+            "axis": null,
+            "mismatch": 2.324053097528506e-09,
+            "no_references": null,
+            "unanchored": 1.6715961111469156e-09
+          },
+          "unanchored_residual": 8.954224220298471e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.5625116801930205e-09,
+            "axis": null,
+            "mismatch": 1.2618581016639832,
+            "no_references": null,
+            "unanchored": 0.8757815592543099
+          },
+          "unanchored_residual": 0.8686537147892556
+        }
+      }
+    },
+    {
+      "seed": 37,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.063073376045141e-10,
+        9.966111570880278e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.063073376045141e-10,
+        9.966111570880278e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.8389378164374273e-09,
+            "axis": null,
+            "mismatch": 2.2911388911047794e-09,
+            "no_references": null,
+            "unanchored": 1.818368975560297e-09
+          },
+          "unanchored_residual": 1.4616721622978146e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.520478071606694e-09,
+            "axis": null,
+            "mismatch": 1.2715020500487748,
+            "no_references": null,
+            "unanchored": 0.8292751281125679
+          },
+          "unanchored_residual": 0.7934085218157323
+        }
+      }
+    },
+    {
+      "seed": 38,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        8.858753566416282e-10,
+        9.996295150233091e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        8.858753566416282e-10,
+        9.996295150233091e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.3284061507965598e-09,
+            "axis": null,
+            "mismatch": 1.3684031562767277e-09,
+            "no_references": null,
+            "unanchored": 1.2647330704289706e-09
+          },
+          "unanchored_residual": 3.5890086996105594e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.7931004526965458e-09,
+            "axis": null,
+            "mismatch": 1.3163064683907406,
+            "no_references": null,
+            "unanchored": 0.8554691096018684
+          },
+          "unanchored_residual": 0.8123261816412758
+        }
+      }
+    },
+    {
+      "seed": 39,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.414968576293109e-10,
+        9.410419511759926e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.414968576293109e-10,
+        9.410419511759926e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.156193391444655e-09,
+            "axis": null,
+            "mismatch": 2.0689426914518015e-09,
+            "no_references": null,
+            "unanchored": 1.99598772723712e-09
+          },
+          "unanchored_residual": 4.910465352263112e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.419670144287422e-09,
+            "axis": null,
+            "mismatch": 1.2863607798750658,
+            "no_references": null,
+            "unanchored": 0.8769210607245751
+          },
+          "unanchored_residual": 0.7866104824238018
+        }
+      }
+    }
+  ],
+  "fresh": [
+    {
+      "seed": 40,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        8.862253451614214e-10,
+        9.14407887419589e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        8.862253451614214e-10,
+        9.14407887419589e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.6090186544528622e-09,
+            "axis": null,
+            "mismatch": 1.6501843853677843e-09,
+            "no_references": null,
+            "unanchored": 1.5541882995821934e-09
+          },
+          "unanchored_residual": 1.0217837159065888e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.5636008084660587e-09,
+            "axis": null,
+            "mismatch": 1.280802379472163,
+            "no_references": null,
+            "unanchored": 0.8678324571959662
+          },
+          "unanchored_residual": 0.9003396036491216
+        }
+      }
+    },
+    {
+      "seed": 41,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.744988207131333e-10,
+        9.305337708079713e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.744988207131333e-10,
+        9.305337708079713e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.2736959526503178e-09,
+            "axis": null,
+            "mismatch": 2.023891489559317e-09,
+            "no_references": null,
+            "unanchored": 1.941767816885237e-09
+          },
+          "unanchored_residual": 8.063183197881569e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.993902786795435e-09,
+            "axis": null,
+            "mismatch": 1.2623558490382156,
+            "no_references": null,
+            "unanchored": 0.8571479920662307
+          },
+          "unanchored_residual": 0.8425610493763458
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.7163958449949e-10,
+        9.774437450917634e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.7163958449949e-10,
+        9.774437450917634e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.8637434607082946e-09,
+            "axis": null,
+            "mismatch": 1.87932330178669e-09,
+            "no_references": null,
+            "unanchored": 1.6219477407972425e-09
+          },
+          "unanchored_residual": 8.644081035986737e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.823680287443841e-09,
+            "axis": null,
+            "mismatch": 1.2818993307714492,
+            "no_references": null,
+            "unanchored": 0.8215738833224148
+          },
+          "unanchored_residual": 0.8370960503367506
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.53642496806637e-10,
+        9.549013483902953e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.53642496806637e-10,
+        9.549013483902953e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.5236132249695987e-09,
+            "axis": null,
+            "mismatch": 1.392403018366822e-09,
+            "no_references": null,
+            "unanchored": 1.0495999270396592e-09
+          },
+          "unanchored_residual": 8.20136574368593e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.0163007862579545e-09,
+            "axis": null,
+            "mismatch": 1.2694067526916433,
+            "no_references": null,
+            "unanchored": 0.9889028091469311
+          },
+          "unanchored_residual": 0.8432317579663589
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.612781324132336e-10,
+        9.687506741844735e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.612781324132336e-10,
+        9.687506741844735e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.4340447336833305e-09,
+            "axis": null,
+            "mismatch": 1.4740045029406836e-09,
+            "no_references": null,
+            "unanchored": 1.0315733029730602e-09
+          },
+          "unanchored_residual": 6.537848271656966e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.69515232588324e-09,
+            "axis": null,
+            "mismatch": 1.2588353930329346,
+            "no_references": null,
+            "unanchored": 0.8551936103110495
+          },
+          "unanchored_residual": 0.7973345968259451
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.782243784972072e-10,
+        9.530749081014396e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.782243784972072e-10,
+        9.530749081014396e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.7748302588190722e-09,
+            "axis": null,
+            "mismatch": 1.4711500322170543e-09,
+            "no_references": null,
+            "unanchored": 1.1709931001963616e-09
+          },
+          "unanchored_residual": 6.863447900749399e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.4143235241227664e-09,
+            "axis": null,
+            "mismatch": 1.2644397395174902,
+            "no_references": null,
+            "unanchored": 0.9404703673359621
+          },
+          "unanchored_residual": 0.5971317216366148
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.448031412953123e-10,
+        9.007682561559976e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.448031412953123e-10,
+        9.007682561559976e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.7631202235977625e-09,
+            "axis": null,
+            "mismatch": 1.8251863366062808e-09,
+            "no_references": null,
+            "unanchored": 1.4098742279533606e-09
+          },
+          "unanchored_residual": 1.3736269627078432e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.5681039181098164e-09,
+            "axis": null,
+            "mismatch": 1.245844612062903,
+            "no_references": null,
+            "unanchored": 0.8130838512597601
+          },
+          "unanchored_residual": 0.8159957192456397
+        }
+      }
+    },
+    {
+      "seed": 47,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.9750658316548e-10,
+        9.322182620089428e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.9750658316548e-10,
+        9.322182620089428e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.2687290110580056e-09,
+            "axis": null,
+            "mismatch": 2.1642372541216535e-09,
+            "no_references": null,
+            "unanchored": 1.6458992488883299e-09
+          },
+          "unanchored_residual": 1.1388533728332563e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.942097621508727e-09,
+            "axis": null,
+            "mismatch": 1.2619103606751159,
+            "no_references": null,
+            "unanchored": 0.8712147089038323
+          },
+          "unanchored_residual": 0.7542751492433433
+        }
+      }
+    },
+    {
+      "seed": 48,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.281082977936575e-10,
+        8.843267407519314e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.281082977936575e-10,
+        8.843267407519314e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.744223622368958e-09,
+            "axis": null,
+            "mismatch": 1.4453272289414573e-09,
+            "no_references": null,
+            "unanchored": 1.2076281840428869e-09
+          },
+          "unanchored_residual": 1.1926874652550702e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.4890927653412478e-09,
+            "axis": null,
+            "mismatch": 1.2721928312655282,
+            "no_references": null,
+            "unanchored": 0.9435526151413319
+          },
+          "unanchored_residual": 0.8646956565037159
+        }
+      }
+    },
+    {
+      "seed": 49,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.250490237519641e-10,
+        9.979652033197644e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.250490237519641e-10,
+        9.979652033197644e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.883647348795132e-09,
+            "axis": null,
+            "mismatch": 1.8093770178606127e-09,
+            "no_references": null,
+            "unanchored": 1.6801278277258798e-09
+          },
+          "unanchored_residual": 6.807853961170426e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.711166019225578e-09,
+            "axis": null,
+            "mismatch": 1.2743475558063115,
+            "no_references": null,
+            "unanchored": 0.8529563031502577
+          },
+          "unanchored_residual": 0.803088419003266
+        }
+      }
+    },
+    {
+      "seed": 50,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.74393725934798e-10,
+        9.82034015159514e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.74393725934798e-10,
+        9.82034015159514e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.442612612431097e-09,
+            "axis": null,
+            "mismatch": 2.624270749788077e-09,
+            "no_references": null,
+            "unanchored": 2.2829611929890518e-09
+          },
+          "unanchored_residual": 7.513059378366196e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 5.367147690281123e-09,
+            "axis": null,
+            "mismatch": 1.2663795875722583,
+            "no_references": null,
+            "unanchored": 0.8353216019529969
+          },
+          "unanchored_residual": 0.8383522408275763
+        }
+      }
+    },
+    {
+      "seed": 51,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.294026549985351e-10,
+        9.830152218181577e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.294026549985351e-10,
+        9.830152218181577e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.238390571905952e-09,
+            "axis": null,
+            "mismatch": 2.1415733901560134e-09,
+            "no_references": null,
+            "unanchored": 1.6898018140185684e-09
+          },
+          "unanchored_residual": 8.225804640623791e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.411377229121378e-09,
+            "axis": null,
+            "mismatch": 1.244321843201262,
+            "no_references": null,
+            "unanchored": 0.9367338492548982
+          },
+          "unanchored_residual": 0.8425211241251497
+        }
+      }
+    },
+    {
+      "seed": 52,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        6.838619151289983e-10,
+        9.908385265067918e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        6.838619151289983e-10,
+        9.908385265067918e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.1419467727157428e-09,
+            "axis": null,
+            "mismatch": 1.227969057335566e-09,
+            "no_references": null,
+            "unanchored": 1.0319055257645188e-09
+          },
+          "unanchored_residual": 1.0288818682762103e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.9053911798211694e-09,
+            "axis": null,
+            "mismatch": 1.261568734469181,
+            "no_references": null,
+            "unanchored": 0.8766424215258081
+          },
+          "unanchored_residual": 0.8486289590866594
+        }
+      }
+    },
+    {
+      "seed": 53,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.593478432070114e-10,
+        9.638905682866092e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.593478432070114e-10,
+        9.638905682866092e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.1382665731711583e-09,
+            "axis": null,
+            "mismatch": 3.231158749892958e-09,
+            "no_references": null,
+            "unanchored": 1.6165020341752203e-09
+          },
+          "unanchored_residual": 1.1151542899537082e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.9516094185941708e-09,
+            "axis": null,
+            "mismatch": 1.3073052347554015,
+            "no_references": null,
+            "unanchored": 0.8325457808344567
+          },
+          "unanchored_residual": 0.8863103921611618
+        }
+      }
+    },
+    {
+      "seed": 54,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.62568884189384e-10,
+        9.514088979668273e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.62568884189384e-10,
+        9.514088979668273e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.878127258444036e-09,
+            "axis": null,
+            "mismatch": 2.3063923182077225e-09,
+            "no_references": null,
+            "unanchored": 1.8349984496253119e-09
+          },
+          "unanchored_residual": 8.414735410395592e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.476239199900201e-09,
+            "axis": null,
+            "mismatch": 1.2442103601916372,
+            "no_references": null,
+            "unanchored": 0.8428919380151523
+          },
+          "unanchored_residual": 0.8228662433813366
+        }
+      }
+    },
+    {
+      "seed": 55,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        0.28029096406185544,
+        9.182283623409926e-10
+      ],
+      "original_maps": 0,
+      "fallback": true,
+      "loss_after": [
+        1.1230865512012446e-15,
+        9.182283623409926e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.665327457825397e-09,
+            "axis": null,
+            "mismatch": 3.4529087674017077e-09,
+            "no_references": null,
+            "unanchored": 9.05944684428066e-10
+          },
+          "unanchored_residual": 1.0586284247298006e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.5433311691459263e-09,
+            "axis": null,
+            "mismatch": 1.2883447490466602,
+            "no_references": null,
+            "unanchored": 0.9264506068411742
+          },
+          "unanchored_residual": 0.5283554180816802
+        }
+      }
+    },
+    {
+      "seed": 56,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.834976625527996e-10,
+        9.378898444284548e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.834976625527996e-10,
+        9.378898444284548e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.5435317213888935e-09,
+            "axis": null,
+            "mismatch": 1.6462065090471955e-09,
+            "no_references": null,
+            "unanchored": 1.3227951873535125e-09
+          },
+          "unanchored_residual": 7.526547924445929e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.3898791030595583e-09,
+            "axis": null,
+            "mismatch": 1.238313208547828,
+            "no_references": null,
+            "unanchored": 0.8546145600519672
+          },
+          "unanchored_residual": 0.8224419178328786
+        }
+      }
+    },
+    {
+      "seed": 57,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.734409763350943e-10,
+        9.946163638106202e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.734409763350943e-10,
+        9.946163638106202e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.4387103564190795e-09,
+            "axis": null,
+            "mismatch": 1.0935902866045853e-09,
+            "no_references": null,
+            "unanchored": 1.1315838653750154e-09
+          },
+          "unanchored_residual": 6.62143536835903e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.6189032750112574e-09,
+            "axis": null,
+            "mismatch": 1.2318979139443262,
+            "no_references": null,
+            "unanchored": 0.8421604487795059
+          },
+          "unanchored_residual": 0.8743598685612547
+        }
+      }
+    },
+    {
+      "seed": 58,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        3.296244610143159e-08,
+        9.795768434883956e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        3.296244610143159e-08,
+        9.795768434883956e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 4.598649639230235e-08,
+            "axis": null,
+            "mismatch": 4.5015724938573646e-08,
+            "no_references": null,
+            "unanchored": 3.271170450695066e-08
+          },
+          "unanchored_residual": 2.9144043547090577e-08
+        },
+        "x": {
+          "scores": {
+            "anchor": 7.146933859248606e-08,
+            "axis": null,
+            "mismatch": 1.291551292917619,
+            "no_references": null,
+            "unanchored": 1.068306021289386
+          },
+          "unanchored_residual": 0.7567149859888884
+        }
+      }
+    },
+    {
+      "seed": 59,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.723918267693699e-10,
+        7.333594073447077e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.723918267693699e-10,
+        7.333594073447077e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.7785390409558438e-09,
+            "axis": null,
+            "mismatch": 1.7354632722736705e-09,
+            "no_references": null,
+            "unanchored": 1.7125122214337508e-09
+          },
+          "unanchored_residual": 6.469262526133285e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.0592230517779097e-09,
+            "axis": null,
+            "mismatch": 1.2604486637965422,
+            "no_references": null,
+            "unanchored": 0.8258122938982806
+          },
+          "unanchored_residual": 0.862875091550451
+        }
+      }
+    },
+    {
+      "seed": 60,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.230543843821937e-10,
+        9.98081365092024e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.230543843821937e-10,
+        9.98081365092024e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.6792499679156267e-09,
+            "axis": null,
+            "mismatch": 1.6425789681124722e-09,
+            "no_references": null,
+            "unanchored": 1.3510852631813808e-09
+          },
+          "unanchored_residual": 6.662053366490747e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.3676778271350175e-09,
+            "axis": null,
+            "mismatch": 1.2690709479395825,
+            "no_references": null,
+            "unanchored": 0.8588171476599816
+          },
+          "unanchored_residual": 0.8494854975660528
+        }
+      }
+    },
+    {
+      "seed": 61,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.264910438227434e-10,
+        9.578141555158352e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.264910438227434e-10,
+        9.578141555158352e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 5.012723201399964e-10,
+            "axis": null,
+            "mismatch": 1.0308590011915543e-09,
+            "no_references": null,
+            "unanchored": 6.087577881735455e-10
+          },
+          "unanchored_residual": 5.477823499150441e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 7.264905450763254e-10,
+            "axis": null,
+            "mismatch": 1.2273335166243513,
+            "no_references": null,
+            "unanchored": 0.8459028125509048
+          },
+          "unanchored_residual": 0.8296914568884837
+        }
+      }
+    },
+    {
+      "seed": 62,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.951742173818604e-10,
+        9.667030532292533e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.951742173818604e-10,
+        9.667030532292533e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.878450451965546e-09,
+            "axis": null,
+            "mismatch": 1.5178588771134136e-09,
+            "no_references": null,
+            "unanchored": 1.4518689449041405e-09
+          },
+          "unanchored_residual": 7.060730735471926e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.555326424932288e-09,
+            "axis": null,
+            "mismatch": 1.2577155708696353,
+            "no_references": null,
+            "unanchored": 0.8785588795687801
+          },
+          "unanchored_residual": 0.8313607386532282
+        }
+      }
+    },
+    {
+      "seed": 63,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.568146055937714e-10,
+        9.357139400458e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.568146055937714e-10,
+        9.357139400458e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.9728220415036903e-09,
+            "axis": null,
+            "mismatch": 3.2696415383175148e-09,
+            "no_references": null,
+            "unanchored": 2.456748699873833e-09
+          },
+          "unanchored_residual": 7.71175081164634e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.5851516468098997e-09,
+            "axis": null,
+            "mismatch": 1.2932699593883945,
+            "no_references": null,
+            "unanchored": 0.8533422911688442
+          },
+          "unanchored_residual": 0.8508157589780506
+        }
+      }
+    },
+    {
+      "seed": 64,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.840316422766776e-10,
+        9.920994541871793e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.840316422766776e-10,
+        9.920994541871793e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.966194230459924e-09,
+            "axis": null,
+            "mismatch": 1.876218014326341e-09,
+            "no_references": null,
+            "unanchored": 1.332015947462573e-09
+          },
+          "unanchored_residual": 1.2359343364249262e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.5935315689832605e-09,
+            "axis": null,
+            "mismatch": 1.2702252682276185,
+            "no_references": null,
+            "unanchored": 0.8178456865588204
+          },
+          "unanchored_residual": 0.8765001060776073
+        }
+      }
+    },
+    {
+      "seed": 65,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.817108286487106e-10,
+        9.92450445166689e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.817108286487106e-10,
+        9.92450445166689e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.9266955602819078e-09,
+            "axis": null,
+            "mismatch": 2.09093160865448e-09,
+            "no_references": null,
+            "unanchored": 1.8985741257785077e-09
+          },
+          "unanchored_residual": 5.329484118668426e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.1786045772556083e-09,
+            "axis": null,
+            "mismatch": 1.2617716066674058,
+            "no_references": null,
+            "unanchored": 0.844060243194218
+          },
+          "unanchored_residual": 0.8502736779551961
+        }
+      }
+    },
+    {
+      "seed": 66,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.686724455122287e-10,
+        4.4906540769231783e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.686724455122287e-10,
+        4.4906540769231783e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.2644792978944888e-09,
+            "axis": null,
+            "mismatch": 1.5866069551661811e-09,
+            "no_references": null,
+            "unanchored": 1.0023853022706336e-09
+          },
+          "unanchored_residual": 1.1770915669671682e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.3313744575865067e-09,
+            "axis": null,
+            "mismatch": 1.3211330421537977,
+            "no_references": null,
+            "unanchored": 0.9357717725132771
+          },
+          "unanchored_residual": 0.8563089719080406
+        }
+      }
+    },
+    {
+      "seed": 67,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.234618029737407e-10,
+        9.90517120335694e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.234618029737407e-10,
+        9.90517120335694e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.0053720356196092e-09,
+            "axis": null,
+            "mismatch": 9.90918673200099e-10,
+            "no_references": null,
+            "unanchored": 7.687624100566371e-10
+          },
+          "unanchored_residual": 7.698710201452262e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.0737428140073305e-09,
+            "axis": null,
+            "mismatch": 1.2848730884372401,
+            "no_references": null,
+            "unanchored": 0.8780965207437181
+          },
+          "unanchored_residual": 0.858311194292079
+        }
+      }
+    },
+    {
+      "seed": 68,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.738990385436108e-10,
+        9.476551889391455e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.738990385436108e-10,
+        9.476551889391455e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.5178735069823187e-09,
+            "axis": null,
+            "mismatch": 1.5394662503793478e-09,
+            "no_references": null,
+            "unanchored": 1.2617294081620148e-09
+          },
+          "unanchored_residual": 7.029644904202769e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.937204389277108e-09,
+            "axis": null,
+            "mismatch": 1.2899910180686782,
+            "no_references": null,
+            "unanchored": 0.9059168926641626
+          },
+          "unanchored_residual": 0.8005504408448004
+        }
+      }
+    },
+    {
+      "seed": 69,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.436121044031885e-10,
+        9.610464112012931e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.436121044031885e-10,
+        9.610464112012931e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.8132731939158172e-09,
+            "axis": null,
+            "mismatch": 1.6363265195915087e-09,
+            "no_references": null,
+            "unanchored": 1.4025058436876678e-09
+          },
+          "unanchored_residual": 1.1574192240670766e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.201136553005993e-09,
+            "axis": null,
+            "mismatch": 1.284135607589662,
+            "no_references": null,
+            "unanchored": 0.8682946001438333
+          },
+          "unanchored_residual": 0.8826867214281311
+        }
+      }
+    },
+    {
+      "seed": 70,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.704048320402998e-10,
+        9.74755737534499e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.704048320402998e-10,
+        9.74755737534499e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.065669500501066e-09,
+            "axis": null,
+            "mismatch": 1.8206528404864727e-09,
+            "no_references": null,
+            "unanchored": 1.6284123014065963e-09
+          },
+          "unanchored_residual": 7.695191097799768e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.958566631373375e-09,
+            "axis": null,
+            "mismatch": 1.302935827782613,
+            "no_references": null,
+            "unanchored": 0.8774770812990501
+          },
+          "unanchored_residual": 0.850199576149773
+        }
+      }
+    },
+    {
+      "seed": 71,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.636999865048706e-10,
+        9.736468898521862e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.636999865048706e-10,
+        9.736468898521862e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.4836823579992734e-09,
+            "axis": null,
+            "mismatch": 1.5799599362061598e-09,
+            "no_references": null,
+            "unanchored": 1.5734160599357363e-09
+          },
+          "unanchored_residual": 7.383733790368195e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.5751323238735333e-09,
+            "axis": null,
+            "mismatch": 1.234296895443809,
+            "no_references": null,
+            "unanchored": 0.8429424220731254
+          },
+          "unanchored_residual": 0.8175582952754991
+        }
+      }
+    },
+    {
+      "seed": 72,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.561779514541242e-10,
+        9.98216642269097e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.561779514541242e-10,
+        9.98216642269097e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.5893132794610537e-09,
+            "axis": null,
+            "mismatch": 1.4929502473982438e-09,
+            "no_references": null,
+            "unanchored": 1.5166136721481781e-09
+          },
+          "unanchored_residual": 8.912977616462638e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.3277600746753036e-09,
+            "axis": null,
+            "mismatch": 1.3001587910579173,
+            "no_references": null,
+            "unanchored": 0.9889984440087259
+          },
+          "unanchored_residual": 0.838856768430344
+        }
+      }
+    },
+    {
+      "seed": 73,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.802322050883742e-10,
+        8.141205963676493e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.802322050883742e-10,
+        8.141205963676493e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 8.868106072784103e-10,
+            "axis": null,
+            "mismatch": 9.63385746033625e-10,
+            "no_references": null,
+            "unanchored": 9.589097797085375e-10
+          },
+          "unanchored_residual": 7.346624248488329e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.067134376151237e-09,
+            "axis": null,
+            "mismatch": 1.3097528469081543,
+            "no_references": null,
+            "unanchored": 0.9005234557143795
+          },
+          "unanchored_residual": 0.7703507086157658
+        }
+      }
+    },
+    {
+      "seed": 74,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        4.768291217484221e-10,
+        8.388069936466048e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        4.768291217484221e-10,
+        8.388069936466048e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.6190339763569918e-09,
+            "axis": null,
+            "mismatch": 1.452646245268031e-09,
+            "no_references": null,
+            "unanchored": 1.1954449542974358e-09
+          },
+          "unanchored_residual": 7.931819943813779e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.4206075569922376e-09,
+            "axis": null,
+            "mismatch": 1.2507283719252316,
+            "no_references": null,
+            "unanchored": 0.9028325421120946
+          },
+          "unanchored_residual": 0.577082064576328
+        }
+      }
+    },
+    {
+      "seed": 75,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.826131446060799e-10,
+        9.660545830241985e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.826131446060799e-10,
+        9.660545830241985e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.4389882573998257e-09,
+            "axis": null,
+            "mismatch": 2.0176054674680253e-09,
+            "no_references": null,
+            "unanchored": 1.3802427939960816e-09
+          },
+          "unanchored_residual": 1.3029538440553591e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.292056089497189e-09,
+            "axis": null,
+            "mismatch": 1.2599116898952991,
+            "no_references": null,
+            "unanchored": 0.8881204032544275
+          },
+          "unanchored_residual": 0.8614276263662709
+        }
+      }
+    },
+    {
+      "seed": 76,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.541473841039592e-10,
+        9.365464838100002e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.541473841039592e-10,
+        9.365464838100002e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.7301044090287266e-09,
+            "axis": null,
+            "mismatch": 1.5548455347252246e-09,
+            "no_references": null,
+            "unanchored": 1.5189732272958123e-09
+          },
+          "unanchored_residual": 7.791406361234114e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 5.167651796616314e-09,
+            "axis": null,
+            "mismatch": 1.2958262207017095,
+            "no_references": null,
+            "unanchored": 0.8764345122504014
+          },
+          "unanchored_residual": 0.865783697531044
+        }
+      }
+    },
+    {
+      "seed": 77,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.304192698531293e-10,
+        9.897317676684482e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.304192698531293e-10,
+        9.897317676684482e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.2032383192483635e-09,
+            "axis": null,
+            "mismatch": 4.2479787577526925e-09,
+            "no_references": null,
+            "unanchored": 2.1062193763648807e-09
+          },
+          "unanchored_residual": 1.5422329741864822e-09
+        },
+        "x": {
+          "scores": {
+            "anchor": 9.134931985659165e-09,
+            "axis": null,
+            "mismatch": 1.2919631445993014,
+            "no_references": null,
+            "unanchored": 0.9559908284906441
+          },
+          "unanchored_residual": 0.8966007320428105
+        }
+      }
+    },
+    {
+      "seed": 78,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.962218373509088e-10,
+        9.610694927369383e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.962218373509088e-10,
+        9.610694927369383e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.3010955276652964e-09,
+            "axis": null,
+            "mismatch": 2.081545025743585e-09,
+            "no_references": null,
+            "unanchored": 2.06874149939704e-09
+          },
+          "unanchored_residual": 8.002520408856975e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 5.789657772964198e-09,
+            "axis": null,
+            "mismatch": 1.2485021106175076,
+            "no_references": null,
+            "unanchored": 0.8376724453386761
+          },
+          "unanchored_residual": 0.7072819839118178
+        }
+      }
+    },
+    {
+      "seed": 79,
+      "axes": [
+        2,
+        2,
+        2
+      ],
+      "loss_before": [
+        9.48703240496256e-10,
+        9.629451707065302e-10
+      ],
+      "original_maps": 3,
+      "fallback": false,
+      "loss_after": [
+        9.48703240496256e-10,
+        9.629451707065302e-10
+      ],
+      "maps": 3,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.4820457251558367e-09,
+            "axis": null,
+            "mismatch": 2.5138240191819395e-09,
+            "no_references": null,
+            "unanchored": 2.104906490597666e-09
+          },
+          "unanchored_residual": 6.662937041979116e-10
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.0058262720189146e-09,
+            "axis": null,
+            "mismatch": 1.2540140715679116,
+            "no_references": null,
+            "unanchored": 0.9034446362773354
+          },
+          "unanchored_residual": 0.7427449838632851
+        }
+      }
+    }
+  ],
+  "mixed_axis_repair": [
+    {
+      "seed": 20,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.782679758755208e-10,
+        9.809801754629386e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.782679758755208e-10,
+        9.809801754629386e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.146644213324396e-09,
+            "axis": 3.1466442328345807e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.1466442286702735e-09
+          },
+          "unanchored_residual": 4.586777212688583e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.9871774513056724e-09,
+            "axis": 2.9871775049229402e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 2.9871776011197487e-09
+          },
+          "unanchored_residual": 4.407571348350292e-16
+        }
+      }
+    },
+    {
+      "seed": 21,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.570657738596788e-10,
+        9.10092828973757e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.570657738596788e-10,
+        9.10092828973757e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.5306722742629395e-09,
+            "axis": 3.5306721248694556e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.5306723838636713e-09
+          },
+          "unanchored_residual": 2.1265233083685894e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.2672720734676675e-09,
+            "axis": 4.267272158553377e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.26727225572007e-09
+          },
+          "unanchored_residual": 3.7887978532799386e-16
+        }
+      }
+    },
+    {
+      "seed": 22,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.982918262766021e-10,
+        9.458428188086408e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.982918262766021e-10,
+        9.458428188086408e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.396782830581546e-09,
+            "axis": 2.3967828552074144e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 2.3967828571423983e-09
+          },
+          "unanchored_residual": 4.858964127920909e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.737871711227856e-09,
+            "axis": 3.737871665822775e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.737871703158146e-09
+          },
+          "unanchored_residual": 5.622766053428602e-16
+        }
+      }
+    },
+    {
+      "seed": 23,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.569783274045158e-10,
+        9.458438145540833e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.569783274045158e-10,
+        9.458438145540833e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.616897267493374e-09,
+            "axis": 3.616897361436274e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.6168971935941393e-09
+          },
+          "unanchored_residual": 3.526820107509025e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 5.580932943268468e-09,
+            "axis": 5.5809330124282446e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 5.580932998758547e-09
+          },
+          "unanchored_residual": 4.704595002919433e-16
+        }
+      }
+    },
+    {
+      "seed": 24,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.797221212024852e-10,
+        9.490384325252413e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.797221212024852e-10,
+        9.490384325252413e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.256310718791053e-09,
+            "axis": 3.256310794690862e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.2563106522334254e-09
+          },
+          "unanchored_residual": 4.901802336939778e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.5210018989789185e-09,
+            "axis": 4.521001914618044e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.5210019916759725e-09
+          },
+          "unanchored_residual": 5.030193886064105e-16
+        }
+      }
+    },
+    {
+      "seed": 25,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.949152550689982e-10,
+        9.930584801305766e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.949152550689982e-10,
+        9.930584801305766e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 9.59473684599221e-10,
+            "axis": 9.594736844127435e-10,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 9.594737212176763e-10
+          },
+          "unanchored_residual": 2.8220601788163925e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.4460831094923918e-09,
+            "axis": 1.4460831573942552e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.4460832510428051e-09
+          },
+          "unanchored_residual": 3.2031274648295666e-16
+        }
+      }
+    },
+    {
+      "seed": 26,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.587445593521207e-10,
+        9.301342283646266e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.587445593521207e-10,
+        9.301342283646266e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.318318309671738e-09,
+            "axis": 2.3183184095499964e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 2.3183182338362603e-09
+          },
+          "unanchored_residual": 4.3364822514886686e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.3878852674489165e-09,
+            "axis": 3.387885250104478e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.3878852103644317e-09
+          },
+          "unanchored_residual": 4.1899390622925707e-16
+        }
+      }
+    },
+    {
+      "seed": 27,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.56550636592894e-10,
+        9.883316095071414e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.56550636592894e-10,
+        9.883316095071414e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 4.905977884030107e-09,
+            "axis": 4.905977972812633e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.905977852926117e-09
+          },
+          "unanchored_residual": 3.211045012340609e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 7.476371181441291e-09,
+            "axis": 7.476371163668609e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 7.476370986250875e-09
+          },
+          "unanchored_residual": 3.617737966904463e-16
+        }
+      }
+    },
+    {
+      "seed": 28,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.255682053346906e-10,
+        9.55820566009307e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.255682053346906e-10,
+        9.55820566009307e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.6470735150958196e-09,
+            "axis": 1.647073434455878e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.6470732692464305e-09
+          },
+          "unanchored_residual": 6.331488760697554e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.9525246860374924e-09,
+            "axis": 1.952524487601745e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.9525243609852132e-09
+          },
+          "unanchored_residual": 5.736498269267285e-16
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.991376721253065e-10,
+        9.717479349636813e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.991376721253065e-10,
+        9.717479349636813e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.1152459382210544e-09,
+            "axis": 1.1152459206055831e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.115245742470884e-09
+          },
+          "unanchored_residual": 4.536946650173958e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.2916591489126709e-09,
+            "axis": 1.2916591257918176e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.2916589957061743e-09
+          },
+          "unanchored_residual": 6.892705074665541e-16
+        }
+      }
+    },
+    {
+      "seed": 30,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.727953671500682e-10,
+        9.815441615809432e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.727953671500682e-10,
+        9.815441615809432e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.6677956421405352e-09,
+            "axis": 2.667795663365682e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 2.6677956799531167e-09
+          },
+          "unanchored_residual": 2.9846434621807315e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.5742643736255048e-09,
+            "axis": 3.574264367337244e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.5742643167553636e-09
+          },
+          "unanchored_residual": 5.229016238173389e-16
+        }
+      }
+    },
+    {
+      "seed": 31,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.955056334036058e-10,
+        9.664035374638414e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.955056334036058e-10,
+        9.664035374638414e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.3524445749228566e-09,
+            "axis": 3.3524446341322393e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.3524448084043047e-09
+          },
+          "unanchored_residual": 3.8178754830944843e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 6.135876658107374e-09,
+            "axis": 6.135876630608329e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 6.135876673551718e-09
+          },
+          "unanchored_residual": 4.2755415872526616e-16
+        }
+      }
+    },
+    {
+      "seed": 32,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.973035701194892e-10,
+        8.670010201695163e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.973035701194892e-10,
+        8.670010201695163e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.1147025098912865e-09,
+            "axis": 2.1147025627629383e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 2.114702767519533e-09
+          },
+          "unanchored_residual": 3.68747575796406e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.938293481275286e-09,
+            "axis": 4.938293487390428e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.938293650773224e-09
+          },
+          "unanchored_residual": 2.798711025297969e-16
+        }
+      }
+    },
+    {
+      "seed": 33,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.82739363513232e-10,
+        9.42181148318856e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.82739363513232e-10,
+        9.42181148318856e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.2511708171950007e-09,
+            "axis": 3.2511707154704553e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.2511703065978487e-09
+          },
+          "unanchored_residual": 6.513450188604665e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.7162942066092644e-09,
+            "axis": 3.7162942126687106e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.716294030102674e-09
+          },
+          "unanchored_residual": 5.395743316623459e-16
+        }
+      }
+    },
+    {
+      "seed": 34,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.233203712692109e-10,
+        9.635019585889052e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.233203712692109e-10,
+        9.635019585889052e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 2.5143640649211695e-09,
+            "axis": 2.514364149846886e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 2.5143641190733316e-09
+          },
+          "unanchored_residual": 6.79575663088682e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 3.176788863577132e-09,
+            "axis": 3.1767890192157678e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.1767891201743895e-09
+          },
+          "unanchored_residual": 5.345364613789468e-16
+        }
+      }
+    },
+    {
+      "seed": 35,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        0.27350142212226486,
+        8.315953758821593e-10
+      ],
+      "original_maps": 0,
+      "fallback": true,
+      "loss_after": [
+        1.5471573726788115e-15,
+        8.315953758821593e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 4.502171703321422e-09,
+            "axis": 4.502171705975584e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.502171594536387e-09
+          },
+          "unanchored_residual": 4.3660633328256686e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.884340067056776e-09,
+            "axis": 4.884340093330939e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.884340007631822e-09
+          },
+          "unanchored_residual": 2.6944494062484917e-16
+        }
+      }
+    },
+    {
+      "seed": 36,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.962406555604146e-10,
+        9.574339748960522e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.962406555604146e-10,
+        9.574339748960522e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 3.626681059136244e-09,
+            "axis": 3.626681042337449e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 3.6266810283492924e-09
+          },
+          "unanchored_residual": 3.8420307619110557e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.327410036239445e-09,
+            "axis": 4.327410044409147e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.327409894694359e-09
+          },
+          "unanchored_residual": 4.829850407232939e-16
+        }
+      }
+    },
+    {
+      "seed": 37,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.783831626941805e-10,
+        9.477897607385878e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.783831626941805e-10,
+        9.477897607385878e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.2864140980825928e-09,
+            "axis": 1.2864141140183466e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.286414095457413e-09
+          },
+          "unanchored_residual": 4.1503014258505433e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 2.4087225494754053e-09,
+            "axis": 2.408722482079531e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 2.4087225791126964e-09
+          },
+          "unanchored_residual": 3.117991187386242e-16
+        }
+      }
+    },
+    {
+      "seed": 38,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.779955103095328e-10,
+        9.7363227303993e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.779955103095328e-10,
+        9.7363227303993e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 1.1624295777911987e-09,
+            "axis": 1.1624295611540472e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.1624296897871364e-09
+          },
+          "unanchored_residual": 2.6683412133227423e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 1.999906116131434e-09,
+            "axis": 1.999906139357666e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 1.99990630357666e-09
+          },
+          "unanchored_residual": 2.297359658947907e-16
+        }
+      }
+    },
+    {
+      "seed": 39,
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "loss_before": [
+        9.902883690559355e-10,
+        9.706292628997358e-10
+      ],
+      "original_maps": 1,
+      "fallback": false,
+      "loss_after": [
+        9.902883690559355e-10,
+        9.706292628997358e-10
+      ],
+      "maps": 1,
+      "targets": {
+        "z": {
+          "scores": {
+            "anchor": 5.129901403941266e-09,
+            "axis": 5.129901327771191e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 5.129901416703913e-09
+          },
+          "unanchored_residual": 1.3079977569701427e-16
+        },
+        "x": {
+          "scores": {
+            "anchor": 4.6889157599058645e-09,
+            "axis": 4.688915809888142e-09,
+            "mismatch": null,
+            "no_references": null,
+            "unanchored": 4.6889156084806165e-09
+          },
+          "unanchored_residual": 2.6049514427197376e-16
+        }
+      }
+    }
+  ]
+}
