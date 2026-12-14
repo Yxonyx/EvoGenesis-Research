@@ -4,6 +4,12 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Which recipient layers help? · Experiment 022
+
+On four-way digit recognition, using both layers reached **88.42%**, compared with **89.11%** for the first layer and **80.65%** for the second. The first layer alone also led on parity. Reconstructing pixels from the first layer and running the donor encoder scored higher still. We are closing this line of concatenation tests.
+
+[Paired comparisons and research decision](docs/layer-transfer.md) · [Protocol](docs/protocol-022.md) · [Data](results/layer_transfer.json)
+
 ## Deeper networks · Experiment 021
 
 Reconstructing the image and running the donor encoder beat a direct feature bridge in both transfer directions. Across directions the bridge scored **78.60% on digit identity and 84.85% on parity**. Clipped pixel reconstruction scored 80.22% and 86.34%. The bridge missed its prespecified thresholds.
@@ -121,15 +127,16 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m pip install scikit-learn==1.10.0
-python experiments/deep_transfer.py
+python experiments/layer_transfer.py
 ```
 
-The script regenerates results/deep_transfer.json. Numerical details may vary across machines.
+The script regenerates results/layer_transfer.json. Numerical details may vary across machines.
 
 ## Experiment index
 
 | Study | Question | Outcome |
 |---|---|---|
+| [022](docs/layer-transfer.md) | Does concatenating both layers help? | It beat the second layer alone but trailed the first. |
 | [021](docs/deep-transfer.md) | Does deeper alignment beat pixel reconstruction? | Both pixel variants scored higher in all four comparisons. |
 | [020](docs/future-heads.md) | Can a frozen bridge carry later heads? | Yes on digits. Pixel reconstruction explains the bridge. |
 | [019](docs/trained.md) | Does a learned alignment beat direct score regression? | Both gave identical classifications with ordinary recipient calibration. |
@@ -146,4 +153,4 @@ The script regenerates results/deep_transfer.json. Numerical details may vary ac
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is how much information about new digits survives from the first to the second recipient layer.
+An open question is how these methods compare at equal inference cost.

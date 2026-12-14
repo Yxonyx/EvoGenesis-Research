@@ -112,3 +112,7 @@ with np.load("future-heads.npz", allow_pickle=False) as model:
 ## Deeper networks · 021
 
 Using the same digit dependencies, run `python experiments/deep_transfer.py` from the repository root. This trains both encoders and future heads for all 40 splits and writes the paired records and summary to `results/deep_transfer.json`. It does not read earlier experiment results.
+
+## Recipient layers · 022
+
+Run `python experiments/layer_transfer.py` with the digit dependencies above. The script trains both networks on each of 40 splits, then writes per-direction summaries and paired records to `results/layer_transfer.json`.
