@@ -17,14 +17,16 @@ def logits(h, head):
     return h @ head[0] + head[1]
 
 
-def train(x, y, rng, classes=5):
+def train(x, y, rng, classes=5, *, deep=False):
     params = [
         rng.normal(size=(64, 64)) / np.sqrt(32),
         np.zeros(64),
         rng.normal(size=(64, classes)) / 8,
         np.zeros(classes),
     ]
-    initial = [v.copy() for v in params[:2]]
+    if deep:
+        params[2:2] = [rng.normal(size=(64, 64)) / np.sqrt(32), np.zeros(64)]
+    initial = [v.copy() for v in params[:-2]]
     m = [np.zeros_like(v) for v in params]
     v2 = [np.zeros_like(v) for v in params]
     step = 0
@@ -33,13 +35,20 @@ def train(x, y, rng, classes=5):
         for start in range(0, len(x), 64):
             idx = order[start : start + 64]
             h = hidden(x[idx], params[:2])
-            z = logits(h, params[2:])
+            if deep:
+                first = h
+                h = hidden(first, params[2:4])
+            z = logits(h, params[-2:])
             p = np.exp(z - z.max(axis=1, keepdims=True))
             p /= p.sum(axis=1, keepdims=True)
             p[np.arange(len(idx)), y[idx]] -= 1
             p /= len(idx)
-            dh = (p @ params[2].T) * (h > 0)
-            grads = [x[idx].T @ dh, dh.sum(0), h.T @ p, p.sum(0)]
+            dh = (p @ params[-2].T) * (h > 0)
+            grads = [h.T @ p, p.sum(0)]
+            if deep:
+                grads[:0] = [first.T @ dh, dh.sum(0)]
+                dh = (dh @ params[2].T) * (first > 0)
+            grads[:0] = [x[idx].T @ dh, dh.sum(0)]
             step += 1
             for i, grad in enumerate(grads):
                 m[i] = 0.9 * m[i] + 0.1 * grad
@@ -49,7 +58,7 @@ def train(x, y, rng, classes=5):
                     * (m[i] / (1 - 0.9**step))
                     / (np.sqrt(v2[i] / (1 - 0.999**step)) + 1e-8)
                 )
-    return params[:2], params[2:], initial
+    return params[:-2], params[-2:], initial
 
 
 def ridge_map(a, b):
