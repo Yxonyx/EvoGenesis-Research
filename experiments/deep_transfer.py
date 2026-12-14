@@ -30,7 +30,7 @@ def calibrate(x, recipient, initial, donor, rng):
     return maps
 
 
-def prepare(seed, x, y):
+def prepare(seed, x, y, fit=calibrate):
     streams = [np.random.default_rng(s) for s in np.random.SeedSequence(seed).spawn(9)]
     parts = partition(y, streams[0])
     models = [
@@ -38,7 +38,7 @@ def prepare(seed, x, y):
         for j, (t, _, _) in enumerate(parts[:2])
     ]
     maps = [
-        calibrate(
+        fit(
             x[parts[1 - i][1]],
             models[1 - i][0],
             models[1 - i][2],
