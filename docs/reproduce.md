@@ -116,3 +116,7 @@ Using the same digit dependencies, run `python experiments/deep_transfer.py` fro
 ## Recipient layers · 022
 
 Run `python experiments/layer_transfer.py` with the digit dependencies above. The script trains both networks on each of 40 splits, then writes per-direction summaries and paired records to `results/layer_transfer.json`.
+
+## Sequential handoffs · 023
+
+Run `python experiments/lineage.py` with the digit dependencies above. The script writes `results/lineage.json` with both-world summary statistics by handoff and by seed. The two score columns in the implementation are independent experimental worlds. Each chain sends only one column.

@@ -4,6 +4,12 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Five handoffs and one reversed rule · Experiment 023
+
+Five learners each received a different binary digit rule. A sixth learned only from a shared vector of 200 scores. The proposed correction method reached **61.64%** overall accuracy. A running mean of independent predictions reached **73.11%**. Reversing the earliest rule also changed 25.42% of the mean method's predictions on unrelated pairs.
+
+[Prior work](docs/lineage-review.md) · [Results and controls](docs/lineage.md) · [Protocol](docs/protocol-023.md) · [Data](results/lineage.json)
+
 ## Which recipient layers help? · Experiment 022
 
 On four-way digit recognition, using both layers reached **88.42%**, compared with **89.11%** for the first layer and **80.65%** for the second. The first layer alone also led on parity. Reconstructing pixels from the first layer and running the donor encoder scored higher still. We are closing this line of concatenation tests.
@@ -127,15 +133,16 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m pip install scikit-learn==1.10.0
-python experiments/layer_transfer.py
+python experiments/lineage.py
 ```
 
-The script regenerates results/layer_transfer.json. Numerical details may vary across machines.
+The script regenerates results/lineage.json. Numerical details may vary across machines.
 
 ## Experiment index
 
 | Study | Question | Outcome |
 |---|---|---|
+| [023](docs/lineage.md) | Does sending only corrections preserve early rules? | Independent averaging retained the first rule better, with side effects on other pairs. |
 | [022](docs/layer-transfer.md) | Does concatenating both layers help? | It beat the second layer alone but trailed the first. |
 | [021](docs/deep-transfer.md) | Does deeper alignment beat pixel reconstruction? | Both pixel variants scored higher in all four comparisons. |
 | [020](docs/future-heads.md) | Can a frozen bridge carry later heads? | Yes on digits. Pixel reconstruction explains the bridge. |
@@ -153,4 +160,4 @@ The script regenerates results/layer_transfer.json. Numerical details may vary a
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-An open question is how these methods compare at equal inference cost.
+An open question is whether a fixed-size message can preserve early rules while limiting changes on unrelated inputs.
