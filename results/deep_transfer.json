@@ -1,0 +1,2934 @@
+{
+  "summary": {
+    "0": {
+      "rmse": 0.2086918537988915,
+      "first_error": 6.488143355909415e-13,
+      "unchanged": 40,
+      "identity": {
+        "primary": 0.8110416666666668,
+        "pixels": 0.8200000000000001,
+        "clipped": 0.8212499999999998,
+        "first": 0.8110416666666668,
+        "direct": 0.25250000000000006,
+        "donor": 0.9654166666666665,
+        "random": 0.7060416666666667,
+        "shuffle": 0.2589583333333333
+      },
+      "identity_paired": {
+        "pixels": {
+          "gain": -0.008958333333333336,
+          "wins": 12,
+          "losses": 24,
+          "disagreement": 0.0825
+        },
+        "clipped": {
+          "gain": -0.01020833333333333,
+          "wins": 12,
+          "losses": 23,
+          "disagreement": 0.09666666666666666
+        },
+        "random": {
+          "gain": 0.10500000000000001,
+          "wins": 34,
+          "losses": 6
+        }
+      },
+      "parity": {
+        "primary": 0.86625,
+        "pixels": 0.8789583333333333,
+        "clipped": 0.8785416666666667,
+        "first": 0.86625,
+        "direct": 0.49083333333333334,
+        "donor": 0.9710416666666667,
+        "random": 0.805,
+        "shuffle": 0.4914583333333334
+      },
+      "parity_paired": {
+        "pixels": {
+          "gain": -0.012708333333333332,
+          "wins": 10,
+          "losses": 25,
+          "disagreement": 0.053125
+        },
+        "clipped": {
+          "gain": -0.012291666666666678,
+          "wins": 12,
+          "losses": 23,
+          "disagreement": 0.063125
+        },
+        "random": {
+          "gain": 0.061250000000000006,
+          "wins": 32,
+          "losses": 5
+        }
+      },
+      "passed": false
+    },
+    "1": {
+      "rmse": 0.2268325844331449,
+      "first_error": 5.311306949806749e-13,
+      "unchanged": 40,
+      "identity": {
+        "primary": 0.7610416666666666,
+        "pixels": 0.7820833333333335,
+        "clipped": 0.7831250000000001,
+        "first": 0.7610416666666666,
+        "direct": 0.24499999999999997,
+        "donor": 0.9604166666666668,
+        "random": 0.6308333333333334,
+        "shuffle": 0.2625
+      },
+      "identity_paired": {
+        "pixels": {
+          "gain": -0.02104166666666668,
+          "wins": 11,
+          "losses": 26,
+          "disagreement": 0.08875
+        },
+        "clipped": {
+          "gain": -0.022083333333333344,
+          "wins": 10,
+          "losses": 27,
+          "disagreement": 0.11395833333333334
+        },
+        "random": {
+          "gain": 0.13020833333333331,
+          "wins": 33,
+          "losses": 6
+        }
+      },
+      "parity": {
+        "primary": 0.8308333333333333,
+        "pixels": 0.843125,
+        "clipped": 0.8483333333333334,
+        "first": 0.8308333333333333,
+        "direct": 0.4883333333333334,
+        "donor": 0.9720833333333332,
+        "random": 0.7677083333333334,
+        "shuffle": 0.5120833333333333
+      },
+      "parity_paired": {
+        "pixels": {
+          "gain": -0.012291666666666664,
+          "wins": 11,
+          "losses": 22,
+          "disagreement": 0.06187499999999999
+        },
+        "clipped": {
+          "gain": -0.017499999999999998,
+          "wins": 12,
+          "losses": 23,
+          "disagreement": 0.07166666666666667
+        },
+        "random": {
+          "gain": 0.063125,
+          "wins": 26,
+          "losses": 12
+        }
+      },
+      "passed": false
+    }
+  },
+  "runs": [
+    {
+      "seed": 780,
+      "donor_group": 0,
+      "rmse": 0.19188891799121868,
+      "first_error": 1.9562129693895258e-13,
+      "identity": {
+        "primary": 0.85,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8416666666666667,
+        "first": 0.85,
+        "direct": 0.24166666666666667,
+        "donor": 0.9583333333333334,
+        "random": 0.6583333333333333,
+        "shuffle": 0.15833333333333333
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.9166666666666666,
+        "pixels": 0.9333333333333333,
+        "clipped": 0.9166666666666666,
+        "first": 0.9166666666666666,
+        "direct": 0.5,
+        "donor": 0.9416666666666667,
+        "random": 0.7666666666666667,
+        "shuffle": 0.5416666666666666
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 780,
+      "donor_group": 1,
+      "rmse": 0.2240693902080089,
+      "first_error": 3.5371705564557487e-13,
+      "identity": {
+        "primary": 0.825,
+        "pixels": 0.8083333333333333,
+        "clipped": 0.825,
+        "first": 0.825,
+        "direct": 0.36666666666666664,
+        "donor": 0.9666666666666667,
+        "random": 0.6166666666666667,
+        "shuffle": 0.23333333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.1
+      },
+      "parity": {
+        "primary": 0.9416666666666667,
+        "pixels": 0.95,
+        "clipped": 0.9416666666666667,
+        "first": 0.9416666666666667,
+        "direct": 0.5,
+        "donor": 0.9833333333333333,
+        "random": 0.8083333333333333,
+        "shuffle": 0.575
+      },
+      "parity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 781,
+      "donor_group": 0,
+      "rmse": 0.216446927252198,
+      "first_error": 2.97983859809392e-13,
+      "identity": {
+        "primary": 0.9,
+        "pixels": 0.9166666666666666,
+        "clipped": 0.9,
+        "first": 0.9,
+        "direct": 0.30833333333333335,
+        "donor": 0.9833333333333333,
+        "random": 0.7916666666666666,
+        "shuffle": 0.4166666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.058333333333333334
+      },
+      "parity": {
+        "primary": 0.9333333333333333,
+        "pixels": 0.9333333333333333,
+        "clipped": 0.9583333333333334,
+        "first": 0.9333333333333333,
+        "direct": 0.5166666666666667,
+        "donor": 1.0,
+        "random": 0.8666666666666667,
+        "shuffle": 0.5916666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.025
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 781,
+      "donor_group": 1,
+      "rmse": 0.22493598846303478,
+      "first_error": 2.5213164889237305e-13,
+      "identity": {
+        "primary": 0.9083333333333333,
+        "pixels": 0.9,
+        "clipped": 0.9,
+        "first": 0.9083333333333333,
+        "direct": 0.25,
+        "donor": 0.975,
+        "random": 0.6166666666666667,
+        "shuffle": 0.36666666666666664
+      },
+      "identity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.05
+      },
+      "parity": {
+        "primary": 0.9416666666666667,
+        "pixels": 0.95,
+        "clipped": 0.925,
+        "first": 0.9416666666666667,
+        "direct": 0.4166666666666667,
+        "donor": 1.0,
+        "random": 0.675,
+        "shuffle": 0.7
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 782,
+      "donor_group": 0,
+      "rmse": 0.20691238051542105,
+      "first_error": 3.7259084706420253e-13,
+      "identity": {
+        "primary": 0.8416666666666667,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.8666666666666667,
+        "first": 0.8416666666666667,
+        "direct": 0.26666666666666666,
+        "donor": 0.9666666666666667,
+        "random": 0.6916666666666667,
+        "shuffle": 0.15
+      },
+      "identity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.9083333333333333,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.9,
+        "first": 0.9083333333333333,
+        "direct": 0.5583333333333333,
+        "donor": 0.9333333333333333,
+        "random": 0.8583333333333333,
+        "shuffle": 0.30833333333333335
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.041666666666666664
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 782,
+      "donor_group": 1,
+      "rmse": 0.2195232190396125,
+      "first_error": 4.070077608275824e-13,
+      "identity": {
+        "primary": 0.7166666666666667,
+        "pixels": 0.7166666666666667,
+        "clipped": 0.6833333333333333,
+        "first": 0.7166666666666667,
+        "direct": 0.25,
+        "donor": 0.9416666666666667,
+        "random": 0.7083333333333334,
+        "shuffle": 0.2833333333333333
+      },
+      "identity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.08333333333333333
+      },
+      "parity": {
+        "primary": 0.6583333333333333,
+        "pixels": 0.6583333333333333,
+        "clipped": 0.675,
+        "first": 0.6583333333333333,
+        "direct": 0.38333333333333336,
+        "donor": 0.9333333333333333,
+        "random": 0.725,
+        "shuffle": 0.625
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 783,
+      "donor_group": 0,
+      "rmse": 0.22002400783627762,
+      "first_error": 4.189981694935341e-13,
+      "identity": {
+        "primary": 0.8166666666666667,
+        "pixels": 0.825,
+        "clipped": 0.8333333333333334,
+        "first": 0.8166666666666667,
+        "direct": 0.38333333333333336,
+        "donor": 0.9583333333333334,
+        "random": 0.7666666666666667,
+        "shuffle": 0.375
+      },
+      "identity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.8666666666666667,
+        "pixels": 0.9,
+        "clipped": 0.8833333333333333,
+        "first": 0.8666666666666667,
+        "direct": 0.6083333333333333,
+        "donor": 0.975,
+        "random": 0.825,
+        "shuffle": 0.5583333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 783,
+      "donor_group": 1,
+      "rmse": 0.2213581861169569,
+      "first_error": 2.6401103525586223e-13,
+      "identity": {
+        "primary": 0.8083333333333333,
+        "pixels": 0.7833333333333333,
+        "clipped": 0.8,
+        "first": 0.8083333333333333,
+        "direct": 0.1,
+        "donor": 0.9916666666666667,
+        "random": 0.6333333333333333,
+        "shuffle": 0.325
+      },
+      "identity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.125
+      },
+      "parity": {
+        "primary": 0.9083333333333333,
+        "pixels": 0.8916666666666667,
+        "clipped": 0.9,
+        "first": 0.9083333333333333,
+        "direct": 0.525,
+        "donor": 0.9916666666666667,
+        "random": 0.7416666666666667,
+        "shuffle": 0.4083333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.025
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 784,
+      "donor_group": 0,
+      "rmse": 0.19384783356879753,
+      "first_error": 2.694511280765255e-13,
+      "identity": {
+        "primary": 0.8833333333333333,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8583333333333333,
+        "first": 0.8833333333333333,
+        "direct": 0.275,
+        "donor": 0.9916666666666667,
+        "random": 0.6583333333333333,
+        "shuffle": 0.425
+      },
+      "identity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.025
+      },
+      "parity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.8416666666666667,
+        "clipped": 0.825,
+        "first": 0.8583333333333333,
+        "direct": 0.5,
+        "donor": 0.95,
+        "random": 0.7333333333333333,
+        "shuffle": 0.8833333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 784,
+      "donor_group": 1,
+      "rmse": 0.23227304572977156,
+      "first_error": 4.545253062815391e-13,
+      "identity": {
+        "primary": 0.6833333333333333,
+        "pixels": 0.6833333333333333,
+        "clipped": 0.675,
+        "first": 0.6833333333333333,
+        "direct": 0.15,
+        "donor": 0.975,
+        "random": 0.6166666666666667,
+        "shuffle": 0.36666666666666664
+      },
+      "identity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.15833333333333333
+      },
+      "parity": {
+        "primary": 0.8083333333333333,
+        "pixels": 0.7916666666666666,
+        "clipped": 0.825,
+        "first": 0.8083333333333333,
+        "direct": 0.5333333333333333,
+        "donor": 0.9583333333333334,
+        "random": 0.8083333333333333,
+        "shuffle": 0.625
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 785,
+      "donor_group": 0,
+      "rmse": 0.20209904022839437,
+      "first_error": 3.814726312612038e-13,
+      "identity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.85,
+        "clipped": 0.8583333333333333,
+        "first": 0.8333333333333334,
+        "direct": 0.43333333333333335,
+        "donor": 0.9833333333333333,
+        "random": 0.7166666666666667,
+        "shuffle": 0.24166666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.8083333333333333,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.8333333333333334,
+        "first": 0.8083333333333333,
+        "direct": 0.5,
+        "donor": 0.9666666666666667,
+        "random": 0.8916666666666667,
+        "shuffle": 0.7083333333333334
+      },
+      "parity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.041666666666666664
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 785,
+      "donor_group": 1,
+      "rmse": 0.21619045510590523,
+      "first_error": 2.2604140781368187e-13,
+      "identity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.85,
+        "clipped": 0.85,
+        "first": 0.8583333333333333,
+        "direct": 0.225,
+        "donor": 0.975,
+        "random": 0.8333333333333334,
+        "shuffle": 0.11666666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.058333333333333334
+      },
+      "parity": {
+        "primary": 0.8666666666666667,
+        "pixels": 0.85,
+        "clipped": 0.85,
+        "first": 0.8666666666666667,
+        "direct": 0.4666666666666667,
+        "donor": 0.9666666666666667,
+        "random": 0.875,
+        "shuffle": 0.375
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.016666666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 786,
+      "donor_group": 0,
+      "rmse": 0.23785970648388538,
+      "first_error": 3.6348701826227625e-13,
+      "identity": {
+        "primary": 0.7916666666666666,
+        "pixels": 0.75,
+        "clipped": 0.8083333333333333,
+        "first": 0.7916666666666666,
+        "direct": 0.2,
+        "donor": 0.975,
+        "random": 0.6583333333333333,
+        "shuffle": 0.38333333333333336
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.1
+      },
+      "parity": {
+        "primary": 0.9,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.8916666666666667,
+        "first": 0.9,
+        "direct": 0.5,
+        "donor": 0.9583333333333334,
+        "random": 0.6833333333333333,
+        "shuffle": 0.6
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.058333333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 786,
+      "donor_group": 1,
+      "rmse": 0.23104439129122994,
+      "first_error": 2.9887203822909214e-13,
+      "identity": {
+        "primary": 0.6333333333333333,
+        "pixels": 0.65,
+        "clipped": 0.65,
+        "first": 0.6333333333333333,
+        "direct": 0.25833333333333336,
+        "donor": 0.9583333333333334,
+        "random": 0.44166666666666665,
+        "shuffle": 0.25833333333333336
+      },
+      "identity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.13333333333333333
+      },
+      "parity": {
+        "primary": 0.7583333333333333,
+        "pixels": 0.75,
+        "clipped": 0.7583333333333333,
+        "first": 0.7583333333333333,
+        "direct": 0.5333333333333333,
+        "donor": 0.975,
+        "random": 0.8083333333333333,
+        "shuffle": 0.6083333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 787,
+      "donor_group": 0,
+      "rmse": 0.22677671806674957,
+      "first_error": 3.888001032237298e-13,
+      "identity": {
+        "primary": 0.775,
+        "pixels": 0.7833333333333333,
+        "clipped": 0.7416666666666667,
+        "first": 0.775,
+        "direct": 0.2916666666666667,
+        "donor": 0.975,
+        "random": 0.825,
+        "shuffle": 0.08333333333333333
+      },
+      "identity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.6666666666666666,
+        "pixels": 0.7,
+        "clipped": 0.6916666666666667,
+        "first": 0.6666666666666666,
+        "direct": 0.325,
+        "donor": 0.95,
+        "random": 0.775,
+        "shuffle": 0.48333333333333334
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.058333333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 787,
+      "donor_group": 1,
+      "rmse": 0.21283655930502576,
+      "first_error": 3.12194714524594e-13,
+      "identity": {
+        "primary": 0.7083333333333334,
+        "pixels": 0.825,
+        "clipped": 0.8333333333333334,
+        "first": 0.7083333333333334,
+        "direct": 0.13333333333333333,
+        "donor": 0.9666666666666667,
+        "random": 0.775,
+        "shuffle": 0.23333333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.11666666666666667,
+        "clipped": 0.13333333333333333
+      },
+      "parity": {
+        "primary": 0.85,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8916666666666667,
+        "first": 0.85,
+        "direct": 0.43333333333333335,
+        "donor": 0.975,
+        "random": 0.8583333333333333,
+        "shuffle": 0.275
+      },
+      "parity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.041666666666666664
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 788,
+      "donor_group": 0,
+      "rmse": 0.21169910835733055,
+      "first_error": 3.0753177782116836e-13,
+      "identity": {
+        "primary": 0.6,
+        "pixels": 0.675,
+        "clipped": 0.6916666666666667,
+        "first": 0.6,
+        "direct": 0.2833333333333333,
+        "donor": 0.95,
+        "random": 0.5166666666666667,
+        "shuffle": 0.20833333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.15833333333333333,
+        "clipped": 0.18333333333333332
+      },
+      "parity": {
+        "primary": 0.6916666666666667,
+        "pixels": 0.725,
+        "clipped": 0.7166666666666667,
+        "first": 0.6916666666666667,
+        "direct": 0.39166666666666666,
+        "donor": 0.9666666666666667,
+        "random": 0.5833333333333334,
+        "shuffle": 0.475
+      },
+      "parity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.09166666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 788,
+      "donor_group": 1,
+      "rmse": 0.23183643154733752,
+      "first_error": 4.121147867408581e-13,
+      "identity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.825,
+        "clipped": 0.8333333333333334,
+        "first": 0.8333333333333334,
+        "direct": 0.25,
+        "donor": 0.9416666666666667,
+        "random": 0.775,
+        "shuffle": 0.225
+      },
+      "identity_disagreement": {
+        "pixels": 0.13333333333333333,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.8083333333333333,
+        "pixels": 0.8416666666666667,
+        "clipped": 0.8166666666666667,
+        "first": 0.8083333333333333,
+        "direct": 0.4083333333333333,
+        "donor": 0.9666666666666667,
+        "random": 0.8583333333333333,
+        "shuffle": 0.6
+      },
+      "parity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.10833333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 789,
+      "donor_group": 0,
+      "rmse": 0.21694852729835806,
+      "first_error": 6.488143355909415e-13,
+      "identity": {
+        "primary": 0.8166666666666667,
+        "pixels": 0.8,
+        "clipped": 0.8083333333333333,
+        "first": 0.8166666666666667,
+        "direct": 0.25833333333333336,
+        "donor": 0.9583333333333334,
+        "random": 0.7916666666666666,
+        "shuffle": 0.20833333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.8666666666666667,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.8583333333333333,
+        "first": 0.8666666666666667,
+        "direct": 0.5,
+        "donor": 0.9833333333333333,
+        "random": 0.85,
+        "shuffle": 0.43333333333333335
+      },
+      "parity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 789,
+      "donor_group": 1,
+      "rmse": 0.22321261966493636,
+      "first_error": 2.80109269112927e-13,
+      "identity": {
+        "primary": 0.8833333333333333,
+        "pixels": 0.8916666666666667,
+        "clipped": 0.9083333333333333,
+        "first": 0.8833333333333333,
+        "direct": 0.25833333333333336,
+        "donor": 0.9916666666666667,
+        "random": 0.7916666666666666,
+        "shuffle": 0.20833333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.13333333333333333
+      },
+      "parity": {
+        "primary": 0.875,
+        "pixels": 0.875,
+        "clipped": 0.8583333333333333,
+        "first": 0.875,
+        "direct": 0.525,
+        "donor": 0.975,
+        "random": 0.8166666666666667,
+        "shuffle": 0.5666666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.1
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 790,
+      "donor_group": 0,
+      "rmse": 0.20014118625413577,
+      "first_error": 2.162714451969805e-13,
+      "identity": {
+        "primary": 0.7583333333333333,
+        "pixels": 0.75,
+        "clipped": 0.75,
+        "first": 0.7583333333333333,
+        "direct": 0.21666666666666667,
+        "donor": 0.9166666666666666,
+        "random": 0.475,
+        "shuffle": 0.175
+      },
+      "identity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.15833333333333333
+      },
+      "parity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.9,
+        "first": 0.8583333333333333,
+        "direct": 0.49166666666666664,
+        "donor": 0.9416666666666667,
+        "random": 0.7833333333333333,
+        "shuffle": 0.5
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.10833333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 790,
+      "donor_group": 1,
+      "rmse": 0.23486462722259807,
+      "first_error": 3.7214675785435247e-13,
+      "identity": {
+        "primary": 0.725,
+        "pixels": 0.75,
+        "clipped": 0.7833333333333333,
+        "first": 0.725,
+        "direct": 0.25,
+        "donor": 0.9333333333333333,
+        "random": 0.44166666666666665,
+        "shuffle": 0.3
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.15833333333333333
+      },
+      "parity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.8,
+        "clipped": 0.8,
+        "first": 0.8333333333333334,
+        "direct": 0.5,
+        "donor": 0.9666666666666667,
+        "random": 0.5833333333333334,
+        "shuffle": 0.5333333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.11666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 791,
+      "donor_group": 0,
+      "rmse": 0.2116343538701145,
+      "first_error": 6.379341499496149e-13,
+      "identity": {
+        "primary": 0.775,
+        "pixels": 0.85,
+        "clipped": 0.8333333333333334,
+        "first": 0.775,
+        "direct": 0.4083333333333333,
+        "donor": 0.975,
+        "random": 0.5666666666666667,
+        "shuffle": 0.20833333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.11666666666666667
+      },
+      "parity": {
+        "primary": 0.8416666666666667,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8416666666666667,
+        "first": 0.8416666666666667,
+        "direct": 0.55,
+        "donor": 0.9833333333333333,
+        "random": 0.6666666666666666,
+        "shuffle": 0.525
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 791,
+      "donor_group": 1,
+      "rmse": 0.2474303137136022,
+      "first_error": 2.8843594179761567e-13,
+      "identity": {
+        "primary": 0.7583333333333333,
+        "pixels": 0.7666666666666667,
+        "clipped": 0.7916666666666666,
+        "first": 0.7583333333333333,
+        "direct": 0.09166666666666666,
+        "donor": 0.9583333333333334,
+        "random": 0.4083333333333333,
+        "shuffle": 0.175
+      },
+      "identity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.775,
+        "pixels": 0.8,
+        "clipped": 0.8333333333333334,
+        "first": 0.775,
+        "direct": 0.5,
+        "donor": 0.9583333333333334,
+        "random": 0.6416666666666667,
+        "shuffle": 0.48333333333333334
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.125
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 792,
+      "donor_group": 0,
+      "rmse": 0.21596002693482813,
+      "first_error": 3.631539513548887e-13,
+      "identity": {
+        "primary": 0.7666666666666667,
+        "pixels": 0.75,
+        "clipped": 0.7,
+        "first": 0.7666666666666667,
+        "direct": 0.26666666666666666,
+        "donor": 0.95,
+        "random": 0.7916666666666666,
+        "shuffle": 0.325
+      },
+      "identity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.14166666666666666
+      },
+      "parity": {
+        "primary": 0.8833333333333333,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8666666666666667,
+        "first": 0.8833333333333333,
+        "direct": 0.5,
+        "donor": 0.95,
+        "random": 0.8833333333333333,
+        "shuffle": 0.6583333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 792,
+      "donor_group": 1,
+      "rmse": 0.2166854815973017,
+      "first_error": 2.418065747633591e-13,
+      "identity": {
+        "primary": 0.775,
+        "pixels": 0.8166666666666667,
+        "clipped": 0.8166666666666667,
+        "first": 0.775,
+        "direct": 0.35,
+        "donor": 0.9333333333333333,
+        "random": 0.4666666666666667,
+        "shuffle": 0.13333333333333333
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.11666666666666667
+      },
+      "parity": {
+        "primary": 0.8416666666666667,
+        "pixels": 0.8416666666666667,
+        "clipped": 0.8333333333333334,
+        "first": 0.8416666666666667,
+        "direct": 0.5,
+        "donor": 0.9583333333333334,
+        "random": 0.7666666666666667,
+        "shuffle": 0.38333333333333336
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.041666666666666664
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 793,
+      "donor_group": 0,
+      "rmse": 0.20847027057031914,
+      "first_error": 3.0664359940146824e-13,
+      "identity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.9,
+        "clipped": 0.9,
+        "first": 0.8583333333333333,
+        "direct": 0.15833333333333333,
+        "donor": 0.9833333333333333,
+        "random": 0.7833333333333333,
+        "shuffle": 0.175
+      },
+      "identity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.925,
+        "pixels": 0.9166666666666666,
+        "clipped": 0.9083333333333333,
+        "first": 0.925,
+        "direct": 0.43333333333333335,
+        "donor": 0.975,
+        "random": 0.925,
+        "shuffle": 0.43333333333333335
+      },
+      "parity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.08333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 793,
+      "donor_group": 1,
+      "rmse": 0.2219624982225391,
+      "first_error": 3.6193270602780103e-13,
+      "identity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.9083333333333333,
+        "first": 0.8333333333333334,
+        "direct": 0.20833333333333334,
+        "donor": 0.9833333333333333,
+        "random": 0.775,
+        "shuffle": 0.18333333333333332
+      },
+      "identity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.825,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.85,
+        "first": 0.825,
+        "direct": 0.49166666666666664,
+        "donor": 0.9916666666666667,
+        "random": 0.675,
+        "shuffle": 0.3333333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 794,
+      "donor_group": 0,
+      "rmse": 0.19695522277315744,
+      "first_error": 2.318145675417327e-13,
+      "identity": {
+        "primary": 0.85,
+        "pixels": 0.8916666666666667,
+        "clipped": 0.85,
+        "first": 0.85,
+        "direct": 0.325,
+        "donor": 0.95,
+        "random": 0.775,
+        "shuffle": 0.25833333333333336
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.1
+      },
+      "parity": {
+        "primary": 0.8833333333333333,
+        "pixels": 0.8916666666666667,
+        "clipped": 0.8666666666666667,
+        "first": 0.8833333333333333,
+        "direct": 0.5,
+        "donor": 0.9416666666666667,
+        "random": 0.8333333333333334,
+        "shuffle": 0.49166666666666664
+      },
+      "parity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.08333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 794,
+      "donor_group": 1,
+      "rmse": 0.25639594325938675,
+      "first_error": 3.8613556796462944e-13,
+      "identity": {
+        "primary": 0.5416666666666666,
+        "pixels": 0.5916666666666667,
+        "clipped": 0.575,
+        "first": 0.5416666666666666,
+        "direct": 0.23333333333333334,
+        "donor": 0.9583333333333334,
+        "random": 0.5666666666666667,
+        "shuffle": 0.2833333333333333
+      },
+      "identity_disagreement": {
+        "pixels": 0.16666666666666666,
+        "clipped": 0.16666666666666666
+      },
+      "parity": {
+        "primary": 0.7083333333333334,
+        "pixels": 0.6833333333333333,
+        "clipped": 0.8,
+        "first": 0.7083333333333334,
+        "direct": 0.5166666666666667,
+        "donor": 0.9666666666666667,
+        "random": 0.7916666666666666,
+        "shuffle": 0.4
+      },
+      "parity_disagreement": {
+        "pixels": 0.15833333333333333,
+        "clipped": 0.125
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 795,
+      "donor_group": 0,
+      "rmse": 0.20208723752446503,
+      "first_error": 1.4477308241112041e-13,
+      "identity": {
+        "primary": 0.7916666666666666,
+        "pixels": 0.8083333333333333,
+        "clipped": 0.8416666666666667,
+        "first": 0.7916666666666666,
+        "direct": 0.24166666666666667,
+        "donor": 0.95,
+        "random": 0.5166666666666667,
+        "shuffle": 0.225
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.125
+      },
+      "parity": {
+        "primary": 0.9083333333333333,
+        "pixels": 0.9,
+        "clipped": 0.9083333333333333,
+        "first": 0.9083333333333333,
+        "direct": 0.4,
+        "donor": 0.975,
+        "random": 0.8833333333333333,
+        "shuffle": 0.4166666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 795,
+      "donor_group": 1,
+      "rmse": 0.227726584901312,
+      "first_error": 4.1877612488860905e-13,
+      "identity": {
+        "primary": 0.7833333333333333,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.8416666666666667,
+        "first": 0.7833333333333333,
+        "direct": 0.2916666666666667,
+        "donor": 0.9833333333333333,
+        "random": 0.65,
+        "shuffle": 0.225
+      },
+      "identity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.9,
+        "pixels": 0.9166666666666666,
+        "clipped": 0.9,
+        "first": 0.9,
+        "direct": 0.5,
+        "donor": 0.975,
+        "random": 0.725,
+        "shuffle": 0.5083333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 796,
+      "donor_group": 0,
+      "rmse": 0.19940523323101514,
+      "first_error": 3.100852907778062e-13,
+      "identity": {
+        "primary": 0.6416666666666667,
+        "pixels": 0.75,
+        "clipped": 0.6583333333333333,
+        "first": 0.6416666666666667,
+        "direct": 0.08333333333333333,
+        "donor": 0.9666666666666667,
+        "random": 0.65,
+        "shuffle": 0.4
+      },
+      "identity_disagreement": {
+        "pixels": 0.14166666666666666,
+        "clipped": 0.125
+      },
+      "parity": {
+        "primary": 0.8916666666666667,
+        "pixels": 0.925,
+        "clipped": 0.8916666666666667,
+        "first": 0.8916666666666667,
+        "direct": 0.5083333333333333,
+        "donor": 0.9666666666666667,
+        "random": 0.8083333333333333,
+        "shuffle": 0.5583333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 796,
+      "donor_group": 1,
+      "rmse": 0.24014058520339254,
+      "first_error": 3.6798342151200814e-13,
+      "identity": {
+        "primary": 0.6083333333333333,
+        "pixels": 0.525,
+        "clipped": 0.4583333333333333,
+        "first": 0.6083333333333333,
+        "direct": 0.16666666666666666,
+        "donor": 0.95,
+        "random": 0.6416666666666667,
+        "shuffle": 0.26666666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.16666666666666666,
+        "clipped": 0.20833333333333334
+      },
+      "parity": {
+        "primary": 0.775,
+        "pixels": 0.725,
+        "clipped": 0.7666666666666667,
+        "first": 0.775,
+        "direct": 0.5,
+        "donor": 0.975,
+        "random": 0.825,
+        "shuffle": 0.4166666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.09166666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 797,
+      "donor_group": 0,
+      "rmse": 0.1987848524076154,
+      "first_error": 2.7133850721838826e-13,
+      "identity": {
+        "primary": 0.8166666666666667,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.8166666666666667,
+        "first": 0.8166666666666667,
+        "direct": 0.275,
+        "donor": 0.9833333333333333,
+        "random": 0.625,
+        "shuffle": 0.15
+      },
+      "identity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.8666666666666667,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.8916666666666667,
+        "first": 0.8666666666666667,
+        "direct": 0.45,
+        "donor": 0.9916666666666667,
+        "random": 0.7666666666666667,
+        "shuffle": 0.5583333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.041666666666666664
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 797,
+      "donor_group": 1,
+      "rmse": 0.22273038538215642,
+      "first_error": 4.036770917537069e-13,
+      "identity": {
+        "primary": 0.775,
+        "pixels": 0.8166666666666667,
+        "clipped": 0.8083333333333333,
+        "first": 0.775,
+        "direct": 0.225,
+        "donor": 0.975,
+        "random": 0.775,
+        "shuffle": 0.3416666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.1
+      },
+      "parity": {
+        "primary": 0.75,
+        "pixels": 0.775,
+        "clipped": 0.7583333333333333,
+        "first": 0.75,
+        "direct": 0.5166666666666667,
+        "donor": 0.975,
+        "random": 0.8,
+        "shuffle": 0.4
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 798,
+      "donor_group": 0,
+      "rmse": 0.1950427058854513,
+      "first_error": 2.3780977187470853e-13,
+      "identity": {
+        "primary": 0.8166666666666667,
+        "pixels": 0.825,
+        "clipped": 0.825,
+        "first": 0.8166666666666667,
+        "direct": 0.20833333333333334,
+        "donor": 0.9833333333333333,
+        "random": 0.7333333333333333,
+        "shuffle": 0.325
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.8833333333333333,
+        "pixels": 0.9,
+        "clipped": 0.8916666666666667,
+        "first": 0.8833333333333333,
+        "direct": 0.5166666666666667,
+        "donor": 0.9833333333333333,
+        "random": 0.8833333333333333,
+        "shuffle": 0.7333333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.008333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 798,
+      "donor_group": 1,
+      "rmse": 0.24556209295993806,
+      "first_error": 2.828848266744899e-13,
+      "identity": {
+        "primary": 0.9,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.8666666666666667,
+        "first": 0.9,
+        "direct": 0.24166666666666667,
+        "donor": 0.975,
+        "random": 0.7,
+        "shuffle": 0.31666666666666665
+      },
+      "identity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.9416666666666667,
+        "pixels": 0.9583333333333334,
+        "clipped": 0.9333333333333333,
+        "first": 0.9416666666666667,
+        "direct": 0.5666666666666667,
+        "donor": 0.9666666666666667,
+        "random": 0.85,
+        "shuffle": 0.475
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.041666666666666664
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 799,
+      "donor_group": 0,
+      "rmse": 0.19910679591763591,
+      "first_error": 4.6118664442929e-13,
+      "identity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.85,
+        "clipped": 0.8666666666666667,
+        "first": 0.8333333333333334,
+        "direct": 0.425,
+        "donor": 0.9916666666666667,
+        "random": 0.8,
+        "shuffle": 0.125
+      },
+      "identity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.125
+      },
+      "parity": {
+        "primary": 0.8916666666666667,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.925,
+        "first": 0.8916666666666667,
+        "direct": 0.425,
+        "donor": 1.0,
+        "random": 0.8583333333333333,
+        "shuffle": 0.225
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 799,
+      "donor_group": 1,
+      "rmse": 0.21199762678970965,
+      "first_error": 3.466393838635895e-13,
+      "identity": {
+        "primary": 0.9083333333333333,
+        "pixels": 0.8916666666666667,
+        "clipped": 0.9166666666666666,
+        "first": 0.9083333333333333,
+        "direct": 0.1,
+        "donor": 0.95,
+        "random": 0.7583333333333333,
+        "shuffle": 0.36666666666666664
+      },
+      "identity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.1
+      },
+      "parity": {
+        "primary": 0.925,
+        "pixels": 0.95,
+        "clipped": 0.9583333333333334,
+        "first": 0.925,
+        "direct": 0.48333333333333334,
+        "donor": 0.975,
+        "random": 0.8416666666666667,
+        "shuffle": 0.6833333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 800,
+      "donor_group": 0,
+      "rmse": 0.19840721545269435,
+      "first_error": 2.402522625288839e-13,
+      "identity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.9,
+        "first": 0.8333333333333334,
+        "direct": 0.2916666666666667,
+        "donor": 0.9666666666666667,
+        "random": 0.6833333333333333,
+        "shuffle": 0.24166666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.9333333333333333,
+        "pixels": 0.925,
+        "clipped": 0.9333333333333333,
+        "first": 0.9333333333333333,
+        "direct": 0.5083333333333333,
+        "donor": 0.975,
+        "random": 0.8833333333333333,
+        "shuffle": 0.5416666666666666
+      },
+      "parity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 800,
+      "donor_group": 1,
+      "rmse": 0.21792955022330157,
+      "first_error": 5.015987625256457e-13,
+      "identity": {
+        "primary": 0.725,
+        "pixels": 0.7833333333333333,
+        "clipped": 0.75,
+        "first": 0.725,
+        "direct": 0.30833333333333335,
+        "donor": 0.95,
+        "random": 0.65,
+        "shuffle": 0.16666666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.10833333333333334
+      },
+      "parity": {
+        "primary": 0.7416666666666667,
+        "pixels": 0.7416666666666667,
+        "clipped": 0.7833333333333333,
+        "first": 0.7416666666666667,
+        "direct": 0.5,
+        "donor": 0.9833333333333333,
+        "random": 0.8916666666666667,
+        "shuffle": 0.675
+      },
+      "parity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.10833333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 801,
+      "donor_group": 0,
+      "rmse": 0.21169689042342602,
+      "first_error": 2.967071033310731e-13,
+      "identity": {
+        "primary": 0.725,
+        "pixels": 0.7,
+        "clipped": 0.7916666666666666,
+        "first": 0.725,
+        "direct": 0.3,
+        "donor": 0.9666666666666667,
+        "random": 0.6916666666666667,
+        "shuffle": 0.14166666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.14166666666666666,
+        "clipped": 0.16666666666666666
+      },
+      "parity": {
+        "primary": 0.925,
+        "pixels": 0.95,
+        "clipped": 0.9583333333333334,
+        "first": 0.925,
+        "direct": 0.475,
+        "donor": 0.9833333333333333,
+        "random": 0.7083333333333334,
+        "shuffle": 0.24166666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.08333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 801,
+      "donor_group": 1,
+      "rmse": 0.23434452242392206,
+      "first_error": 3.304023721284466e-13,
+      "identity": {
+        "primary": 0.7,
+        "pixels": 0.7583333333333333,
+        "clipped": 0.7583333333333333,
+        "first": 0.7,
+        "direct": 0.25,
+        "donor": 0.95,
+        "random": 0.6083333333333333,
+        "shuffle": 0.16666666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.14166666666666666
+      },
+      "parity": {
+        "primary": 0.75,
+        "pixels": 0.7916666666666666,
+        "clipped": 0.8166666666666667,
+        "first": 0.75,
+        "direct": 0.6,
+        "donor": 0.9833333333333333,
+        "random": 0.8,
+        "shuffle": 0.625
+      },
+      "parity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.1
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 802,
+      "donor_group": 0,
+      "rmse": 0.18533031696070065,
+      "first_error": 3.2573943542502093e-13,
+      "identity": {
+        "primary": 0.825,
+        "pixels": 0.825,
+        "clipped": 0.8333333333333334,
+        "first": 0.825,
+        "direct": 0.21666666666666667,
+        "donor": 0.975,
+        "random": 0.8333333333333334,
+        "shuffle": 0.375
+      },
+      "identity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.7833333333333333,
+        "pixels": 0.8,
+        "clipped": 0.825,
+        "first": 0.7833333333333333,
+        "direct": 0.5583333333333333,
+        "donor": 0.975,
+        "random": 0.8833333333333333,
+        "shuffle": 0.44166666666666665
+      },
+      "parity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.09166666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 802,
+      "donor_group": 1,
+      "rmse": 0.23340215799410854,
+      "first_error": 2.69562150378988e-13,
+      "identity": {
+        "primary": 0.8166666666666667,
+        "pixels": 0.8166666666666667,
+        "clipped": 0.775,
+        "first": 0.8166666666666667,
+        "direct": 0.2833333333333333,
+        "donor": 0.9583333333333334,
+        "random": 0.55,
+        "shuffle": 0.25833333333333336
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.11666666666666667
+      },
+      "parity": {
+        "primary": 0.9333333333333333,
+        "pixels": 0.9333333333333333,
+        "clipped": 0.8916666666666667,
+        "first": 0.9333333333333333,
+        "direct": 0.5,
+        "donor": 0.975,
+        "random": 0.6916666666666667,
+        "shuffle": 0.375
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.058333333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 803,
+      "donor_group": 0,
+      "rmse": 0.20884406551832949,
+      "first_error": 2.828848266744899e-13,
+      "identity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.8416666666666667,
+        "clipped": 0.8416666666666667,
+        "first": 0.8333333333333334,
+        "direct": 0.2833333333333333,
+        "donor": 0.9583333333333334,
+        "random": 0.55,
+        "shuffle": 0.325
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.8916666666666667,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.9,
+        "first": 0.8916666666666667,
+        "direct": 0.475,
+        "donor": 0.975,
+        "random": 0.8166666666666667,
+        "shuffle": 0.5833333333333334
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 803,
+      "donor_group": 1,
+      "rmse": 0.22118057425150178,
+      "first_error": 2.1760371282653068e-13,
+      "identity": {
+        "primary": 0.9083333333333333,
+        "pixels": 0.8916666666666667,
+        "clipped": 0.8916666666666667,
+        "first": 0.9083333333333333,
+        "direct": 0.4666666666666667,
+        "donor": 0.9333333333333333,
+        "random": 0.5416666666666666,
+        "shuffle": 0.24166666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.041666666666666664
+      },
+      "parity": {
+        "primary": 0.95,
+        "pixels": 0.9416666666666667,
+        "clipped": 0.9416666666666667,
+        "first": 0.95,
+        "direct": 0.525,
+        "donor": 0.975,
+        "random": 0.8333333333333334,
+        "shuffle": 0.43333333333333335
+      },
+      "parity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.041666666666666664
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 804,
+      "donor_group": 0,
+      "rmse": 0.2218906507280462,
+      "first_error": 5.153655280309977e-13,
+      "identity": {
+        "primary": 0.7833333333333333,
+        "pixels": 0.7916666666666666,
+        "clipped": 0.8416666666666667,
+        "first": 0.7833333333333333,
+        "direct": 0.25833333333333336,
+        "donor": 0.9916666666666667,
+        "random": 0.7333333333333333,
+        "shuffle": 0.25833333333333336
+      },
+      "identity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.13333333333333333
+      },
+      "parity": {
+        "primary": 0.825,
+        "pixels": 0.85,
+        "clipped": 0.8833333333333333,
+        "first": 0.825,
+        "direct": 0.5083333333333333,
+        "donor": 0.9916666666666667,
+        "random": 0.7416666666666667,
+        "shuffle": 0.5166666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.10833333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 804,
+      "donor_group": 1,
+      "rmse": 0.21650547124870495,
+      "first_error": 3.08530978543331e-13,
+      "identity": {
+        "primary": 0.6916666666666667,
+        "pixels": 0.7,
+        "clipped": 0.7166666666666667,
+        "first": 0.6916666666666667,
+        "direct": 0.275,
+        "donor": 0.9333333333333333,
+        "random": 0.6666666666666666,
+        "shuffle": 0.5416666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.8333333333333334,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.85,
+        "first": 0.8333333333333334,
+        "direct": 0.5,
+        "donor": 0.95,
+        "random": 0.8,
+        "shuffle": 0.6083333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 805,
+      "donor_group": 0,
+      "rmse": 0.20259543389540363,
+      "first_error": 2.355893258254582e-13,
+      "identity": {
+        "primary": 0.8166666666666667,
+        "pixels": 0.8166666666666667,
+        "clipped": 0.8166666666666667,
+        "first": 0.8166666666666667,
+        "direct": 0.25833333333333336,
+        "donor": 0.9583333333333334,
+        "random": 0.8583333333333333,
+        "shuffle": 0.3
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.825,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.8416666666666667,
+        "first": 0.825,
+        "direct": 0.55,
+        "donor": 1.0,
+        "random": 0.8833333333333333,
+        "shuffle": 0.725
+      },
+      "parity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 805,
+      "donor_group": 1,
+      "rmse": 0.20887788036101954,
+      "first_error": 3.3151259515307174e-13,
+      "identity": {
+        "primary": 0.7333333333333333,
+        "pixels": 0.8,
+        "clipped": 0.85,
+        "first": 0.7333333333333333,
+        "direct": 0.225,
+        "donor": 0.9833333333333333,
+        "random": 0.6333333333333333,
+        "shuffle": 0.19166666666666668
+      },
+      "identity_disagreement": {
+        "pixels": 0.11666666666666667,
+        "clipped": 0.125
+      },
+      "parity": {
+        "primary": 0.7916666666666666,
+        "pixels": 0.8416666666666667,
+        "clipped": 0.85,
+        "first": 0.7916666666666666,
+        "direct": 0.35,
+        "donor": 0.9833333333333333,
+        "random": 0.6916666666666667,
+        "shuffle": 0.5916666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.10833333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 806,
+      "donor_group": 0,
+      "rmse": 0.22097015830008604,
+      "first_error": 3.5504932327512506e-13,
+      "identity": {
+        "primary": 0.8083333333333333,
+        "pixels": 0.7833333333333333,
+        "clipped": 0.825,
+        "first": 0.8083333333333333,
+        "direct": 0.23333333333333334,
+        "donor": 0.9916666666666667,
+        "random": 0.6916666666666667,
+        "shuffle": 0.4
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.9,
+        "first": 0.8583333333333333,
+        "direct": 0.5,
+        "donor": 1.0,
+        "random": 0.6583333333333333,
+        "shuffle": 0.4666666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.09166666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 806,
+      "donor_group": 1,
+      "rmse": 0.2225433906221105,
+      "first_error": 3.9168668308775523e-13,
+      "identity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.8583333333333333,
+        "first": 0.8583333333333333,
+        "direct": 0.15833333333333333,
+        "donor": 0.9583333333333334,
+        "random": 0.525,
+        "shuffle": 0.375
+      },
+      "identity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.9083333333333333,
+        "pixels": 0.925,
+        "clipped": 0.9083333333333333,
+        "first": 0.9083333333333333,
+        "direct": 0.5333333333333333,
+        "donor": 0.9916666666666667,
+        "random": 0.7833333333333333,
+        "shuffle": 0.5666666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 807,
+      "donor_group": 0,
+      "rmse": 0.22608283142451435,
+      "first_error": 3.0686564400639327e-13,
+      "identity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.8166666666666667,
+        "clipped": 0.8166666666666667,
+        "first": 0.8583333333333333,
+        "direct": 0.20833333333333334,
+        "donor": 0.9833333333333333,
+        "random": 0.8333333333333334,
+        "shuffle": 0.36666666666666664
+      },
+      "identity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.9,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.875,
+        "first": 0.9,
+        "direct": 0.38333333333333336,
+        "donor": 0.9583333333333334,
+        "random": 0.8833333333333333,
+        "shuffle": 0.5
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.058333333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 807,
+      "donor_group": 1,
+      "rmse": 0.21766781640883195,
+      "first_error": 1.780797731498751e-13,
+      "identity": {
+        "primary": 0.8833333333333333,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8583333333333333,
+        "first": 0.8833333333333333,
+        "direct": 0.058333333333333334,
+        "donor": 0.9833333333333333,
+        "random": 0.6583333333333333,
+        "shuffle": 0.20833333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.1,
+        "clipped": 0.16666666666666666
+      },
+      "parity": {
+        "primary": 0.8,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.9,
+        "first": 0.8,
+        "direct": 0.425,
+        "donor": 0.9916666666666667,
+        "random": 0.6833333333333333,
+        "shuffle": 0.6166666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.13333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 808,
+      "donor_group": 0,
+      "rmse": 0.2176214416811419,
+      "first_error": 4.2157943802578757e-13,
+      "identity": {
+        "primary": 0.9166666666666666,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.8166666666666667,
+        "first": 0.9166666666666666,
+        "direct": 0.20833333333333334,
+        "donor": 0.9666666666666667,
+        "random": 0.7,
+        "shuffle": 0.20833333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.11666666666666667,
+        "clipped": 0.14166666666666666
+      },
+      "parity": {
+        "primary": 0.9166666666666666,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.9416666666666667,
+        "first": 0.9166666666666666,
+        "direct": 0.6333333333333333,
+        "donor": 0.9916666666666667,
+        "random": 0.7166666666666667,
+        "shuffle": 0.31666666666666665
+      },
+      "parity_disagreement": {
+        "pixels": 0.075,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 808,
+      "donor_group": 1,
+      "rmse": 0.21431598372319688,
+      "first_error": 3.285149929865838e-13,
+      "identity": {
+        "primary": 0.7083333333333334,
+        "pixels": 0.75,
+        "clipped": 0.7666666666666667,
+        "first": 0.7083333333333334,
+        "direct": 0.3,
+        "donor": 0.9833333333333333,
+        "random": 0.6583333333333333,
+        "shuffle": 0.25
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.06666666666666667
+      },
+      "parity": {
+        "primary": 0.875,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.8416666666666667,
+        "first": 0.875,
+        "direct": 0.5,
+        "donor": 0.9916666666666667,
+        "random": 0.7583333333333333,
+        "shuffle": 0.4083333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.025,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 809,
+      "donor_group": 0,
+      "rmse": 0.21416623300372448,
+      "first_error": 3.417266469796232e-13,
+      "identity": {
+        "primary": 0.7583333333333333,
+        "pixels": 0.8083333333333333,
+        "clipped": 0.8166666666666667,
+        "first": 0.7583333333333333,
+        "direct": 0.25,
+        "donor": 0.9583333333333334,
+        "random": 0.7333333333333333,
+        "shuffle": 0.16666666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.125
+      },
+      "parity": {
+        "primary": 0.9,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.8666666666666667,
+        "first": 0.9,
+        "direct": 0.5,
+        "donor": 0.975,
+        "random": 0.85,
+        "shuffle": 0.4
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 809,
+      "donor_group": 1,
+      "rmse": 0.22563563905203557,
+      "first_error": 2.6756374893466273e-13,
+      "identity": {
+        "primary": 0.7916666666666666,
+        "pixels": 0.8,
+        "clipped": 0.8083333333333333,
+        "first": 0.7916666666666666,
+        "direct": 0.36666666666666664,
+        "donor": 0.9333333333333333,
+        "random": 0.45,
+        "shuffle": 0.23333333333333334
+      },
+      "identity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.7666666666666667,
+        "pixels": 0.7833333333333333,
+        "clipped": 0.7916666666666666,
+        "first": 0.7666666666666667,
+        "direct": 0.3416666666666667,
+        "donor": 0.975,
+        "random": 0.6583333333333333,
+        "shuffle": 0.5666666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.11666666666666667,
+        "clipped": 0.10833333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 810,
+      "donor_group": 0,
+      "rmse": 0.22635766962652312,
+      "first_error": 2.6462165791940606e-13,
+      "identity": {
+        "primary": 0.75,
+        "pixels": 0.7666666666666667,
+        "clipped": 0.75,
+        "first": 0.75,
+        "direct": 0.15,
+        "donor": 0.9583333333333334,
+        "random": 0.8166666666666667,
+        "shuffle": 0.225
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.10833333333333334
+      },
+      "parity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.8916666666666667,
+        "first": 0.8583333333333333,
+        "direct": 0.5,
+        "donor": 0.9833333333333333,
+        "random": 0.8416666666666667,
+        "shuffle": 0.425
+      },
+      "parity_disagreement": {
+        "pixels": 0.11666666666666667,
+        "clipped": 0.13333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 810,
+      "donor_group": 1,
+      "rmse": 0.2174762957815068,
+      "first_error": 2.2282176104226892e-13,
+      "identity": {
+        "primary": 0.5916666666666667,
+        "pixels": 0.625,
+        "clipped": 0.675,
+        "first": 0.5916666666666667,
+        "direct": 0.325,
+        "donor": 0.95,
+        "random": 0.7666666666666667,
+        "shuffle": 0.2916666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.11666666666666667,
+        "clipped": 0.18333333333333332
+      },
+      "parity": {
+        "primary": 0.7666666666666667,
+        "pixels": 0.7583333333333333,
+        "clipped": 0.7916666666666666,
+        "first": 0.7666666666666667,
+        "direct": 0.5083333333333333,
+        "donor": 0.975,
+        "random": 0.8,
+        "shuffle": 0.5416666666666666
+      },
+      "parity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.09166666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 811,
+      "donor_group": 0,
+      "rmse": 0.21767005568256487,
+      "first_error": 3.184119634624949e-13,
+      "identity": {
+        "primary": 0.7916666666666666,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.825,
+        "first": 0.7916666666666666,
+        "direct": 0.06666666666666667,
+        "donor": 0.9583333333333334,
+        "random": 0.7833333333333333,
+        "shuffle": 0.35
+      },
+      "identity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.08333333333333333
+      },
+      "parity": {
+        "primary": 0.7833333333333333,
+        "pixels": 0.825,
+        "clipped": 0.8416666666666667,
+        "first": 0.7833333333333333,
+        "direct": 0.35833333333333334,
+        "donor": 0.9583333333333334,
+        "random": 0.8166666666666667,
+        "shuffle": 0.49166666666666664
+      },
+      "parity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.09166666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 811,
+      "donor_group": 1,
+      "rmse": 0.24697746919270783,
+      "first_error": 5.311306949806749e-13,
+      "identity": {
+        "primary": 0.6416666666666667,
+        "pixels": 0.675,
+        "clipped": 0.6666666666666666,
+        "first": 0.6416666666666667,
+        "direct": 0.18333333333333332,
+        "donor": 0.9583333333333334,
+        "random": 0.6666666666666666,
+        "shuffle": 0.26666666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.9166666666666666,
+        "pixels": 0.9166666666666666,
+        "clipped": 0.95,
+        "first": 0.9166666666666666,
+        "direct": 0.6916666666666667,
+        "donor": 0.975,
+        "random": 0.8,
+        "shuffle": 0.44166666666666665
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 812,
+      "donor_group": 0,
+      "rmse": 0.21003156435675954,
+      "first_error": 2.402522625288839e-13,
+      "identity": {
+        "primary": 0.8916666666666667,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.8583333333333333,
+        "first": 0.8916666666666667,
+        "direct": 0.24166666666666667,
+        "donor": 0.95,
+        "random": 0.5166666666666667,
+        "shuffle": 0.21666666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.05
+      },
+      "parity": {
+        "primary": 0.825,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8583333333333333,
+        "first": 0.825,
+        "direct": 0.5,
+        "donor": 0.975,
+        "random": 0.6333333333333333,
+        "shuffle": 0.5166666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 812,
+      "donor_group": 1,
+      "rmse": 0.202203316842151,
+      "first_error": 4.092282068768327e-13,
+      "identity": {
+        "primary": 0.6916666666666667,
+        "pixels": 0.725,
+        "clipped": 0.7333333333333333,
+        "first": 0.6916666666666667,
+        "direct": 0.275,
+        "donor": 0.9583333333333334,
+        "random": 0.625,
+        "shuffle": 0.18333333333333332
+      },
+      "identity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.1
+      },
+      "parity": {
+        "primary": 0.775,
+        "pixels": 0.7333333333333333,
+        "clipped": 0.775,
+        "first": 0.775,
+        "direct": 0.49166666666666664,
+        "donor": 0.9833333333333333,
+        "random": 0.7416666666666667,
+        "shuffle": 0.5166666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.1
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 813,
+      "donor_group": 0,
+      "rmse": 0.20621273723549383,
+      "first_error": 4.118372309847018e-13,
+      "identity": {
+        "primary": 0.8,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.85,
+        "first": 0.8,
+        "direct": 0.06666666666666667,
+        "donor": 0.9416666666666667,
+        "random": 0.7166666666666667,
+        "shuffle": 0.44166666666666665
+      },
+      "identity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.8833333333333333,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.8916666666666667,
+        "first": 0.8833333333333333,
+        "direct": 0.35833333333333334,
+        "donor": 0.9666666666666667,
+        "random": 0.85,
+        "shuffle": 0.38333333333333336
+      },
+      "parity_disagreement": {
+        "pixels": 0.0,
+        "clipped": 0.025
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 813,
+      "donor_group": 1,
+      "rmse": 0.22443957915092977,
+      "first_error": 2.7422508708241367e-13,
+      "identity": {
+        "primary": 0.8,
+        "pixels": 0.8416666666666667,
+        "clipped": 0.8333333333333334,
+        "first": 0.8,
+        "direct": 0.3,
+        "donor": 0.975,
+        "random": 0.7583333333333333,
+        "shuffle": 0.2
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.09166666666666666
+      },
+      "parity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.8916666666666667,
+        "clipped": 0.9,
+        "first": 0.8583333333333333,
+        "direct": 0.44166666666666665,
+        "donor": 0.975,
+        "random": 0.925,
+        "shuffle": 0.35833333333333334
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.058333333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 814,
+      "donor_group": 0,
+      "rmse": 0.1855608836715302,
+      "first_error": 3.199662756969701e-13,
+      "identity": {
+        "primary": 0.875,
+        "pixels": 0.85,
+        "clipped": 0.8916666666666667,
+        "first": 0.875,
+        "direct": 0.14166666666666666,
+        "donor": 0.9416666666666667,
+        "random": 0.6333333333333333,
+        "shuffle": 0.39166666666666666
+      },
+      "identity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.058333333333333334
+      },
+      "parity": {
+        "primary": 0.9,
+        "pixels": 0.875,
+        "clipped": 0.875,
+        "first": 0.9,
+        "direct": 0.5,
+        "donor": 0.9666666666666667,
+        "random": 0.8083333333333333,
+        "shuffle": 0.5833333333333334
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.058333333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 814,
+      "donor_group": 1,
+      "rmse": 0.2352456146719835,
+      "first_error": 4.39648317751562e-13,
+      "identity": {
+        "primary": 0.7,
+        "pixels": 0.7416666666666667,
+        "clipped": 0.7083333333333334,
+        "first": 0.7,
+        "direct": 0.35,
+        "donor": 0.925,
+        "random": 0.45,
+        "shuffle": 0.425
+      },
+      "identity_disagreement": {
+        "pixels": 0.14166666666666666,
+        "clipped": 0.15833333333333333
+      },
+      "parity": {
+        "primary": 0.7666666666666667,
+        "pixels": 0.8083333333333333,
+        "clipped": 0.7833333333333333,
+        "first": 0.7666666666666667,
+        "direct": 0.5,
+        "donor": 0.9583333333333334,
+        "random": 0.6083333333333333,
+        "shuffle": 0.65
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.03333333333333333
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 815,
+      "donor_group": 0,
+      "rmse": 0.2169873002838505,
+      "first_error": 2.7911006839076435e-13,
+      "identity": {
+        "primary": 0.7833333333333333,
+        "pixels": 0.8166666666666667,
+        "clipped": 0.825,
+        "first": 0.7833333333333333,
+        "direct": 0.275,
+        "donor": 0.9583333333333334,
+        "random": 0.7416666666666667,
+        "shuffle": 0.25833333333333336
+      },
+      "identity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.08333333333333333
+      },
+      "parity": {
+        "primary": 0.825,
+        "pixels": 0.8833333333333333,
+        "clipped": 0.9,
+        "first": 0.825,
+        "direct": 0.5333333333333333,
+        "donor": 0.9833333333333333,
+        "random": 0.8083333333333333,
+        "shuffle": 0.4083333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.10833333333333334,
+        "clipped": 0.09166666666666666
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 815,
+      "donor_group": 1,
+      "rmse": 0.23683013734657046,
+      "first_error": 3.968492201522622e-13,
+      "identity": {
+        "primary": 0.7583333333333333,
+        "pixels": 0.7416666666666667,
+        "clipped": 0.775,
+        "first": 0.7583333333333333,
+        "direct": 0.19166666666666668,
+        "donor": 0.975,
+        "random": 0.8083333333333333,
+        "shuffle": 0.24166666666666667
+      },
+      "identity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.075
+      },
+      "parity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.8666666666666667,
+        "first": 0.8583333333333333,
+        "direct": 0.4083333333333333,
+        "donor": 0.9583333333333334,
+        "random": 0.8416666666666667,
+        "shuffle": 0.525
+      },
+      "parity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 816,
+      "donor_group": 0,
+      "rmse": 0.19723176000952725,
+      "first_error": 4.969358258222201e-13,
+      "identity": {
+        "primary": 0.9,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.9083333333333333,
+        "first": 0.9,
+        "direct": 0.25,
+        "donor": 0.975,
+        "random": 0.825,
+        "shuffle": 0.2
+      },
+      "identity_disagreement": {
+        "pixels": 0.041666666666666664,
+        "clipped": 0.05
+      },
+      "parity": {
+        "primary": 0.9333333333333333,
+        "pixels": 0.9333333333333333,
+        "clipped": 0.9,
+        "first": 0.9333333333333333,
+        "direct": 0.5,
+        "donor": 0.9666666666666667,
+        "random": 0.875,
+        "shuffle": 0.45
+      },
+      "parity_disagreement": {
+        "pixels": 0.016666666666666666,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 816,
+      "donor_group": 1,
+      "rmse": 0.22653452308209054,
+      "first_error": 1.9739765377835283e-13,
+      "identity": {
+        "primary": 0.775,
+        "pixels": 0.7416666666666667,
+        "clipped": 0.7916666666666666,
+        "first": 0.775,
+        "direct": 0.325,
+        "donor": 0.975,
+        "random": 0.5916666666666667,
+        "shuffle": 0.30833333333333335
+      },
+      "identity_disagreement": {
+        "pixels": 0.14166666666666666,
+        "clipped": 0.16666666666666666
+      },
+      "parity": {
+        "primary": 0.7916666666666666,
+        "pixels": 0.8166666666666667,
+        "clipped": 0.8416666666666667,
+        "first": 0.7916666666666666,
+        "direct": 0.5,
+        "donor": 0.9666666666666667,
+        "random": 0.675,
+        "shuffle": 0.5666666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 817,
+      "donor_group": 0,
+      "rmse": 0.20674308692300544,
+      "first_error": 3.501088308155431e-13,
+      "identity": {
+        "primary": 0.8083333333333333,
+        "pixels": 0.8083333333333333,
+        "clipped": 0.7916666666666666,
+        "first": 0.8083333333333333,
+        "direct": 0.23333333333333334,
+        "donor": 0.95,
+        "random": 0.6416666666666667,
+        "shuffle": 0.041666666666666664
+      },
+      "identity_disagreement": {
+        "pixels": 0.14166666666666666,
+        "clipped": 0.14166666666666666
+      },
+      "parity": {
+        "primary": 0.8666666666666667,
+        "pixels": 0.8666666666666667,
+        "clipped": 0.9083333333333333,
+        "first": 0.8666666666666667,
+        "direct": 0.525,
+        "donor": 0.9666666666666667,
+        "random": 0.825,
+        "shuffle": 0.16666666666666666
+      },
+      "parity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 817,
+      "donor_group": 1,
+      "rmse": 0.2350619922260844,
+      "first_error": 3.022027073029676e-13,
+      "identity": {
+        "primary": 0.7583333333333333,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.825,
+        "first": 0.7583333333333333,
+        "direct": 0.175,
+        "donor": 0.95,
+        "random": 0.36666666666666664,
+        "shuffle": 0.19166666666666668
+      },
+      "identity_disagreement": {
+        "pixels": 0.125,
+        "clipped": 0.14166666666666666
+      },
+      "parity": {
+        "primary": 0.75,
+        "pixels": 0.8333333333333334,
+        "clipped": 0.8083333333333333,
+        "first": 0.75,
+        "direct": 0.4083333333333333,
+        "donor": 0.9416666666666667,
+        "random": 0.6666666666666666,
+        "shuffle": 0.4083333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.075
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 818,
+      "donor_group": 0,
+      "rmse": 0.2136550056042739,
+      "first_error": 3.930189507173054e-13,
+      "identity": {
+        "primary": 0.8583333333333333,
+        "pixels": 0.8583333333333333,
+        "clipped": 0.8416666666666667,
+        "first": 0.8583333333333333,
+        "direct": 0.2833333333333333,
+        "donor": 0.9583333333333334,
+        "random": 0.6916666666666667,
+        "shuffle": 0.25
+      },
+      "identity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.08333333333333333
+      },
+      "parity": {
+        "primary": 0.8916666666666667,
+        "pixels": 0.9083333333333333,
+        "clipped": 0.875,
+        "first": 0.8916666666666667,
+        "direct": 0.5,
+        "donor": 0.9666666666666667,
+        "random": 0.8166666666666667,
+        "shuffle": 0.35
+      },
+      "parity_disagreement": {
+        "pixels": 0.05,
+        "clipped": 0.06666666666666667
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 818,
+      "donor_group": 1,
+      "rmse": 0.2400012201631361,
+      "first_error": 3.465561171367426e-13,
+      "identity": {
+        "primary": 0.775,
+        "pixels": 0.7916666666666666,
+        "clipped": 0.8,
+        "first": 0.775,
+        "direct": 0.25833333333333336,
+        "donor": 0.9416666666666667,
+        "random": 0.625,
+        "shuffle": 0.25
+      },
+      "identity_disagreement": {
+        "pixels": 0.06666666666666667,
+        "clipped": 0.13333333333333333
+      },
+      "parity": {
+        "primary": 0.9416666666666667,
+        "pixels": 0.9583333333333334,
+        "clipped": 0.9166666666666666,
+        "first": 0.9416666666666667,
+        "direct": 0.425,
+        "donor": 0.9333333333333333,
+        "random": 0.8166666666666667,
+        "shuffle": 0.4
+      },
+      "parity_disagreement": {
+        "pixels": 0.03333333333333333,
+        "clipped": 0.058333333333333334
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 819,
+      "donor_group": 0,
+      "rmse": 0.2075277982066952,
+      "first_error": 2.7000623958883807e-13,
+      "identity": {
+        "primary": 0.8083333333333333,
+        "pixels": 0.7833333333333333,
+        "clipped": 0.7583333333333333,
+        "first": 0.8083333333333333,
+        "direct": 0.3333333333333333,
+        "donor": 0.9583333333333334,
+        "random": 0.775,
+        "shuffle": 0.18333333333333332
+      },
+      "identity_disagreement": {
+        "pixels": 0.08333333333333333,
+        "clipped": 0.1
+      },
+      "parity": {
+        "primary": 0.875,
+        "pixels": 0.9333333333333333,
+        "clipped": 0.9083333333333333,
+        "first": 0.875,
+        "direct": 0.5916666666666667,
+        "donor": 0.95,
+        "random": 0.775,
+        "shuffle": 0.4666666666666667
+      },
+      "parity_disagreement": {
+        "pixels": 0.058333333333333334,
+        "clipped": 0.05
+      },
+      "unchanged": true
+    },
+    {
+      "seed": 819,
+      "donor_group": 1,
+      "rmse": 0.23335381683614614,
+      "first_error": 3.801403636316536e-13,
+      "identity": {
+        "primary": 0.6666666666666666,
+        "pixels": 0.775,
+        "clipped": 0.7583333333333333,
+        "first": 0.6666666666666666,
+        "direct": 0.325,
+        "donor": 0.9583333333333334,
+        "random": 0.6416666666666667,
+        "shuffle": 0.3
+      },
+      "identity_disagreement": {
+        "pixels": 0.15833333333333333,
+        "clipped": 0.2
+      },
+      "parity": {
+        "primary": 0.7666666666666667,
+        "pixels": 0.8416666666666667,
+        "clipped": 0.85,
+        "first": 0.7666666666666667,
+        "direct": 0.5833333333333334,
+        "donor": 0.9833333333333333,
+        "random": 0.7666666666666667,
+        "shuffle": 0.6333333333333333
+      },
+      "parity_disagreement": {
+        "pixels": 0.09166666666666666,
+        "clipped": 0.1
+      },
+      "unchanged": true
+    }
+  ]
+}
