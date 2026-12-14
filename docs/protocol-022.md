@@ -1,0 +1,7 @@
+# 022 · Do two recipient layers outperform either alone?
+
+Use seeds 820–859 and the 021 split, optimizer, networks, tasks and directions. Compare the first and second recipient ReLU outputs separately with their concatenation. Divide each block by its scalar root mean centered square activation on the 90 calibration images, with a floor of 1e-12. Apply those same scales at evaluation. For each input use the centered ridge rule from 019 to predict either donor second preactivations followed by ReLU, or pixels followed by the donor encoder with and without clipping. Report the donor, shuffled joint alignment and joint alignment using the initial random recipient.
+
+Freeze every map before fitting future heads on 6–9. Use identical heads and test images across methods. Report all splits, accuracy, paired wins and losses and pixel RMSE. Require the joint feature bridge to reach 80% and beat both standalone feature bridges and both joint pixel routes by at least two percentage points each, and random features by five points, on each task in each direction. Require unchanged original logits. Separately report the first-versus-second gap. A gain over the second layer alone cannot establish a benefit from combining layers.
+
+The joint input has 128 columns for 90 calibration images. Scaling and ridge regularization are fixed without test selection. Splits reuse the same dataset. This tests access to useful features under these readouts, not irreversible information loss.
