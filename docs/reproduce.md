@@ -108,3 +108,7 @@ with np.load("future-heads.npz", allow_pickle=False) as model:
     parity = predict(model, X, "parity").argmax(1)  # even 0, odd 1
     original = 3 + predict(model, X, "old").argmax(1)  # inputs 3–5
 ```
+
+## Deeper networks · 021
+
+Using the same digit dependencies, run `python experiments/deep_transfer.py` from the repository root. This trains both encoders and future heads for all 40 splits and writes the paired records and summary to `results/deep_transfer.json`. It does not read earlier experiment results.

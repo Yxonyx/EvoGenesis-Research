@@ -4,6 +4,12 @@
 
 This repository contains experiments by [Yxonyx](https://github.com/Yxonyx) on a narrow part of that problem. Two models can agree on familiar operations and still disagree about how to translate a new one. We test when that ambiguity is detectable and what extra information resolves it.
 
+## Deeper networks · Experiment 021
+
+Reconstructing the image and running the donor encoder beat a direct feature bridge in both transfer directions. Across directions the bridge scored **78.60% on digit identity and 84.85% on parity**. Clipped pixel reconstruction scored 80.22% and 86.34%. The bridge missed its prespecified thresholds.
+
+[Paired comparisons and explanation](docs/deep-transfer.md) · [Protocol](docs/protocol-021.md) · [Data](results/deep_transfer.json)
+
 ## Transfer after calibration · Experiment 020
 
 We froze the alignment before the donor learned two new tasks on previously unseen digit classes. One bridge served both copied heads, averaging **93.33% digit recognition** and **94.80% parity accuracy**. It missed the required advantage over simpler controls. A pixel reconstruction check reproduced the bridge to numerical precision.
@@ -115,16 +121,16 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m pip install scikit-learn==1.10.0
-python experiments/future_heads.py --export future-heads.npz
-python experiments/pixel_audit.py
+python experiments/deep_transfer.py
 ```
 
-The scripts regenerate the digit results and export one standalone recipient. Numerical details may vary across machines.
+The script regenerates results/deep_transfer.json. Numerical details may vary across machines.
 
 ## Experiment index
 
 | Study | Question | Outcome |
 |---|---|---|
+| [021](docs/deep-transfer.md) | Does deeper alignment beat pixel reconstruction? | Both pixel variants scored higher in all four comparisons. |
 | [020](docs/future-heads.md) | Can a frozen bridge carry later heads? | Yes on digits. Pixel reconstruction explains the bridge. |
 | [019](docs/trained.md) | Does a learned alignment beat direct score regression? | Both gave identical classifications with ordinary recipient calibration. |
 | [018](docs/trained.md#018--what-motivated-the-probe-comparison) | Can pilot states replace known heights? | 80/80 synthetic pairs passed with matched actions. |
@@ -140,4 +146,4 @@ The scripts regenerate the digit results and export one standalone recipient. Nu
 
 [Reproduction guide](docs/reproduce.md) · [Prior work and attribution](docs/references.md)
 
-The next question is whether deeper nonlinear features can beat an explicit pixel reconstruction baseline.
+The next question is how much information about new digits survives from the first to the second recipient layer.
